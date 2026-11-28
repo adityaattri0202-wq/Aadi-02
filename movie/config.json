@@ -1,0 +1,88 @@
+{
+  "_readme": "Replace every REPLACE_WITH_* voice_id with your ElevenLabs voice IDs (Voices -> ID). Paths are relative to where you run the script.",
+
+  "elevenlabs": {
+    "model_id": "eleven_multilingual_v2",
+    "output_format": "mp3_44100_128"
+  },
+
+  "voices": {
+    "alex":           { "voice_id": "REPLACE_WITH_ALEX_VOICE_ID",           "stability": 0.42, "similarity_boost": 0.82, "style": 0.35, "use_speaker_boost": true },
+    "victoria":       { "voice_id": "REPLACE_WITH_VICTORIA_VOICE_ID",       "stability": 0.45, "similarity_boost": 0.80, "style": 0.40, "use_speaker_boost": true },
+    "victor":         { "voice_id": "REPLACE_WITH_VICTOR_VOICE_ID",         "stability": 0.55, "similarity_boost": 0.80, "style": 0.25, "use_speaker_boost": true },
+    "hale":           { "voice_id": "REPLACE_WITH_HALE_VOICE_ID",           "stability": 0.60, "similarity_boost": 0.78, "style": 0.20, "use_speaker_boost": true },
+    "rourke":         { "voice_id": "REPLACE_WITH_ROURKE_VOICE_ID",         "stability": 0.38, "similarity_boost": 0.80, "style": 0.50, "use_speaker_boost": true },
+    "dominic":        { "voice_id": "REPLACE_WITH_DOMINIC_VOICE_ID",        "stability": 0.50, "similarity_boost": 0.80, "style": 0.30, "use_speaker_boost": true },
+    "security_guard": { "voice_id": "REPLACE_WITH_SECURITY_GUARD_VOICE_ID", "stability": 0.65, "similarity_boost": 0.75, "style": 0.10, "use_speaker_boost": true },
+    "news_reporter":  { "voice_id": "REPLACE_WITH_NEWS_REPORTER_VOICE_ID",  "stability": 0.75, "similarity_boost": 0.75, "style": 0.15, "use_speaker_boost": true },
+    "news_anchor":    { "voice_id": "REPLACE_WITH_NEWS_ANCHOR_VOICE_ID",    "stability": 0.80, "similarity_boost": 0.75, "style": 0.10, "use_speaker_boost": true },
+    "guest":          { "voice_id": "REPLACE_WITH_GUEST_VOICE_ID",          "stability": 0.55, "similarity_boost": 0.75, "style": 0.20, "use_speaker_boost": true }
+  },
+
+  "characters": {
+    "alex_disguise":   { "path": "refs/alex_disguise.png",   "description": "Alex in disguise" },
+    "alex_king":       { "path": "refs/alex_king.png",       "description": "Alex as the king" },
+    "victoria_blazer": { "path": "refs/victoria_blazer.png", "description": "Victoria in a blazer" },
+    "victoria_action": { "path": "refs/victoria_action.png", "description": "Victoria in action gear" },
+    "victor":          { "path": "refs/victor.png",          "description": "Victor" },
+    "hale":            { "path": "refs/hale.png",            "description": "Hale" },
+    "rourke":          { "path": "refs/rourke.png",          "description": "Rourke" },
+    "dominic":         { "path": "refs/dominic.png",         "description": "Dominic" },
+    "security_guard":  { "path": "refs/security_guard.png",  "description": "the security guard" }
+  },
+
+  "fal": {
+    "kontext_single_model": "fal-ai/flux-pro/kontext/max",
+    "kontext_multi_model":  "fal-ai/flux-pro/kontext/max/multi",
+    "text_to_image_model":  "fal-ai/flux-pro/v1.1-ultra",
+    "video_model":          "fal-ai/kling-video/v2.1/pro/image-to-video",
+    "style_prefix": "Cinematic 35mm film still, dark moody thriller, anamorphic lens, shallow depth of field, teal-and-amber grade, film grain, photorealistic.",
+    "identity_suffix": "Keep every character's face, identity, hairstyle and outfit exactly as in the reference image(s). No text, no watermark.",
+    "guidance_scale": 3.5,
+    "safety_tolerance": "2",
+    "video_negative_prompt": "blur, distortion, morphing face, extra limbs, low quality, text, watermark",
+    "video_cfg_scale": 0.5,
+    "poll_interval_sec": 4,
+    "image_timeout_sec": 900,
+    "video_timeout_sec": 1800
+  },
+
+  "audio": {
+    "line_gap_sec": 0.35,
+    "breathing_room_sec": 0.6,
+    "lead_in_sec": 0.15,
+    "music_path": "assets/dark_drone.mp3",
+    "music_db": -20,
+    "duck_threshold": 0.03,
+    "duck_ratio": 3
+  },
+
+  "render": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "zoom_amount": 0.12,
+    "shake_amount": 0.0045,
+    "kenburns_supersample": 4,
+    "segment_preset": "medium",
+    "segment_crf": 15,
+    "final_preset": "slow",
+    "final_crf": 18,
+    "fade_out_sec": 1.5
+  },
+
+  "subtitles": {
+    "max_chars_per_line": 42,
+    "italic_for_filtered_lines": true,
+    "show_speaker_names": false
+  },
+
+  "cost_estimates_usd": {
+    "_note": "Rough estimates for the pre-run summary only - edit to match your current plan/pricing.",
+    "tts_per_1k_chars": 0.30,
+    "image_single": 0.08,
+    "image_multi": 0.08,
+    "image_text": 0.06,
+    "video_per_5s": 0.49
+  }
+}

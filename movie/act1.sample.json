@@ -1,0 +1,66 @@
+{
+  "act": "Act 1",
+  "shots": [
+    {
+      "shot_id": 1,
+      "characters_in_shot": [],
+      "image_prompt": "A dark city skyline at night seen through a rain-streaked penthouse window, an old CRT television glowing in the foreground showing a breaking-news banner.",
+      "camera_motion": "zoom_in",
+      "is_hero_video": false,
+      "video_motion_prompt": "",
+      "duration_fallback_sec": 4,
+      "dialogue": [
+        { "speaker": "news_anchor", "text": "Breaking tonight: the Halvorsen vault has been emptied, and police say there are no suspects.", "filter": "tv_broadcast" },
+        { "speaker": "news_reporter", "text": "Witnesses describe a man who simply walked out of the front door.", "filter": "tv_broadcast" }
+      ]
+    },
+    {
+      "shot_id": 2,
+      "characters_in_shot": ["alex_disguise"],
+      "image_prompt": "Alex in disguise stands in a dim hotel corridor, half his face lit by a flickering sconce, holding a burner phone to his ear, medium close-up.",
+      "camera_motion": "handheld_shake",
+      "is_hero_video": true,
+      "video_motion_prompt": "Slow push-in on his face, he lowers the phone and glances over his shoulder, the light flickers, subtle handheld camera.",
+      "duration_fallback_sec": 3,
+      "dialogue": [
+        { "speaker": "victoria", "text": "You said nobody would get hurt.", "filter": "phone" },
+        { "speaker": "alex", "text": "Nobody did. Not yet." }
+      ]
+    },
+    {
+      "shot_id": 3,
+      "characters_in_shot": ["victoria_blazer", "hale"],
+      "image_prompt": "Victoria in a blazer and Hale face each other across a glass boardroom table, city lights behind them, tense two-shot, wide angle.",
+      "camera_motion": "pan_left",
+      "is_hero_video": false,
+      "video_motion_prompt": "",
+      "duration_fallback_sec": 3,
+      "dialogue": [
+        { "speaker": "hale", "text": "If he talks, all of us go down with him." },
+        { "speaker": "victoria", "text": "Then we make sure he never gets the chance." }
+      ]
+    },
+    {
+      "shot_id": 4,
+      "characters_in_shot": ["security_guard"],
+      "image_prompt": "A security guard looks up at a ceiling speaker in an empty concrete parking garage, red emergency lights spinning.",
+      "camera_motion": "zoom_out",
+      "is_hero_video": false,
+      "video_motion_prompt": "",
+      "duration_fallback_sec": 3,
+      "dialogue": [
+        { "speaker": "security_guard", "text": "Attention. Level minus three is now in lockdown. All personnel evacuate immediately.", "filter": "pa_alarm" }
+      ]
+    },
+    {
+      "shot_id": 5,
+      "characters_in_shot": ["alex_king"],
+      "image_prompt": "Alex as the king sits alone on a dark throne-like leather chair in a vast empty hall, a single shaft of light from above, wide symmetrical shot.",
+      "camera_motion": "zoom_in",
+      "is_hero_video": false,
+      "video_motion_prompt": "",
+      "duration_fallback_sec": 4,
+      "dialogue": []
+    }
+  ]
+}

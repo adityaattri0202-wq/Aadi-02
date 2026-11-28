@@ -33,3 +33,12 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# Movie pipeline (paid assets / renders / secrets)
+movie/cache*/
+movie/work*/
+movie/output*/
+movie/*.log
+movie/.venv/
+.env
+__pycache__/

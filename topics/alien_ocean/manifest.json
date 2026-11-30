@@ -1,7 +1,7 @@
 {
   "version": 1,
   "topic": "alien_ocean",
-  "generated_at": "2026-11-30T12:02:16+00:00",
+  "generated_at": "2026-11-30T12:12:27+00:00",
   "dry_run": false,
   "fps": 30,
   "resolution": [
@@ -13,7 +13,7 @@
     "video": "openart",
     "voice": "viewmax"
   },
-  "total_duration_sec": 399.232,
+  "total_duration_sec": 476.085,
   "ready_for_edit": true,
   "counts": {
     "shots": 43,
@@ -29,8 +29,8 @@
       "scene": 1,
       "scene_title": "Cold Open",
       "start_sec": 0.0,
-      "end_sec": 10.087,
-      "duration_sec": 10.087,
+      "end_sec": 13.091,
+      "duration_sec": 13.091,
       "image": {
         "path": "images/s01_01.png",
         "status": "ready"
@@ -39,8 +39,119 @@
       "audio": {
         "path": "voiceover/s01_01.mp3",
         "status": "ready",
-        "duration_sec": 9.587,
-        "words": []
+        "duration_sec": 12.591,
+        "words": [
+          {
+            "word": "Three",
+            "start": 0.146,
+            "end": 0.332
+          },
+          {
+            "word": "hearts",
+            "start": 0.332,
+            "end": 0.918
+          },
+          {
+            "word": "Blue",
+            "start": 2.515,
+            "end": 2.741
+          },
+          {
+            "word": "blood",
+            "start": 2.741,
+            "end": 3.087
+          },
+          {
+            "word": "Arms",
+            "start": 4.937,
+            "end": 5.19
+          },
+          {
+            "word": "that",
+            "start": 5.19,
+            "end": 5.283
+          },
+          {
+            "word": "can",
+            "start": 5.283,
+            "end": 5.416
+          },
+          {
+            "word": "think",
+            "start": 5.429,
+            "end": 5.722
+          },
+          {
+            "word": "for",
+            "start": 5.722,
+            "end": 5.828
+          },
+          {
+            "word": "themselves",
+            "start": 5.828,
+            "end": 6.573
+          },
+          {
+            "word": "And",
+            "start": 7.612,
+            "end": 7.719
+          },
+          {
+            "word": "some",
+            "start": 7.732,
+            "end": 7.905
+          },
+          {
+            "word": "of",
+            "start": 7.905,
+            "end": 7.958
+          },
+          {
+            "word": "them",
+            "start": 7.958,
+            "end": 8.144
+          },
+          {
+            "word": "live",
+            "start": 8.144,
+            "end": 8.424
+          },
+          {
+            "word": "miles",
+            "start": 8.437,
+            "end": 8.969
+          },
+          {
+            "word": "below",
+            "start": 8.982,
+            "end": 9.421
+          },
+          {
+            "word": "the",
+            "start": 9.421,
+            "end": 9.541
+          },
+          {
+            "word": "surface",
+            "start": 9.541,
+            "end": 10.405
+          },
+          {
+            "word": "in",
+            "start": 10.671,
+            "end": 10.857
+          },
+          {
+            "word": "total",
+            "start": 10.87,
+            "end": 11.19
+          },
+          {
+            "word": "darkness",
+            "start": 11.203,
+            "end": 11.934
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "REAL FOOTAGE",
@@ -50,9 +161,9 @@
       "shot_id": "s01_02",
       "scene": 1,
       "scene_title": "Cold Open",
-      "start_sec": 10.087,
-      "end_sec": 19.26,
-      "duration_sec": 9.173,
+      "start_sec": 13.091,
+      "end_sec": 23.753,
+      "duration_sec": 10.662,
       "image": {
         "path": "images/s01_02.png",
         "status": "ready"
@@ -61,8 +172,134 @@
       "audio": {
         "path": "voiceover/s01_02.mp3",
         "status": "ready",
-        "duration_sec": 8.673,
-        "words": []
+        "duration_sec": 10.162,
+        "words": [
+          {
+            "word": "If",
+            "start": 0.085,
+            "end": 0.218
+          },
+          {
+            "word": "aliens",
+            "start": 0.279,
+            "end": 0.922
+          },
+          {
+            "word": "ever",
+            "start": 1.068,
+            "end": 1.335
+          },
+          {
+            "word": "visited",
+            "start": 1.335,
+            "end": 1.699
+          },
+          {
+            "word": "Earth",
+            "start": 1.699,
+            "end": 2.087
+          },
+          {
+            "word": "they",
+            "start": 2.306,
+            "end": 2.403
+          },
+          {
+            "word": "might",
+            "start": 2.415,
+            "end": 2.597
+          },
+          {
+            "word": "look",
+            "start": 2.609,
+            "end": 2.731
+          },
+          {
+            "word": "a",
+            "start": 2.743,
+            "end": 2.779
+          },
+          {
+            "word": "lot",
+            "start": 2.779,
+            "end": 3.167
+          },
+          {
+            "word": "like",
+            "start": 3.18,
+            "end": 3.349
+          },
+          {
+            "word": "the",
+            "start": 3.349,
+            "end": 3.422
+          },
+          {
+            "word": "creatures",
+            "start": 3.434,
+            "end": 4.005
+          },
+          {
+            "word": "in",
+            "start": 4.017,
+            "end": 4.09
+          },
+          {
+            "word": "this",
+            "start": 4.09,
+            "end": 4.248
+          },
+          {
+            "word": "video",
+            "start": 4.248,
+            "end": 4.733
+          },
+          {
+            "word": "Except",
+            "start": 5.414,
+            "end": 5.72
+          },
+          {
+            "word": "these",
+            "start": 5.734,
+            "end": 5.946
+          },
+          {
+            "word": "aren't",
+            "start": 5.946,
+            "end": 6.226
+          },
+          {
+            "word": "from",
+            "start": 6.239,
+            "end": 6.385
+          },
+          {
+            "word": "another",
+            "start": 6.385,
+            "end": 6.638
+          },
+          {
+            "word": "planet",
+            "start": 6.638,
+            "end": 7.103
+          },
+          {
+            "word": "They're",
+            "start": 8.148,
+            "end": 8.241
+          },
+          {
+            "word": "from",
+            "start": 8.255,
+            "end": 8.401
+          },
+          {
+            "word": "ours",
+            "start": 8.414,
+            "end": 8.946
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -72,9 +309,9 @@
       "shot_id": "s01_03",
       "scene": 1,
       "scene_title": "Cold Open",
-      "start_sec": 19.26,
-      "end_sec": 30.444,
-      "duration_sec": 11.184,
+      "start_sec": 23.753,
+      "end_sec": 35.982,
+      "duration_sec": 12.229,
       "image": {
         "path": "images/s01_03.png",
         "status": "ready"
@@ -83,8 +320,174 @@
       "audio": {
         "path": "voiceover/s01_03.mp3",
         "status": "ready",
-        "duration_sec": 10.684,
-        "words": []
+        "duration_sec": 11.729,
+        "words": [
+          {
+            "word": "Every",
+            "start": 0.097,
+            "end": 0.291
+          },
+          {
+            "word": "clip",
+            "start": 0.291,
+            "end": 0.485
+          },
+          {
+            "word": "you're",
+            "start": 0.485,
+            "end": 0.607
+          },
+          {
+            "word": "about",
+            "start": 0.607,
+            "end": 0.825
+          },
+          {
+            "word": "to",
+            "start": 0.825,
+            "end": 0.874
+          },
+          {
+            "word": "see",
+            "start": 0.886,
+            "end": 1.432
+          },
+          {
+            "word": "is",
+            "start": 1.444,
+            "end": 1.772
+          },
+          {
+            "word": "real",
+            "start": 1.784,
+            "end": 2.16
+          },
+          {
+            "word": "footage",
+            "start": 2.172,
+            "end": 2.718
+          },
+          {
+            "word": "filmed",
+            "start": 2.985,
+            "end": 3.325
+          },
+          {
+            "word": "by",
+            "start": 3.325,
+            "end": 3.471
+          },
+          {
+            "word": "deep-sea",
+            "start": 3.483,
+            "end": 3.944
+          },
+          {
+            "word": "robots",
+            "start": 3.944,
+            "end": 4.636
+          },
+          {
+            "word": "And",
+            "start": 5.309,
+            "end": 5.418
+          },
+          {
+            "word": "stay",
+            "start": 5.418,
+            "end": 5.673
+          },
+          {
+            "word": "until",
+            "start": 5.673,
+            "end": 5.892
+          },
+          {
+            "word": "number",
+            "start": 5.904,
+            "end": 6.122
+          },
+          {
+            "word": "one",
+            "start": 6.122,
+            "end": 6.377
+          },
+          {
+            "word": "because",
+            "start": 6.608,
+            "end": 6.923
+          },
+          {
+            "word": "it's",
+            "start": 6.923,
+            "end": 7.032
+          },
+          {
+            "word": "so",
+            "start": 7.032,
+            "end": 7.421
+          },
+          {
+            "word": "rare",
+            "start": 7.421,
+            "end": 7.821
+          },
+          {
+            "word": "that",
+            "start": 7.821,
+            "end": 7.943
+          },
+          {
+            "word": "scientists",
+            "start": 7.943,
+            "end": 8.598
+          },
+          {
+            "word": "have",
+            "start": 8.598,
+            "end": 8.695
+          },
+          {
+            "word": "seen",
+            "start": 8.695,
+            "end": 8.95
+          },
+          {
+            "word": "it",
+            "start": 8.95,
+            "end": 8.998
+          },
+          {
+            "word": "alive",
+            "start": 8.998,
+            "end": 9.581
+          },
+          {
+            "word": "only",
+            "start": 9.702,
+            "end": 9.994
+          },
+          {
+            "word": "a",
+            "start": 9.994,
+            "end": 10.03
+          },
+          {
+            "word": "handful",
+            "start": 10.042,
+            "end": 10.479
+          },
+          {
+            "word": "of",
+            "start": 10.491,
+            "end": 10.552
+          },
+          {
+            "word": "times",
+            "start": 10.564,
+            "end": 11.134
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -94,9 +497,9 @@
       "shot_id": "s02_01",
       "scene": 2,
       "scene_title": "Alien Biology",
-      "start_sec": 30.444,
-      "end_sec": 42.934,
-      "duration_sec": 12.49,
+      "start_sec": 35.982,
+      "end_sec": 51.607,
+      "duration_sec": 15.625,
       "image": {
         "path": "images/s02_01.png",
         "status": "ready"
@@ -105,8 +508,179 @@
       "audio": {
         "path": "voiceover/s02_01.mp3",
         "status": "ready",
-        "duration_sec": 11.99,
-        "words": []
+        "duration_sec": 15.125,
+        "words": [
+          {
+            "word": "First",
+            "start": 0.146,
+            "end": 0.559
+          },
+          {
+            "word": "why",
+            "start": 1.037,
+            "end": 1.184
+          },
+          {
+            "word": "do",
+            "start": 1.197,
+            "end": 1.37
+          },
+          {
+            "word": "octopuses",
+            "start": 1.37,
+            "end": 2.114
+          },
+          {
+            "word": "and",
+            "start": 2.114,
+            "end": 2.207
+          },
+          {
+            "word": "squid",
+            "start": 2.221,
+            "end": 2.846
+          },
+          {
+            "word": "feel",
+            "start": 2.846,
+            "end": 3.324
+          },
+          {
+            "word": "so",
+            "start": 3.511,
+            "end": 3.843
+          },
+          {
+            "word": "alien",
+            "start": 3.856,
+            "end": 4.348
+          },
+          {
+            "word": "Start",
+            "start": 5.408,
+            "end": 5.661
+          },
+          {
+            "word": "with",
+            "start": 5.661,
+            "end": 5.781
+          },
+          {
+            "word": "the",
+            "start": 5.794,
+            "end": 5.861
+          },
+          {
+            "word": "heart",
+            "start": 5.874,
+            "end": 6.273
+          },
+          {
+            "word": "Octopuses",
+            "start": 7.83,
+            "end": 8.402
+          },
+          {
+            "word": "have",
+            "start": 8.402,
+            "end": 8.615
+          },
+          {
+            "word": "three",
+            "start": 8.628,
+            "end": 9.067
+          },
+          {
+            "word": "of",
+            "start": 9.067,
+            "end": 9.187
+          },
+          {
+            "word": "them",
+            "start": 9.187,
+            "end": 9.426
+          },
+          {
+            "word": "Two",
+            "start": 10.459,
+            "end": 10.678
+          },
+          {
+            "word": "pump",
+            "start": 10.678,
+            "end": 11.042
+          },
+          {
+            "word": "blood",
+            "start": 11.042,
+            "end": 11.442
+          },
+          {
+            "word": "through",
+            "start": 11.442,
+            "end": 11.636
+          },
+          {
+            "word": "the",
+            "start": 11.636,
+            "end": 11.721
+          },
+          {
+            "word": "gills",
+            "start": 11.721,
+            "end": 12.279
+          },
+          {
+            "word": "and",
+            "start": 12.498,
+            "end": 12.704
+          },
+          {
+            "word": "one",
+            "start": 12.716,
+            "end": 13.056
+          },
+          {
+            "word": "pumps",
+            "start": 13.068,
+            "end": 13.432
+          },
+          {
+            "word": "it",
+            "start": 13.445,
+            "end": 13.529
+          },
+          {
+            "word": "to",
+            "start": 13.542,
+            "end": 13.627
+          },
+          {
+            "word": "the",
+            "start": 13.627,
+            "end": 13.712
+          },
+          {
+            "word": "rest",
+            "start": 13.724,
+            "end": 14.027
+          },
+          {
+            "word": "of",
+            "start": 14.027,
+            "end": 14.063
+          },
+          {
+            "word": "the",
+            "start": 14.063,
+            "end": 14.112
+          },
+          {
+            "word": "body",
+            "start": 14.112,
+            "end": 14.512
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "ALIEN BIOLOGY",
@@ -116,9 +690,9 @@
       "shot_id": "s02_02",
       "scene": 2,
       "scene_title": "Alien Biology",
-      "start_sec": 42.934,
-      "end_sec": 51.192,
-      "duration_sec": 8.258,
+      "start_sec": 51.607,
+      "end_sec": 61.302,
+      "duration_sec": 9.695,
       "image": {
         "path": "images/s02_02.png",
         "status": "ready"
@@ -127,8 +701,124 @@
       "audio": {
         "path": "voiceover/s02_02.mp3",
         "status": "ready",
-        "duration_sec": 7.758,
-        "words": []
+        "duration_sec": 9.195,
+        "words": [
+          {
+            "word": "And",
+            "start": 0.093,
+            "end": 0.146
+          },
+          {
+            "word": "their",
+            "start": 0.146,
+            "end": 0.253
+          },
+          {
+            "word": "blood",
+            "start": 0.253,
+            "end": 0.745
+          },
+          {
+            "word": "is",
+            "start": 0.758,
+            "end": 0.918
+          },
+          {
+            "word": "blue",
+            "start": 0.931,
+            "end": 1.383
+          },
+          {
+            "word": "Instead",
+            "start": 2.507,
+            "end": 2.895
+          },
+          {
+            "word": "of",
+            "start": 2.895,
+            "end": 2.992
+          },
+          {
+            "word": "iron",
+            "start": 3.005,
+            "end": 3.454
+          },
+          {
+            "word": "it",
+            "start": 3.854,
+            "end": 3.927
+          },
+          {
+            "word": "uses",
+            "start": 3.939,
+            "end": 4.267
+          },
+          {
+            "word": "copper",
+            "start": 4.279,
+            "end": 4.764
+          },
+          {
+            "word": "to",
+            "start": 4.764,
+            "end": 4.886
+          },
+          {
+            "word": "carry",
+            "start": 4.898,
+            "end": 5.298
+          },
+          {
+            "word": "oxygen",
+            "start": 5.298,
+            "end": 5.796
+          },
+          {
+            "word": "which",
+            "start": 6.16,
+            "end": 6.306
+          },
+          {
+            "word": "works",
+            "start": 6.318,
+            "end": 6.56
+          },
+          {
+            "word": "better",
+            "start": 6.56,
+            "end": 6.9
+          },
+          {
+            "word": "in",
+            "start": 6.912,
+            "end": 7.034
+          },
+          {
+            "word": "cold",
+            "start": 7.034,
+            "end": 7.361
+          },
+          {
+            "word": "water",
+            "start": 7.361,
+            "end": 7.738
+          },
+          {
+            "word": "with",
+            "start": 7.75,
+            "end": 7.871
+          },
+          {
+            "word": "little",
+            "start": 7.871,
+            "end": 8.089
+          },
+          {
+            "word": "oxygen",
+            "start": 8.089,
+            "end": 8.587
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -138,9 +828,9 @@
       "shot_id": "s02_03",
       "scene": 2,
       "scene_title": "Alien Biology",
-      "start_sec": 51.192,
-      "end_sec": 63.787,
-      "duration_sec": 12.595,
+      "start_sec": 61.302,
+      "end_sec": 76.117,
+      "duration_sec": 14.815,
       "image": {
         "path": "images/s02_03.png",
         "status": "ready"
@@ -149,8 +839,169 @@
       "audio": {
         "path": "voiceover/s02_03.mp3",
         "status": "ready",
-        "duration_sec": 12.095,
-        "words": []
+        "duration_sec": 14.315,
+        "words": [
+          {
+            "word": "Then",
+            "start": 0.106,
+            "end": 0.279
+          },
+          {
+            "word": "there's",
+            "start": 0.293,
+            "end": 0.479
+          },
+          {
+            "word": "the",
+            "start": 0.479,
+            "end": 0.558
+          },
+          {
+            "word": "brain",
+            "start": 0.572,
+            "end": 0.984
+          },
+          {
+            "word": "Most",
+            "start": 2.507,
+            "end": 2.713
+          },
+          {
+            "word": "of",
+            "start": 2.713,
+            "end": 2.762
+          },
+          {
+            "word": "an",
+            "start": 2.762,
+            "end": 2.859
+          },
+          {
+            "word": "octopus's",
+            "start": 2.859,
+            "end": 3.514
+          },
+          {
+            "word": "neurons",
+            "start": 3.514,
+            "end": 4.364
+          },
+          {
+            "word": "aren't",
+            "start": 4.473,
+            "end": 4.691
+          },
+          {
+            "word": "in",
+            "start": 4.691,
+            "end": 4.752
+          },
+          {
+            "word": "its",
+            "start": 4.764,
+            "end": 4.873
+          },
+          {
+            "word": "head",
+            "start": 4.886,
+            "end": 5.201
+          },
+          {
+            "word": "They're",
+            "start": 5.868,
+            "end": 5.975
+          },
+          {
+            "word": "in",
+            "start": 5.975,
+            "end": 6.041
+          },
+          {
+            "word": "its",
+            "start": 6.041,
+            "end": 6.174
+          },
+          {
+            "word": "arms",
+            "start": 6.188,
+            "end": 6.746
+          },
+          {
+            "word": "Each",
+            "start": 8.257,
+            "end": 8.475
+          },
+          {
+            "word": "arm",
+            "start": 8.572,
+            "end": 8.973
+          },
+          {
+            "word": "can",
+            "start": 8.985,
+            "end": 9.143
+          },
+          {
+            "word": "taste",
+            "start": 9.143,
+            "end": 9.689
+          },
+          {
+            "word": "touch",
+            "start": 9.871,
+            "end": 10.368
+          },
+          {
+            "word": "and",
+            "start": 10.587,
+            "end": 10.733
+          },
+          {
+            "word": "react",
+            "start": 10.745,
+            "end": 11.194
+          },
+          {
+            "word": "on",
+            "start": 11.194,
+            "end": 11.303
+          },
+          {
+            "word": "its",
+            "start": 11.315,
+            "end": 11.424
+          },
+          {
+            "word": "own",
+            "start": 11.436,
+            "end": 11.74
+          },
+          {
+            "word": "almost",
+            "start": 11.983,
+            "end": 12.298
+          },
+          {
+            "word": "like",
+            "start": 12.298,
+            "end": 12.468
+          },
+          {
+            "word": "eight",
+            "start": 12.638,
+            "end": 12.796
+          },
+          {
+            "word": "extra",
+            "start": 12.868,
+            "end": 13.148
+          },
+          {
+            "word": "brains",
+            "start": 13.16,
+            "end": 13.73
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -160,9 +1011,9 @@
       "shot_id": "s02_04",
       "scene": 2,
       "scene_title": "Alien Biology",
-      "start_sec": 63.787,
-      "end_sec": 73.404,
-      "duration_sec": 9.617,
+      "start_sec": 76.117,
+      "end_sec": 87.615,
+      "duration_sec": 11.498,
       "image": {
         "path": "images/s02_04.png",
         "status": "ready"
@@ -171,8 +1022,179 @@
       "audio": {
         "path": "voiceover/s02_04.mp3",
         "status": "ready",
-        "duration_sec": 9.117,
-        "words": []
+        "duration_sec": 10.998,
+        "words": [
+          {
+            "word": "And",
+            "start": 0.085,
+            "end": 0.182
+          },
+          {
+            "word": "when",
+            "start": 0.194,
+            "end": 0.303
+          },
+          {
+            "word": "they",
+            "start": 0.303,
+            "end": 0.388
+          },
+          {
+            "word": "need",
+            "start": 0.388,
+            "end": 0.607
+          },
+          {
+            "word": "to",
+            "start": 0.607,
+            "end": 0.716
+          },
+          {
+            "word": "escape",
+            "start": 0.716,
+            "end": 1.238
+          },
+          {
+            "word": "many",
+            "start": 1.675,
+            "end": 1.99
+          },
+          {
+            "word": "of",
+            "start": 1.99,
+            "end": 2.063
+          },
+          {
+            "word": "them",
+            "start": 2.063,
+            "end": 2.257
+          },
+          {
+            "word": "can",
+            "start": 2.269,
+            "end": 2.366
+          },
+          {
+            "word": "do",
+            "start": 2.366,
+            "end": 2.597
+          },
+          {
+            "word": "something",
+            "start": 2.609,
+            "end": 2.998
+          },
+          {
+            "word": "no",
+            "start": 2.998,
+            "end": 3.313
+          },
+          {
+            "word": "fish",
+            "start": 3.325,
+            "end": 3.701
+          },
+          {
+            "word": "can",
+            "start": 3.701,
+            "end": 3.847
+          },
+          {
+            "word": "do",
+            "start": 3.847,
+            "end": 4.199
+          },
+          {
+            "word": "squirt",
+            "start": 4.721,
+            "end": 5.073
+          },
+          {
+            "word": "a",
+            "start": 5.073,
+            "end": 5.121
+          },
+          {
+            "word": "cloud",
+            "start": 5.133,
+            "end": 5.449
+          },
+          {
+            "word": "of",
+            "start": 5.449,
+            "end": 5.534
+          },
+          {
+            "word": "ink",
+            "start": 5.546,
+            "end": 5.801
+          },
+          {
+            "word": "a",
+            "start": 6.226,
+            "end": 6.323
+          },
+          {
+            "word": "dark",
+            "start": 6.323,
+            "end": 6.663
+          },
+          {
+            "word": "decoy",
+            "start": 6.687,
+            "end": 7.209
+          },
+          {
+            "word": "that",
+            "start": 7.209,
+            "end": 7.33
+          },
+          {
+            "word": "confuses",
+            "start": 7.33,
+            "end": 7.973
+          },
+          {
+            "word": "whatever",
+            "start": 7.973,
+            "end": 8.398
+          },
+          {
+            "word": "is",
+            "start": 8.398,
+            "end": 8.495
+          },
+          {
+            "word": "chasing",
+            "start": 8.507,
+            "end": 8.944
+          },
+          {
+            "word": "them",
+            "start": 8.956,
+            "end": 9.138
+          },
+          {
+            "word": "while",
+            "start": 9.563,
+            "end": 9.672
+          },
+          {
+            "word": "they",
+            "start": 9.672,
+            "end": 9.794
+          },
+          {
+            "word": "jet",
+            "start": 9.794,
+            "end": 10.0
+          },
+          {
+            "word": "away",
+            "start": 10.0,
+            "end": 10.413
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -182,9 +1204,9 @@
       "shot_id": "s03_01",
       "scene": 3,
       "scene_title": "Squid Swarm",
-      "start_sec": 73.404,
-      "end_sec": 79.024,
-      "duration_sec": 5.62,
+      "start_sec": 87.615,
+      "end_sec": 94.985,
+      "duration_sec": 7.37,
       "image": {
         "path": "images/s03_01.png",
         "status": "ready"
@@ -193,8 +1215,69 @@
       "audio": {
         "path": "voiceover/s03_01.mp3",
         "status": "ready",
-        "duration_sec": 5.12,
-        "words": []
+        "duration_sec": 6.87,
+        "words": [
+          {
+            "word": "Number",
+            "start": 0.106,
+            "end": 0.359
+          },
+          {
+            "word": "eight",
+            "start": 0.479,
+            "end": 0.745
+          },
+          {
+            "word": "the",
+            "start": 1.25,
+            "end": 1.33
+          },
+          {
+            "word": "squid",
+            "start": 1.343,
+            "end": 1.742
+          },
+          {
+            "word": "swarm",
+            "start": 1.742,
+            "end": 2.234
+          },
+          {
+            "word": "Down",
+            "start": 3.272,
+            "end": 3.485
+          },
+          {
+            "word": "here",
+            "start": 3.485,
+            "end": 3.831
+          },
+          {
+            "word": "squid",
+            "start": 4.123,
+            "end": 4.642
+          },
+          {
+            "word": "don't",
+            "start": 4.975,
+            "end": 5.214
+          },
+          {
+            "word": "always",
+            "start": 5.267,
+            "end": 5.693
+          },
+          {
+            "word": "hunt",
+            "start": 5.693,
+            "end": 5.839
+          },
+          {
+            "word": "alone",
+            "start": 5.839,
+            "end": 6.238
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "8. THE SQUID SWARM",
@@ -204,9 +1287,9 @@
       "shot_id": "s03_02",
       "scene": 3,
       "scene_title": "Squid Swarm",
-      "start_sec": 79.024,
-      "end_sec": 86.107,
-      "duration_sec": 7.083,
+      "start_sec": 94.985,
+      "end_sec": 104.785,
+      "duration_sec": 9.8,
       "image": {
         "path": "images/s03_02.png",
         "status": "ready"
@@ -215,8 +1298,139 @@
       "audio": {
         "path": "voiceover/s03_02.mp3",
         "status": "ready",
-        "duration_sec": 6.583,
-        "words": []
+        "duration_sec": 9.3,
+        "words": [
+          {
+            "word": "This",
+            "start": 0.097,
+            "end": 0.316
+          },
+          {
+            "word": "is",
+            "start": 0.316,
+            "end": 0.413
+          },
+          {
+            "word": "a",
+            "start": 0.413,
+            "end": 0.485
+          },
+          {
+            "word": "real",
+            "start": 0.498,
+            "end": 0.971
+          },
+          {
+            "word": "feeding",
+            "start": 0.983,
+            "end": 1.444
+          },
+          {
+            "word": "frenzy",
+            "start": 1.456,
+            "end": 2.063
+          },
+          {
+            "word": "filmed",
+            "start": 2.075,
+            "end": 2.694
+          },
+          {
+            "word": "in",
+            "start": 2.779,
+            "end": 2.913
+          },
+          {
+            "word": "the",
+            "start": 2.913,
+            "end": 3.022
+          },
+          {
+            "word": "deep",
+            "start": 3.083,
+            "end": 3.434
+          },
+          {
+            "word": "with",
+            "start": 3.726,
+            "end": 3.871
+          },
+          {
+            "word": "squid",
+            "start": 3.884,
+            "end": 4.49
+          },
+          {
+            "word": "darting",
+            "start": 4.709,
+            "end": 5.073
+          },
+          {
+            "word": "in",
+            "start": 5.073,
+            "end": 5.279
+          },
+          {
+            "word": "from",
+            "start": 5.291,
+            "end": 5.4
+          },
+          {
+            "word": "the",
+            "start": 5.413,
+            "end": 5.473
+          },
+          {
+            "word": "darkness",
+            "start": 5.473,
+            "end": 6.116
+          },
+          {
+            "word": "drawn",
+            "start": 6.347,
+            "end": 6.723
+          },
+          {
+            "word": "by",
+            "start": 6.723,
+            "end": 6.845
+          },
+          {
+            "word": "the",
+            "start": 6.845,
+            "end": 6.942
+          },
+          {
+            "word": "lights",
+            "start": 6.942,
+            "end": 7.5
+          },
+          {
+            "word": "and",
+            "start": 7.682,
+            "end": 7.791
+          },
+          {
+            "word": "the",
+            "start": 7.791,
+            "end": 7.864
+          },
+          {
+            "word": "food",
+            "start": 7.876,
+            "end": 8.228
+          },
+          {
+            "word": "around",
+            "start": 8.228,
+            "end": 8.532
+          },
+          {
+            "word": "them",
+            "start": 8.532,
+            "end": 8.701
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -226,9 +1440,9 @@
       "shot_id": "s03_03",
       "scene": 3,
       "scene_title": "Squid Swarm",
-      "start_sec": 86.107,
-      "end_sec": 93.738,
-      "duration_sec": 7.631,
+      "start_sec": 104.785,
+      "end_sec": 113.54,
+      "duration_sec": 8.755,
       "image": {
         "path": "images/s03_03.png",
         "status": "ready"
@@ -237,8 +1451,134 @@
       "audio": {
         "path": "voiceover/s03_03.mp3",
         "status": "ready",
-        "duration_sec": 7.131,
-        "words": []
+        "duration_sec": 8.255,
+        "words": [
+          {
+            "word": "Squid",
+            "start": 0.097,
+            "end": 0.498
+          },
+          {
+            "word": "are",
+            "start": 0.558,
+            "end": 0.68
+          },
+          {
+            "word": "some",
+            "start": 0.692,
+            "end": 0.837
+          },
+          {
+            "word": "of",
+            "start": 0.837,
+            "end": 0.874
+          },
+          {
+            "word": "the",
+            "start": 0.874,
+            "end": 0.934
+          },
+          {
+            "word": "fastest",
+            "start": 0.934,
+            "end": 1.663
+          },
+          {
+            "word": "animals",
+            "start": 1.663,
+            "end": 2.112
+          },
+          {
+            "word": "in",
+            "start": 2.124,
+            "end": 2.257
+          },
+          {
+            "word": "the",
+            "start": 2.257,
+            "end": 2.318
+          },
+          {
+            "word": "sea",
+            "start": 2.33,
+            "end": 2.779
+          },
+          {
+            "word": "They",
+            "start": 3.437,
+            "end": 3.558
+          },
+          {
+            "word": "shoot",
+            "start": 3.558,
+            "end": 3.862
+          },
+          {
+            "word": "water",
+            "start": 3.874,
+            "end": 4.42
+          },
+          {
+            "word": "out",
+            "start": 4.529,
+            "end": 4.675
+          },
+          {
+            "word": "of",
+            "start": 4.687,
+            "end": 4.736
+          },
+          {
+            "word": "a",
+            "start": 4.736,
+            "end": 4.784
+          },
+          {
+            "word": "funnel",
+            "start": 4.784,
+            "end": 5.209
+          },
+          {
+            "word": "to",
+            "start": 5.221,
+            "end": 5.306
+          },
+          {
+            "word": "blast",
+            "start": 5.306,
+            "end": 5.791
+          },
+          {
+            "word": "forward",
+            "start": 5.791,
+            "end": 6.228
+          },
+          {
+            "word": "like",
+            "start": 6.495,
+            "end": 6.605
+          },
+          {
+            "word": "a",
+            "start": 6.605,
+            "end": 6.641
+          },
+          {
+            "word": "living",
+            "start": 6.641,
+            "end": 7.054
+          },
+          {
+            "word": "jet",
+            "start": 7.054,
+            "end": 7.296
+          },
+          {
+            "word": "engine",
+            "start": 7.296,
+            "end": 7.648
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -248,9 +1588,9 @@
       "shot_id": "s03_04",
       "scene": 3,
       "scene_title": "Squid Swarm",
-      "start_sec": 93.738,
-      "end_sec": 101.709,
-      "duration_sec": 7.971,
+      "start_sec": 113.54,
+      "end_sec": 124.489,
+      "duration_sec": 10.949,
       "image": {
         "path": "images/s03_04.png",
         "status": "ready"
@@ -259,8 +1599,139 @@
       "audio": {
         "path": "voiceover/s03_04.mp3",
         "status": "ready",
-        "duration_sec": 7.471,
-        "words": []
+        "duration_sec": 10.449,
+        "words": [
+          {
+            "word": "Some",
+            "start": 0.097,
+            "end": 0.352
+          },
+          {
+            "word": "deep-sea",
+            "start": 0.437,
+            "end": 0.922
+          },
+          {
+            "word": "squid",
+            "start": 0.922,
+            "end": 1.371
+          },
+          {
+            "word": "can",
+            "start": 1.529,
+            "end": 1.723
+          },
+          {
+            "word": "even",
+            "start": 1.845,
+            "end": 2.099
+          },
+          {
+            "word": "flash",
+            "start": 2.099,
+            "end": 2.634
+          },
+          {
+            "word": "light",
+            "start": 2.634,
+            "end": 3.046
+          },
+          {
+            "word": "across",
+            "start": 3.119,
+            "end": 3.519
+          },
+          {
+            "word": "their",
+            "start": 3.519,
+            "end": 3.641
+          },
+          {
+            "word": "bodies",
+            "start": 3.653,
+            "end": 4.163
+          },
+          {
+            "word": "sending",
+            "start": 4.502,
+            "end": 4.818
+          },
+          {
+            "word": "signals",
+            "start": 4.83,
+            "end": 5.291
+          },
+          {
+            "word": "in",
+            "start": 5.291,
+            "end": 5.413
+          },
+          {
+            "word": "a",
+            "start": 5.413,
+            "end": 5.473
+          },
+          {
+            "word": "world",
+            "start": 5.485,
+            "end": 6.019
+          },
+          {
+            "word": "where",
+            "start": 6.165,
+            "end": 6.262
+          },
+          {
+            "word": "the",
+            "start": 6.262,
+            "end": 6.371
+          },
+          {
+            "word": "only",
+            "start": 6.444,
+            "end": 6.76
+          },
+          {
+            "word": "light",
+            "start": 6.76,
+            "end": 7.16
+          },
+          {
+            "word": "is",
+            "start": 7.294,
+            "end": 7.391
+          },
+          {
+            "word": "the",
+            "start": 7.403,
+            "end": 7.524
+          },
+          {
+            "word": "light",
+            "start": 7.536,
+            "end": 7.937
+          },
+          {
+            "word": "that",
+            "start": 8.01,
+            "end": 8.216
+          },
+          {
+            "word": "animals",
+            "start": 8.216,
+            "end": 8.714
+          },
+          {
+            "word": "make",
+            "start": 8.786,
+            "end": 9.041
+          },
+          {
+            "word": "themselves",
+            "start": 9.053,
+            "end": 9.842
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -270,9 +1741,9 @@
       "shot_id": "s04_01",
       "scene": 4,
       "scene_title": "Cockatoo Squid",
-      "start_sec": 101.709,
-      "end_sec": 111.535,
-      "duration_sec": 9.826,
+      "start_sec": 124.489,
+      "end_sec": 135.908,
+      "duration_sec": 11.419,
       "image": {
         "path": "images/s04_01.png",
         "status": "ready"
@@ -281,8 +1752,129 @@
       "audio": {
         "path": "voiceover/s04_01.mp3",
         "status": "ready",
-        "duration_sec": 9.326,
-        "words": []
+        "duration_sec": 10.919,
+        "words": [
+          {
+            "word": "Number",
+            "start": 0.106,
+            "end": 0.399
+          },
+          {
+            "word": "seven",
+            "start": 0.399,
+            "end": 0.838
+          },
+          {
+            "word": "the",
+            "start": 1.223,
+            "end": 1.316
+          },
+          {
+            "word": "cockatoo",
+            "start": 1.317,
+            "end": 1.968
+          },
+          {
+            "word": "squid",
+            "start": 1.981,
+            "end": 2.5
+          },
+          {
+            "word": "It's",
+            "start": 3.515,
+            "end": 3.6
+          },
+          {
+            "word": "part",
+            "start": 3.612,
+            "end": 3.782
+          },
+          {
+            "word": "of",
+            "start": 3.782,
+            "end": 3.818
+          },
+          {
+            "word": "a",
+            "start": 3.818,
+            "end": 3.867
+          },
+          {
+            "word": "family",
+            "start": 3.879,
+            "end": 4.352
+          },
+          {
+            "word": "of",
+            "start": 4.352,
+            "end": 4.413
+          },
+          {
+            "word": "glass",
+            "start": 4.413,
+            "end": 4.777
+          },
+          {
+            "word": "squids",
+            "start": 4.789,
+            "end": 5.335
+          },
+          {
+            "word": "and",
+            "start": 5.542,
+            "end": 5.699
+          },
+          {
+            "word": "you",
+            "start": 5.712,
+            "end": 5.821
+          },
+          {
+            "word": "can",
+            "start": 5.833,
+            "end": 5.93
+          },
+          {
+            "word": "see",
+            "start": 5.942,
+            "end": 6.197
+          },
+          {
+            "word": "why",
+            "start": 6.197,
+            "end": 6.622
+          },
+          {
+            "word": "Its",
+            "start": 7.308,
+            "end": 7.428
+          },
+          {
+            "word": "body",
+            "start": 7.428,
+            "end": 8.026
+          },
+          {
+            "word": "is",
+            "start": 8.12,
+            "end": 8.306
+          },
+          {
+            "word": "almost",
+            "start": 8.319,
+            "end": 8.705
+          },
+          {
+            "word": "completely",
+            "start": 8.705,
+            "end": 9.396
+          },
+          {
+            "word": "transparent",
+            "start": 9.396,
+            "end": 10.261
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "7. COCKATOO SQUID",
@@ -292,9 +1884,9 @@
       "shot_id": "s04_02",
       "scene": 4,
       "scene_title": "Cockatoo Squid",
-      "start_sec": 111.535,
-      "end_sec": 120.682,
-      "duration_sec": 9.147,
+      "start_sec": 135.908,
+      "end_sec": 146.7,
+      "duration_sec": 10.792,
       "image": {
         "path": "images/s04_02.png",
         "status": "ready"
@@ -303,8 +1895,169 @@
       "audio": {
         "path": "voiceover/s04_02.mp3",
         "status": "ready",
-        "duration_sec": 8.647,
-        "words": []
+        "duration_sec": 10.292,
+        "words": [
+          {
+            "word": "Look",
+            "start": 0.093,
+            "end": 0.199
+          },
+          {
+            "word": "at",
+            "start": 0.199,
+            "end": 0.266
+          },
+          {
+            "word": "those",
+            "start": 0.266,
+            "end": 0.479
+          },
+          {
+            "word": "eyes",
+            "start": 0.479,
+            "end": 0.984
+          },
+          {
+            "word": "They",
+            "start": 2.519,
+            "end": 2.568
+          },
+          {
+            "word": "sit",
+            "start": 2.568,
+            "end": 2.725
+          },
+          {
+            "word": "on",
+            "start": 2.725,
+            "end": 2.847
+          },
+          {
+            "word": "top",
+            "start": 2.859,
+            "end": 3.114
+          },
+          {
+            "word": "of",
+            "start": 3.114,
+            "end": 3.174
+          },
+          {
+            "word": "the",
+            "start": 3.174,
+            "end": 3.223
+          },
+          {
+            "word": "body",
+            "start": 3.223,
+            "end": 3.563
+          },
+          {
+            "word": "like",
+            "start": 3.563,
+            "end": 3.684
+          },
+          {
+            "word": "a",
+            "start": 3.684,
+            "end": 3.733
+          },
+          {
+            "word": "pair",
+            "start": 3.745,
+            "end": 4.012
+          },
+          {
+            "word": "of",
+            "start": 4.024,
+            "end": 4.097
+          },
+          {
+            "word": "headlights",
+            "start": 4.097,
+            "end": 4.813
+          },
+          {
+            "word": "and",
+            "start": 4.983,
+            "end": 5.153
+          },
+          {
+            "word": "under",
+            "start": 5.165,
+            "end": 5.359
+          },
+          {
+            "word": "them",
+            "start": 5.359,
+            "end": 5.541
+          },
+          {
+            "word": "are",
+            "start": 5.602,
+            "end": 5.699
+          },
+          {
+            "word": "little",
+            "start": 5.699,
+            "end": 6.002
+          },
+          {
+            "word": "lights",
+            "start": 6.002,
+            "end": 6.366
+          },
+          {
+            "word": "that",
+            "start": 6.378,
+            "end": 6.572
+          },
+          {
+            "word": "glow",
+            "start": 6.585,
+            "end": 7.094
+          },
+          {
+            "word": "downward",
+            "start": 7.252,
+            "end": 7.822
+          },
+          {
+            "word": "to",
+            "start": 7.835,
+            "end": 7.92
+          },
+          {
+            "word": "hide",
+            "start": 7.932,
+            "end": 8.211
+          },
+          {
+            "word": "its",
+            "start": 8.211,
+            "end": 8.308
+          },
+          {
+            "word": "shadow",
+            "start": 8.32,
+            "end": 8.769
+          },
+          {
+            "word": "from",
+            "start": 8.769,
+            "end": 8.927
+          },
+          {
+            "word": "hunters",
+            "start": 8.927,
+            "end": 9.267
+          },
+          {
+            "word": "below",
+            "start": 9.267,
+            "end": 9.704
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -314,9 +2067,9 @@
       "shot_id": "s04_03",
       "scene": 4,
       "scene_title": "Cockatoo Squid",
-      "start_sec": 120.682,
-      "end_sec": 126.328,
-      "duration_sec": 5.646,
+      "start_sec": 146.7,
+      "end_sec": 153.94,
+      "duration_sec": 7.24,
       "image": {
         "path": "images/s04_03.png",
         "status": "ready"
@@ -325,8 +2078,114 @@
       "audio": {
         "path": "voiceover/s04_03.mp3",
         "status": "ready",
-        "duration_sec": 5.146,
-        "words": []
+        "duration_sec": 6.74,
+        "words": [
+          {
+            "word": "Some",
+            "start": 0.109,
+            "end": 0.315
+          },
+          {
+            "word": "glass",
+            "start": 0.316,
+            "end": 0.716
+          },
+          {
+            "word": "squid",
+            "start": 0.728,
+            "end": 1.189
+          },
+          {
+            "word": "can",
+            "start": 1.468,
+            "end": 1.602
+          },
+          {
+            "word": "even",
+            "start": 1.614,
+            "end": 1.905
+          },
+          {
+            "word": "pull",
+            "start": 1.905,
+            "end": 2.136
+          },
+          {
+            "word": "their",
+            "start": 2.136,
+            "end": 2.282
+          },
+          {
+            "word": "heads",
+            "start": 2.282,
+            "end": 2.549
+          },
+          {
+            "word": "into",
+            "start": 2.549,
+            "end": 2.646
+          },
+          {
+            "word": "their",
+            "start": 2.646,
+            "end": 2.767
+          },
+          {
+            "word": "bodies",
+            "start": 2.767,
+            "end": 3.35
+          },
+          {
+            "word": "and",
+            "start": 3.532,
+            "end": 3.689
+          },
+          {
+            "word": "puff",
+            "start": 3.701,
+            "end": 4.041
+          },
+          {
+            "word": "up",
+            "start": 4.041,
+            "end": 4.199
+          },
+          {
+            "word": "like",
+            "start": 4.211,
+            "end": 4.333
+          },
+          {
+            "word": "a",
+            "start": 4.333,
+            "end": 4.381
+          },
+          {
+            "word": "balloon",
+            "start": 4.381,
+            "end": 4.83
+          },
+          {
+            "word": "when",
+            "start": 4.976,
+            "end": 5.085
+          },
+          {
+            "word": "they",
+            "start": 5.085,
+            "end": 5.194
+          },
+          {
+            "word": "feel",
+            "start": 5.194,
+            "end": 5.607
+          },
+          {
+            "word": "threatened",
+            "start": 5.619,
+            "end": 6.129
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -336,9 +2195,9 @@
       "shot_id": "s04_04",
       "scene": 4,
       "scene_title": "Cockatoo Squid",
-      "start_sec": 126.328,
-      "end_sec": 135.919,
-      "duration_sec": 9.591,
+      "start_sec": 153.94,
+      "end_sec": 165.307,
+      "duration_sec": 11.367,
       "image": {
         "path": "images/s04_04.png",
         "status": "ready"
@@ -347,8 +2206,179 @@
       "audio": {
         "path": "voiceover/s04_04.mp3",
         "status": "ready",
-        "duration_sec": 9.091,
-        "words": []
+        "duration_sec": 10.867,
+        "words": [
+          {
+            "word": "Many",
+            "start": 0.085,
+            "end": 0.291
+          },
+          {
+            "word": "glass",
+            "start": 0.291,
+            "end": 0.765
+          },
+          {
+            "word": "squid",
+            "start": 0.765,
+            "end": 1.189
+          },
+          {
+            "word": "fill",
+            "start": 1.201,
+            "end": 1.481
+          },
+          {
+            "word": "a",
+            "start": 1.493,
+            "end": 1.578
+          },
+          {
+            "word": "big",
+            "start": 1.711,
+            "end": 1.99
+          },
+          {
+            "word": "chamber",
+            "start": 1.99,
+            "end": 2.366
+          },
+          {
+            "word": "in",
+            "start": 2.366,
+            "end": 2.415
+          },
+          {
+            "word": "their",
+            "start": 2.427,
+            "end": 2.549
+          },
+          {
+            "word": "bodies",
+            "start": 2.561,
+            "end": 2.973
+          },
+          {
+            "word": "with",
+            "start": 2.973,
+            "end": 3.082
+          },
+          {
+            "word": "a",
+            "start": 3.095,
+            "end": 3.143
+          },
+          {
+            "word": "lighter",
+            "start": 3.155,
+            "end": 3.653
+          },
+          {
+            "word": "liquid",
+            "start": 3.665,
+            "end": 4.114
+          },
+          {
+            "word": "rich",
+            "start": 4.126,
+            "end": 4.539
+          },
+          {
+            "word": "in",
+            "start": 4.648,
+            "end": 4.733
+          },
+          {
+            "word": "ammonia",
+            "start": 4.733,
+            "end": 5.267
+          },
+          {
+            "word": "It",
+            "start": 5.933,
+            "end": 5.994
+          },
+          {
+            "word": "works",
+            "start": 5.994,
+            "end": 6.176
+          },
+          {
+            "word": "like",
+            "start": 6.176,
+            "end": 6.297
+          },
+          {
+            "word": "a",
+            "start": 6.297,
+            "end": 6.382
+          },
+          {
+            "word": "built-in",
+            "start": 6.394,
+            "end": 6.965
+          },
+          {
+            "word": "float",
+            "start": 6.965,
+            "end": 7.462
+          },
+          {
+            "word": "so",
+            "start": 7.826,
+            "end": 7.923
+          },
+          {
+            "word": "they",
+            "start": 7.923,
+            "end": 8.045
+          },
+          {
+            "word": "can",
+            "start": 8.057,
+            "end": 8.178
+          },
+          {
+            "word": "hang",
+            "start": 8.178,
+            "end": 8.615
+          },
+          {
+            "word": "in",
+            "start": 8.627,
+            "end": 8.676
+          },
+          {
+            "word": "the",
+            "start": 8.676,
+            "end": 8.761
+          },
+          {
+            "word": "water",
+            "start": 8.761,
+            "end": 9.125
+          },
+          {
+            "word": "without",
+            "start": 9.125,
+            "end": 9.477
+          },
+          {
+            "word": "swimming",
+            "start": 9.489,
+            "end": 9.902
+          },
+          {
+            "word": "at",
+            "start": 9.902,
+            "end": 9.962
+          },
+          {
+            "word": "all",
+            "start": 9.962,
+            "end": 10.266
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -358,9 +2388,9 @@
       "shot_id": "s05_01",
       "scene": 5,
       "scene_title": "Whiplash Squid",
-      "start_sec": 135.919,
-      "end_sec": 145.483,
-      "duration_sec": 9.564,
+      "start_sec": 165.307,
+      "end_sec": 176.674,
+      "duration_sec": 11.367,
       "image": {
         "path": "images/s05_01.png",
         "status": "ready"
@@ -369,8 +2399,119 @@
       "audio": {
         "path": "voiceover/s05_01.mp3",
         "status": "ready",
-        "duration_sec": 9.064,
-        "words": []
+        "duration_sec": 10.867,
+        "words": [
+          {
+            "word": "Number",
+            "start": 0.106,
+            "end": 0.386
+          },
+          {
+            "word": "six",
+            "start": 0.399,
+            "end": 1.077
+          },
+          {
+            "word": "the",
+            "start": 1.263,
+            "end": 1.383
+          },
+          {
+            "word": "whiplash",
+            "start": 1.396,
+            "end": 1.928
+          },
+          {
+            "word": "squid",
+            "start": 1.928,
+            "end": 2.407
+          },
+          {
+            "word": "Watch",
+            "start": 3.464,
+            "end": 3.704
+          },
+          {
+            "word": "those",
+            "start": 3.704,
+            "end": 3.93
+          },
+          {
+            "word": "arms",
+            "start": 3.93,
+            "end": 4.448
+          },
+          {
+            "word": "Two",
+            "start": 5.877,
+            "end": 6.071
+          },
+          {
+            "word": "of",
+            "start": 6.071,
+            "end": 6.132
+          },
+          {
+            "word": "them",
+            "start": 6.144,
+            "end": 6.314
+          },
+          {
+            "word": "are",
+            "start": 6.326,
+            "end": 6.435
+          },
+          {
+            "word": "incredibly",
+            "start": 6.435,
+            "end": 7.115
+          },
+          {
+            "word": "long",
+            "start": 7.115,
+            "end": 7.588
+          },
+          {
+            "word": "trailing",
+            "start": 7.855,
+            "end": 8.219
+          },
+          {
+            "word": "behind",
+            "start": 8.219,
+            "end": 8.632
+          },
+          {
+            "word": "it",
+            "start": 8.632,
+            "end": 8.705
+          },
+          {
+            "word": "like",
+            "start": 8.705,
+            "end": 8.862
+          },
+          {
+            "word": "strands",
+            "start": 8.863,
+            "end": 9.445
+          },
+          {
+            "word": "of",
+            "start": 9.445,
+            "end": 9.53
+          },
+          {
+            "word": "red",
+            "start": 9.53,
+            "end": 9.748
+          },
+          {
+            "word": "spaghetti",
+            "start": 9.748,
+            "end": 10.295
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "6. WHIPLASH SQUID",
@@ -380,9 +2521,9 @@
       "shot_id": "s05_02",
       "scene": 5,
       "scene_title": "Whiplash Squid",
-      "start_sec": 145.483,
-      "end_sec": 153.637,
-      "duration_sec": 8.154,
+      "start_sec": 176.674,
+      "end_sec": 186.474,
+      "duration_sec": 9.8,
       "image": {
         "path": "images/s05_02.png",
         "status": "ready"
@@ -391,8 +2532,134 @@
       "audio": {
         "path": "voiceover/s05_02.mp3",
         "status": "ready",
-        "duration_sec": 7.654,
-        "words": []
+        "duration_sec": 9.3,
+        "words": [
+          {
+            "word": "Scientists",
+            "start": 0.097,
+            "end": 0.752
+          },
+          {
+            "word": "think",
+            "start": 0.752,
+            "end": 0.934
+          },
+          {
+            "word": "it",
+            "start": 0.934,
+            "end": 0.995
+          },
+          {
+            "word": "hangs",
+            "start": 0.995,
+            "end": 1.456
+          },
+          {
+            "word": "in",
+            "start": 1.468,
+            "end": 1.517
+          },
+          {
+            "word": "the",
+            "start": 1.517,
+            "end": 1.578
+          },
+          {
+            "word": "water",
+            "start": 1.59,
+            "end": 2.063
+          },
+          {
+            "word": "and",
+            "start": 2.33,
+            "end": 2.415
+          },
+          {
+            "word": "lets",
+            "start": 2.415,
+            "end": 2.597
+          },
+          {
+            "word": "those",
+            "start": 2.597,
+            "end": 2.816
+          },
+          {
+            "word": "sticky",
+            "start": 2.828,
+            "end": 3.325
+          },
+          {
+            "word": "tentacles",
+            "start": 3.337,
+            "end": 3.968
+          },
+          {
+            "word": "dangle",
+            "start": 4.078,
+            "end": 4.417
+          },
+          {
+            "word": "below",
+            "start": 4.417,
+            "end": 4.879
+          },
+          {
+            "word": "like",
+            "start": 5.352,
+            "end": 5.498
+          },
+          {
+            "word": "fishing",
+            "start": 5.51,
+            "end": 5.934
+          },
+          {
+            "word": "lines",
+            "start": 5.947,
+            "end": 6.456
+          },
+          {
+            "word": "waiting",
+            "start": 6.711,
+            "end": 6.99
+          },
+          {
+            "word": "for",
+            "start": 7.002,
+            "end": 7.124
+          },
+          {
+            "word": "something",
+            "start": 7.124,
+            "end": 7.439
+          },
+          {
+            "word": "small",
+            "start": 7.451,
+            "end": 7.913
+          },
+          {
+            "word": "to",
+            "start": 7.925,
+            "end": 8.022
+          },
+          {
+            "word": "bump",
+            "start": 8.034,
+            "end": 8.301
+          },
+          {
+            "word": "into",
+            "start": 8.313,
+            "end": 8.507
+          },
+          {
+            "word": "them",
+            "start": 8.507,
+            "end": 8.689
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -402,9 +2669,9 @@
       "shot_id": "s05_03",
       "scene": 5,
       "scene_title": "Whiplash Squid",
-      "start_sec": 153.637,
-      "end_sec": 164.717,
-      "duration_sec": 11.08,
+      "start_sec": 186.474,
+      "end_sec": 200.453,
+      "duration_sec": 13.979,
       "image": {
         "path": "images/s05_03.png",
         "status": "ready"
@@ -413,8 +2680,164 @@
       "audio": {
         "path": "voiceover/s05_03.mp3",
         "status": "ready",
-        "duration_sec": 10.58,
-        "words": []
+        "duration_sec": 13.479,
+        "words": [
+          {
+            "word": "And",
+            "start": 0.093,
+            "end": 0.186
+          },
+          {
+            "word": "notice",
+            "start": 0.186,
+            "end": 0.519
+          },
+          {
+            "word": "the",
+            "start": 0.519,
+            "end": 0.612
+          },
+          {
+            "word": "color",
+            "start": 0.625,
+            "end": 1.064
+          },
+          {
+            "word": "Deep",
+            "start": 2.507,
+            "end": 2.81
+          },
+          {
+            "word": "red",
+            "start": 2.81,
+            "end": 3.199
+          },
+          {
+            "word": "is",
+            "start": 3.478,
+            "end": 3.636
+          },
+          {
+            "word": "almost",
+            "start": 3.648,
+            "end": 4.121
+          },
+          {
+            "word": "invisible",
+            "start": 4.133,
+            "end": 4.691
+          },
+          {
+            "word": "down",
+            "start": 4.691,
+            "end": 5.007
+          },
+          {
+            "word": "here",
+            "start": 5.007,
+            "end": 5.359
+          },
+          {
+            "word": "because",
+            "start": 5.517,
+            "end": 5.941
+          },
+          {
+            "word": "red",
+            "start": 5.941,
+            "end": 6.233
+          },
+          {
+            "word": "light",
+            "start": 6.233,
+            "end": 6.451
+          },
+          {
+            "word": "from",
+            "start": 6.451,
+            "end": 6.585
+          },
+          {
+            "word": "the",
+            "start": 6.597,
+            "end": 6.67
+          },
+          {
+            "word": "surface",
+            "start": 6.682,
+            "end": 7.325
+          },
+          {
+            "word": "never",
+            "start": 7.446,
+            "end": 7.847
+          },
+          {
+            "word": "reaches",
+            "start": 7.847,
+            "end": 8.247
+          },
+          {
+            "word": "this",
+            "start": 8.259,
+            "end": 8.478
+          },
+          {
+            "word": "deep",
+            "start": 8.49,
+            "end": 8.866
+          },
+          {
+            "word": "To",
+            "start": 9.555,
+            "end": 9.628
+          },
+          {
+            "word": "a",
+            "start": 9.628,
+            "end": 9.713
+          },
+          {
+            "word": "predator",
+            "start": 9.725,
+            "end": 10.247
+          },
+          {
+            "word": "a",
+            "start": 10.708,
+            "end": 10.732
+          },
+          {
+            "word": "red",
+            "start": 10.732,
+            "end": 11.048
+          },
+          {
+            "word": "squid",
+            "start": 11.048,
+            "end": 11.46
+          },
+          {
+            "word": "is",
+            "start": 11.618,
+            "end": 11.74
+          },
+          {
+            "word": "basically",
+            "start": 11.752,
+            "end": 12.225
+          },
+          {
+            "word": "a",
+            "start": 12.225,
+            "end": 12.261
+          },
+          {
+            "word": "shadow",
+            "start": 12.274,
+            "end": 12.868
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -424,9 +2847,9 @@
       "shot_id": "s05_04",
       "scene": 5,
       "scene_title": "Whiplash Squid",
-      "start_sec": 164.717,
-      "end_sec": 172.975,
-      "duration_sec": 8.258,
+      "start_sec": 200.453,
+      "end_sec": 210.253,
+      "duration_sec": 9.8,
       "image": {
         "path": "images/s05_04.png",
         "status": "ready"
@@ -435,8 +2858,149 @@
       "audio": {
         "path": "voiceover/s05_04.mp3",
         "status": "ready",
-        "duration_sec": 7.758,
-        "words": []
+        "duration_sec": 9.3,
+        "words": [
+          {
+            "word": "They're",
+            "start": 0.097,
+            "end": 0.243
+          },
+          {
+            "word": "rarely",
+            "start": 0.243,
+            "end": 0.595
+          },
+          {
+            "word": "seen",
+            "start": 0.607,
+            "end": 0.849
+          },
+          {
+            "word": "alive",
+            "start": 0.85,
+            "end": 1.383
+          },
+          {
+            "word": "and",
+            "start": 1.796,
+            "end": 1.93
+          },
+          {
+            "word": "most",
+            "start": 1.93,
+            "end": 2.282
+          },
+          {
+            "word": "of",
+            "start": 2.282,
+            "end": 2.379
+          },
+          {
+            "word": "what",
+            "start": 2.391,
+            "end": 2.512
+          },
+          {
+            "word": "scientists",
+            "start": 2.512,
+            "end": 3.107
+          },
+          {
+            "word": "know",
+            "start": 3.107,
+            "end": 3.386
+          },
+          {
+            "word": "about",
+            "start": 3.386,
+            "end": 3.641
+          },
+          {
+            "word": "them",
+            "start": 3.641,
+            "end": 3.774
+          },
+          {
+            "word": "comes",
+            "start": 3.774,
+            "end": 4.09
+          },
+          {
+            "word": "from",
+            "start": 4.09,
+            "end": 4.248
+          },
+          {
+            "word": "just",
+            "start": 4.26,
+            "end": 4.43
+          },
+          {
+            "word": "a",
+            "start": 4.43,
+            "end": 4.454
+          },
+          {
+            "word": "handful",
+            "start": 4.466,
+            "end": 5.061
+          },
+          {
+            "word": "of",
+            "start": 5.061,
+            "end": 5.121
+          },
+          {
+            "word": "encounters",
+            "start": 5.121,
+            "end": 5.74
+          },
+          {
+            "word": "with",
+            "start": 5.813,
+            "end": 6.007
+          },
+          {
+            "word": "deep-sea",
+            "start": 6.104,
+            "end": 6.529
+          },
+          {
+            "word": "robots",
+            "start": 6.529,
+            "end": 7.16
+          },
+          {
+            "word": "like",
+            "start": 7.172,
+            "end": 7.318
+          },
+          {
+            "word": "the",
+            "start": 7.318,
+            "end": 7.403
+          },
+          {
+            "word": "one",
+            "start": 7.403,
+            "end": 7.767
+          },
+          {
+            "word": "that",
+            "start": 7.779,
+            "end": 7.913
+          },
+          {
+            "word": "filmed",
+            "start": 7.913,
+            "end": 8.301
+          },
+          {
+            "word": "this",
+            "start": 8.301,
+            "end": 8.701
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -446,9 +3010,9 @@
       "shot_id": "s06_01",
       "scene": 6,
       "scene_title": "Super Mom",
-      "start_sec": 172.975,
-      "end_sec": 179.927,
-      "duration_sec": 6.952,
+      "start_sec": 210.253,
+      "end_sec": 219.269,
+      "duration_sec": 9.016,
       "image": {
         "path": "images/s06_01.png",
         "status": "ready"
@@ -457,8 +3021,99 @@
       "audio": {
         "path": "voiceover/s06_01.mp3",
         "status": "ready",
-        "duration_sec": 6.452,
-        "words": []
+        "duration_sec": 8.516,
+        "words": [
+          {
+            "word": "Number",
+            "start": 0.106,
+            "end": 0.372
+          },
+          {
+            "word": "five",
+            "start": 0.386,
+            "end": 0.957
+          },
+          {
+            "word": "the",
+            "start": 1.37,
+            "end": 1.489
+          },
+          {
+            "word": "deep-sea",
+            "start": 1.503,
+            "end": 2.128
+          },
+          {
+            "word": "octopus",
+            "start": 2.274,
+            "end": 2.859
+          },
+          {
+            "word": "mom",
+            "start": 2.872,
+            "end": 3.231
+          },
+          {
+            "word": "And",
+            "start": 4.256,
+            "end": 4.336
+          },
+          {
+            "word": "her",
+            "start": 4.336,
+            "end": 4.496
+          },
+          {
+            "word": "story",
+            "start": 4.509,
+            "end": 4.921
+          },
+          {
+            "word": "might",
+            "start": 4.935,
+            "end": 5.24
+          },
+          {
+            "word": "be",
+            "start": 5.24,
+            "end": 5.347
+          },
+          {
+            "word": "the",
+            "start": 5.347,
+            "end": 5.413
+          },
+          {
+            "word": "most",
+            "start": 5.413,
+            "end": 5.746
+          },
+          {
+            "word": "extreme",
+            "start": 5.759,
+            "end": 6.597
+          },
+          {
+            "word": "in",
+            "start": 6.863,
+            "end": 6.943
+          },
+          {
+            "word": "the",
+            "start": 6.943,
+            "end": 7.022
+          },
+          {
+            "word": "animal",
+            "start": 7.022,
+            "end": 7.408
+          },
+          {
+            "word": "kingdom",
+            "start": 7.408,
+            "end": 7.873
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "5. THE SUPER MOM",
@@ -468,9 +3123,9 @@
       "shot_id": "s06_02",
       "scene": 6,
       "scene_title": "Super Mom",
-      "start_sec": 179.927,
-      "end_sec": 189.988,
-      "duration_sec": 10.061,
+      "start_sec": 219.269,
+      "end_sec": 231.446,
+      "duration_sec": 12.177,
       "image": {
         "path": "images/s06_02.png",
         "status": "ready"
@@ -479,8 +3134,154 @@
       "audio": {
         "path": "voiceover/s06_02.mp3",
         "status": "ready",
-        "duration_sec": 9.561,
-        "words": []
+        "duration_sec": 11.677,
+        "words": [
+          {
+            "word": "Scientists",
+            "start": 0.097,
+            "end": 0.704
+          },
+          {
+            "word": "once",
+            "start": 0.704,
+            "end": 1.092
+          },
+          {
+            "word": "watched",
+            "start": 1.092,
+            "end": 1.396
+          },
+          {
+            "word": "a",
+            "start": 1.408,
+            "end": 1.505
+          },
+          {
+            "word": "deep-sea",
+            "start": 1.614,
+            "end": 2.112
+          },
+          {
+            "word": "octopus",
+            "start": 2.124,
+            "end": 2.694
+          },
+          {
+            "word": "guard",
+            "start": 2.694,
+            "end": 2.949
+          },
+          {
+            "word": "her",
+            "start": 2.949,
+            "end": 3.119
+          },
+          {
+            "word": "eggs",
+            "start": 3.228,
+            "end": 3.677
+          },
+          {
+            "word": "on",
+            "start": 3.847,
+            "end": 3.956
+          },
+          {
+            "word": "a",
+            "start": 3.956,
+            "end": 4.029
+          },
+          {
+            "word": "rocky",
+            "start": 4.029,
+            "end": 4.502
+          },
+          {
+            "word": "ledge",
+            "start": 4.502,
+            "end": 4.879
+          },
+          {
+            "word": "for",
+            "start": 4.891,
+            "end": 5.049
+          },
+          {
+            "word": "four",
+            "start": 5.049,
+            "end": 5.57
+          },
+          {
+            "word": "and",
+            "start": 5.752,
+            "end": 5.801
+          },
+          {
+            "word": "a",
+            "start": 5.813,
+            "end": 5.837
+          },
+          {
+            "word": "half",
+            "start": 5.837,
+            "end": 6.165
+          },
+          {
+            "word": "years",
+            "start": 6.165,
+            "end": 6.711
+          },
+          {
+            "word": "That's",
+            "start": 7.373,
+            "end": 7.507
+          },
+          {
+            "word": "the",
+            "start": 7.519,
+            "end": 7.64
+          },
+          {
+            "word": "longest",
+            "start": 7.64,
+            "end": 8.32
+          },
+          {
+            "word": "brooding",
+            "start": 8.368,
+            "end": 8.769
+          },
+          {
+            "word": "period",
+            "start": 8.769,
+            "end": 9.23
+          },
+          {
+            "word": "ever",
+            "start": 9.242,
+            "end": 9.485
+          },
+          {
+            "word": "recorded",
+            "start": 9.497,
+            "end": 9.994
+          },
+          {
+            "word": "for",
+            "start": 10.116,
+            "end": 10.346
+          },
+          {
+            "word": "any",
+            "start": 10.468,
+            "end": 10.662
+          },
+          {
+            "word": "animal",
+            "start": 10.674,
+            "end": 11.075
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -490,9 +3291,9 @@
       "shot_id": "s06_03",
       "scene": 6,
       "scene_title": "Super Mom",
-      "start_sec": 189.988,
-      "end_sec": 203.001,
-      "duration_sec": 13.013,
+      "start_sec": 231.446,
+      "end_sec": 245.373,
+      "duration_sec": 13.927,
       "image": {
         "path": "images/s06_03.png",
         "status": "ready"
@@ -501,8 +3302,184 @@
       "audio": {
         "path": "voiceover/s06_03.mp3",
         "status": "ready",
-        "duration_sec": 12.513,
-        "words": []
+        "duration_sec": 13.427,
+        "words": [
+          {
+            "word": "During",
+            "start": 0.097,
+            "end": 0.316
+          },
+          {
+            "word": "all",
+            "start": 0.316,
+            "end": 0.485
+          },
+          {
+            "word": "that",
+            "start": 0.485,
+            "end": 0.704
+          },
+          {
+            "word": "time",
+            "start": 0.704,
+            "end": 1.068
+          },
+          {
+            "word": "she",
+            "start": 1.493,
+            "end": 1.65
+          },
+          {
+            "word": "never",
+            "start": 1.651,
+            "end": 1.954
+          },
+          {
+            "word": "left",
+            "start": 1.954,
+            "end": 2.391
+          },
+          {
+            "word": "and",
+            "start": 2.634,
+            "end": 2.694
+          },
+          {
+            "word": "she",
+            "start": 2.706,
+            "end": 2.864
+          },
+          {
+            "word": "was",
+            "start": 2.864,
+            "end": 2.985
+          },
+          {
+            "word": "never",
+            "start": 2.985,
+            "end": 3.228
+          },
+          {
+            "word": "seen",
+            "start": 3.228,
+            "end": 3.532
+          },
+          {
+            "word": "eating",
+            "start": 3.532,
+            "end": 3.823
+          },
+          {
+            "word": "She",
+            "start": 4.493,
+            "end": 4.614
+          },
+          {
+            "word": "just",
+            "start": 4.614,
+            "end": 4.796
+          },
+          {
+            "word": "cleaned",
+            "start": 4.796,
+            "end": 5.306
+          },
+          {
+            "word": "and",
+            "start": 5.391,
+            "end": 5.5
+          },
+          {
+            "word": "protected",
+            "start": 5.5,
+            "end": 5.986
+          },
+          {
+            "word": "her",
+            "start": 5.986,
+            "end": 6.119
+          },
+          {
+            "word": "eggs",
+            "start": 6.119,
+            "end": 6.544
+          },
+          {
+            "word": "until",
+            "start": 6.932,
+            "end": 7.139
+          },
+          {
+            "word": "they",
+            "start": 7.151,
+            "end": 7.236
+          },
+          {
+            "word": "finally",
+            "start": 7.236,
+            "end": 7.661
+          },
+          {
+            "word": "hatched",
+            "start": 7.661,
+            "end": 8.231
+          },
+          {
+            "word": "Then",
+            "start": 8.889,
+            "end": 9.108
+          },
+          {
+            "word": "like",
+            "start": 9.326,
+            "end": 9.484
+          },
+          {
+            "word": "most",
+            "start": 9.484,
+            "end": 9.787
+          },
+          {
+            "word": "octopus",
+            "start": 9.884,
+            "end": 10.358
+          },
+          {
+            "word": "mothers",
+            "start": 10.358,
+            "end": 10.964
+          },
+          {
+            "word": "her",
+            "start": 11.159,
+            "end": 11.304
+          },
+          {
+            "word": "life",
+            "start": 11.304,
+            "end": 11.85
+          },
+          {
+            "word": "came",
+            "start": 11.996,
+            "end": 12.251
+          },
+          {
+            "word": "to",
+            "start": 12.263,
+            "end": 12.396
+          },
+          {
+            "word": "an",
+            "start": 12.409,
+            "end": 12.518
+          },
+          {
+            "word": "end",
+            "start": 12.53,
+            "end": 12.833
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -512,9 +3489,9 @@
       "shot_id": "s06_04",
       "scene": 6,
       "scene_title": "Super Mom",
-      "start_sec": 203.001,
-      "end_sec": 215.961,
-      "duration_sec": 12.96,
+      "start_sec": 245.373,
+      "end_sec": 259.822,
+      "duration_sec": 14.449,
       "image": {
         "path": "images/s06_04.png",
         "status": "ready"
@@ -523,8 +3500,204 @@
       "audio": {
         "path": "voiceover/s06_04.mp3",
         "status": "ready",
-        "duration_sec": 12.46,
-        "words": []
+        "duration_sec": 13.949,
+        "words": [
+          {
+            "word": "Scientists",
+            "start": 0.097,
+            "end": 0.68
+          },
+          {
+            "word": "think",
+            "start": 0.68,
+            "end": 0.934
+          },
+          {
+            "word": "the",
+            "start": 0.947,
+            "end": 1.068
+          },
+          {
+            "word": "cold",
+            "start": 1.08,
+            "end": 1.481
+          },
+          {
+            "word": "slows",
+            "start": 1.493,
+            "end": 2.233
+          },
+          {
+            "word": "everything",
+            "start": 2.379,
+            "end": 2.828
+          },
+          {
+            "word": "down",
+            "start": 2.828,
+            "end": 3.349
+          },
+          {
+            "word": "from",
+            "start": 3.75,
+            "end": 3.859
+          },
+          {
+            "word": "the",
+            "start": 3.859,
+            "end": 3.908
+          },
+          {
+            "word": "mother's",
+            "start": 3.92,
+            "end": 4.248
+          },
+          {
+            "word": "body",
+            "start": 4.26,
+            "end": 4.587
+          },
+          {
+            "word": "to",
+            "start": 4.587,
+            "end": 4.672
+          },
+          {
+            "word": "the",
+            "start": 4.672,
+            "end": 4.769
+          },
+          {
+            "word": "growth",
+            "start": 4.769,
+            "end": 5.146
+          },
+          {
+            "word": "of",
+            "start": 5.158,
+            "end": 5.206
+          },
+          {
+            "word": "her",
+            "start": 5.206,
+            "end": 5.315
+          },
+          {
+            "word": "babies",
+            "start": 5.316,
+            "end": 5.898
+          },
+          {
+            "word": "And",
+            "start": 6.566,
+            "end": 6.633
+          },
+          {
+            "word": "that",
+            "start": 6.646,
+            "end": 6.846
+          },
+          {
+            "word": "long",
+            "start": 6.846,
+            "end": 7.112
+          },
+          {
+            "word": "wait",
+            "start": 7.112,
+            "end": 7.391
+          },
+          {
+            "word": "pays",
+            "start": 7.404,
+            "end": 7.71
+          },
+          {
+            "word": "off",
+            "start": 7.71,
+            "end": 8.136
+          },
+          {
+            "word": "When",
+            "start": 9.171,
+            "end": 9.244
+          },
+          {
+            "word": "the",
+            "start": 9.256,
+            "end": 9.292
+          },
+          {
+            "word": "young",
+            "start": 9.305,
+            "end": 9.584
+          },
+          {
+            "word": "finally",
+            "start": 9.584,
+            "end": 10.057
+          },
+          {
+            "word": "hatch",
+            "start": 10.069,
+            "end": 10.639
+          },
+          {
+            "word": "they",
+            "start": 10.87,
+            "end": 10.991
+          },
+          {
+            "word": "come",
+            "start": 10.991,
+            "end": 11.137
+          },
+          {
+            "word": "out",
+            "start": 11.149,
+            "end": 11.368
+          },
+          {
+            "word": "big",
+            "start": 11.368,
+            "end": 11.707
+          },
+          {
+            "word": "and",
+            "start": 11.829,
+            "end": 11.962
+          },
+          {
+            "word": "ready",
+            "start": 11.974,
+            "end": 12.169
+          },
+          {
+            "word": "to",
+            "start": 12.169,
+            "end": 12.254
+          },
+          {
+            "word": "survive",
+            "start": 12.266,
+            "end": 12.848
+          },
+          {
+            "word": "on",
+            "start": 12.86,
+            "end": 12.945
+          },
+          {
+            "word": "their",
+            "start": 12.945,
+            "end": 13.115
+          },
+          {
+            "word": "own",
+            "start": 13.115,
+            "end": 13.358
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -534,9 +3707,9 @@
       "shot_id": "s07_01",
       "scene": 7,
       "scene_title": "Dumbo Octopus",
-      "start_sec": 215.961,
-      "end_sec": 225.108,
-      "duration_sec": 9.147,
+      "start_sec": 259.822,
+      "end_sec": 271.45,
+      "duration_sec": 11.628,
       "image": {
         "path": "images/s07_01.png",
         "status": "ready"
@@ -545,8 +3718,129 @@
       "audio": {
         "path": "voiceover/s07_01.mp3",
         "status": "ready",
-        "duration_sec": 8.647,
-        "words": []
+        "duration_sec": 11.128,
+        "words": [
+          {
+            "word": "Number",
+            "start": 0.106,
+            "end": 0.359
+          },
+          {
+            "word": "four",
+            "start": 0.359,
+            "end": 0.758
+          },
+          {
+            "word": "the",
+            "start": 1.29,
+            "end": 1.383
+          },
+          {
+            "word": "dumbo",
+            "start": 1.383,
+            "end": 1.782
+          },
+          {
+            "word": "octopus",
+            "start": 1.795,
+            "end": 2.673
+          },
+          {
+            "word": "Those",
+            "start": 3.719,
+            "end": 3.913
+          },
+          {
+            "word": "flapping",
+            "start": 3.925,
+            "end": 4.581
+          },
+          {
+            "word": "ear-like",
+            "start": 4.678,
+            "end": 5.163
+          },
+          {
+            "word": "fins",
+            "start": 5.163,
+            "end": 5.673
+          },
+          {
+            "word": "are",
+            "start": 5.685,
+            "end": 5.819
+          },
+          {
+            "word": "how",
+            "start": 5.819,
+            "end": 6.073
+          },
+          {
+            "word": "it",
+            "start": 6.073,
+            "end": 6.134
+          },
+          {
+            "word": "swims",
+            "start": 6.134,
+            "end": 6.838
+          },
+          {
+            "word": "gently",
+            "start": 7.105,
+            "end": 7.481
+          },
+          {
+            "word": "rowing",
+            "start": 7.481,
+            "end": 7.918
+          },
+          {
+            "word": "through",
+            "start": 7.918,
+            "end": 8.1
+          },
+          {
+            "word": "the",
+            "start": 8.112,
+            "end": 8.209
+          },
+          {
+            "word": "water",
+            "start": 8.209,
+            "end": 8.61
+          },
+          {
+            "word": "like",
+            "start": 8.78,
+            "end": 8.889
+          },
+          {
+            "word": "a",
+            "start": 8.901,
+            "end": 8.95
+          },
+          {
+            "word": "tiny",
+            "start": 8.95,
+            "end": 9.387
+          },
+          {
+            "word": "ghost",
+            "start": 9.399,
+            "end": 9.738
+          },
+          {
+            "word": "with",
+            "start": 9.751,
+            "end": 9.872
+          },
+          {
+            "word": "wings",
+            "start": 9.884,
+            "end": 10.515
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "4. DUMBO OCTOPUS",
@@ -556,9 +3850,9 @@
       "shot_id": "s07_02",
       "scene": 7,
       "scene_title": "Dumbo Octopus",
-      "start_sec": 225.108,
-      "end_sec": 231.303,
-      "duration_sec": 6.195,
+      "start_sec": 271.45,
+      "end_sec": 279.656,
+      "duration_sec": 8.206,
       "image": {
         "path": "images/s07_02.png",
         "status": "ready"
@@ -567,8 +3861,99 @@
       "audio": {
         "path": "voiceover/s07_02.mp3",
         "status": "ready",
-        "duration_sec": 5.695,
-        "words": []
+        "duration_sec": 7.706,
+        "words": [
+          {
+            "word": "Dumbos",
+            "start": 0.097,
+            "end": 0.667
+          },
+          {
+            "word": "live",
+            "start": 0.68,
+            "end": 1.044
+          },
+          {
+            "word": "deeper",
+            "start": 1.141,
+            "end": 1.505
+          },
+          {
+            "word": "than",
+            "start": 1.517,
+            "end": 1.663
+          },
+          {
+            "word": "almost",
+            "start": 1.675,
+            "end": 2.16
+          },
+          {
+            "word": "any",
+            "start": 2.269,
+            "end": 2.524
+          },
+          {
+            "word": "other",
+            "start": 2.536,
+            "end": 2.767
+          },
+          {
+            "word": "octopus",
+            "start": 2.767,
+            "end": 3.495
+          },
+          {
+            "word": "and",
+            "start": 3.896,
+            "end": 4.029
+          },
+          {
+            "word": "some",
+            "start": 4.041,
+            "end": 4.235
+          },
+          {
+            "word": "have",
+            "start": 4.235,
+            "end": 4.308
+          },
+          {
+            "word": "been",
+            "start": 4.308,
+            "end": 4.43
+          },
+          {
+            "word": "spotted",
+            "start": 4.442,
+            "end": 4.927
+          },
+          {
+            "word": "nearly",
+            "start": 4.939,
+            "end": 5.413
+          },
+          {
+            "word": "seven",
+            "start": 5.583,
+            "end": 6.056
+          },
+          {
+            "word": "thousand",
+            "start": 6.068,
+            "end": 6.468
+          },
+          {
+            "word": "meters",
+            "start": 6.481,
+            "end": 6.748
+          },
+          {
+            "word": "down",
+            "start": 6.76,
+            "end": 7.112
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -578,9 +3963,9 @@
       "shot_id": "s07_03",
       "scene": 7,
       "scene_title": "Dumbo Octopus",
-      "start_sec": 231.303,
-      "end_sec": 242.33,
-      "duration_sec": 11.027,
+      "start_sec": 279.656,
+      "end_sec": 293.034,
+      "duration_sec": 13.378,
       "image": {
         "path": "images/s07_03.png",
         "status": "ready"
@@ -589,8 +3974,169 @@
       "audio": {
         "path": "voiceover/s07_03.mp3",
         "status": "ready",
-        "duration_sec": 10.527,
-        "words": []
+        "duration_sec": 12.878,
+        "words": [
+          {
+            "word": "Their",
+            "start": 0.097,
+            "end": 0.243
+          },
+          {
+            "word": "arms",
+            "start": 0.243,
+            "end": 0.522
+          },
+          {
+            "word": "are",
+            "start": 0.522,
+            "end": 0.595
+          },
+          {
+            "word": "lined",
+            "start": 0.607,
+            "end": 0.947
+          },
+          {
+            "word": "with",
+            "start": 0.947,
+            "end": 1.068
+          },
+          {
+            "word": "tiny",
+            "start": 1.068,
+            "end": 1.541
+          },
+          {
+            "word": "finger-like",
+            "start": 1.553,
+            "end": 2.172
+          },
+          {
+            "word": "hairs",
+            "start": 2.172,
+            "end": 2.573
+          },
+          {
+            "word": "called",
+            "start": 2.585,
+            "end": 2.816
+          },
+          {
+            "word": "cirri",
+            "start": 2.828,
+            "end": 3.447
+          },
+          {
+            "word": "and",
+            "start": 3.847,
+            "end": 3.993
+          },
+          {
+            "word": "webbing",
+            "start": 3.993,
+            "end": 4.284
+          },
+          {
+            "word": "between",
+            "start": 4.284,
+            "end": 4.527
+          },
+          {
+            "word": "the",
+            "start": 4.539,
+            "end": 4.612
+          },
+          {
+            "word": "arms",
+            "start": 4.612,
+            "end": 5.061
+          },
+          {
+            "word": "turns",
+            "start": 5.133,
+            "end": 5.51
+          },
+          {
+            "word": "their",
+            "start": 5.51,
+            "end": 5.68
+          },
+          {
+            "word": "body",
+            "start": 5.692,
+            "end": 6.201
+          },
+          {
+            "word": "into",
+            "start": 6.323,
+            "end": 6.553
+          },
+          {
+            "word": "an",
+            "start": 6.566,
+            "end": 6.638
+          },
+          {
+            "word": "umbrella",
+            "start": 6.638,
+            "end": 7.233
+          },
+          {
+            "word": "Some",
+            "start": 7.901,
+            "end": 8.022
+          },
+          {
+            "word": "of",
+            "start": 8.022,
+            "end": 8.071
+          },
+          {
+            "word": "their",
+            "start": 8.071,
+            "end": 8.217
+          },
+          {
+            "word": "relatives",
+            "start": 8.217,
+            "end": 8.751
+          },
+          {
+            "word": "look",
+            "start": 8.836,
+            "end": 9.03
+          },
+          {
+            "word": "so",
+            "start": 9.042,
+            "end": 9.576
+          },
+          {
+            "word": "strange",
+            "start": 9.697,
+            "end": 10.522
+          },
+          {
+            "word": "they",
+            "start": 10.717,
+            "end": 10.85
+          },
+          {
+            "word": "barely",
+            "start": 10.899,
+            "end": 11.336
+          },
+          {
+            "word": "seem",
+            "start": 11.348,
+            "end": 11.736
+          },
+          {
+            "word": "real",
+            "start": 11.748,
+            "end": 12.258
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -600,9 +4146,9 @@
       "shot_id": "s07_04",
       "scene": 7,
       "scene_title": "Dumbo Octopus",
-      "start_sec": 242.33,
-      "end_sec": 251.999,
-      "duration_sec": 9.669,
+      "start_sec": 293.034,
+      "end_sec": 303.696,
+      "duration_sec": 10.662,
       "image": {
         "path": "images/s07_04.png",
         "status": "ready"
@@ -611,8 +4157,139 @@
       "audio": {
         "path": "voiceover/s07_04.mp3",
         "status": "ready",
-        "duration_sec": 9.169,
-        "words": []
+        "duration_sec": 10.162,
+        "words": [
+          {
+            "word": "Unlike",
+            "start": 0.073,
+            "end": 0.352
+          },
+          {
+            "word": "most",
+            "start": 0.352,
+            "end": 0.619
+          },
+          {
+            "word": "octopuses",
+            "start": 0.631,
+            "end": 1.311
+          },
+          {
+            "word": "dumbos",
+            "start": 1.529,
+            "end": 2.051
+          },
+          {
+            "word": "don't",
+            "start": 2.051,
+            "end": 2.233
+          },
+          {
+            "word": "have",
+            "start": 2.245,
+            "end": 2.5
+          },
+          {
+            "word": "ink",
+            "start": 2.609,
+            "end": 2.755
+          },
+          {
+            "word": "sacs",
+            "start": 2.767,
+            "end": 3.495
+          },
+          {
+            "word": "Down",
+            "start": 4.145,
+            "end": 4.448
+          },
+          {
+            "word": "where",
+            "start": 4.448,
+            "end": 4.558
+          },
+          {
+            "word": "they",
+            "start": 4.558,
+            "end": 4.679
+          },
+          {
+            "word": "live",
+            "start": 4.679,
+            "end": 5.128
+          },
+          {
+            "word": "there's",
+            "start": 5.504,
+            "end": 5.65
+          },
+          {
+            "word": "almost",
+            "start": 5.65,
+            "end": 6.014
+          },
+          {
+            "word": "nothing",
+            "start": 6.014,
+            "end": 6.414
+          },
+          {
+            "word": "to",
+            "start": 6.414,
+            "end": 6.463
+          },
+          {
+            "word": "hide",
+            "start": 6.463,
+            "end": 6.815
+          },
+          {
+            "word": "from",
+            "start": 6.827,
+            "end": 7.215
+          },
+          {
+            "word": "and",
+            "start": 7.64,
+            "end": 7.786
+          },
+          {
+            "word": "nothing",
+            "start": 7.786,
+            "end": 8.138
+          },
+          {
+            "word": "to",
+            "start": 8.15,
+            "end": 8.198
+          },
+          {
+            "word": "see",
+            "start": 8.21,
+            "end": 8.453
+          },
+          {
+            "word": "an",
+            "start": 8.465,
+            "end": 8.55
+          },
+          {
+            "word": "ink",
+            "start": 8.55,
+            "end": 8.684
+          },
+          {
+            "word": "cloud",
+            "start": 8.684,
+            "end": 9.06
+          },
+          {
+            "word": "anyway",
+            "start": 9.072,
+            "end": 9.57
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -622,9 +4299,9 @@
       "shot_id": "s08_01",
       "scene": 8,
       "scene_title": "Casper",
-      "start_sec": 251.999,
-      "end_sec": 263.862,
-      "duration_sec": 11.863,
+      "start_sec": 303.696,
+      "end_sec": 318.642,
+      "duration_sec": 14.946,
       "image": {
         "path": "images/s08_01.png",
         "status": "ready"
@@ -633,8 +4310,159 @@
       "audio": {
         "path": "voiceover/s08_01.mp3",
         "status": "ready",
-        "duration_sec": 11.363,
-        "words": []
+        "duration_sec": 14.446,
+        "words": [
+          {
+            "word": "Number",
+            "start": 0.106,
+            "end": 0.412
+          },
+          {
+            "word": "three",
+            "start": 0.426,
+            "end": 0.944
+          },
+          {
+            "word": "Casper",
+            "start": 1.503,
+            "end": 2.154
+          },
+          {
+            "word": "the",
+            "start": 2.367,
+            "end": 2.473
+          },
+          {
+            "word": "ghost",
+            "start": 2.473,
+            "end": 2.832
+          },
+          {
+            "word": "octopus",
+            "start": 2.832,
+            "end": 3.644
+          },
+          {
+            "word": "In 2016",
+            "start": 4.643,
+            "end": 5.747
+          },
+          {
+            "word": "a",
+            "start": 6.124,
+            "end": 6.16
+          },
+          {
+            "word": "NOAA",
+            "start": 6.16,
+            "end": 6.573
+          },
+          {
+            "word": "robot",
+            "start": 6.585,
+            "end": 7.082
+          },
+          {
+            "word": "exploring",
+            "start": 7.094,
+            "end": 7.58
+          },
+          {
+            "word": "the",
+            "start": 7.592,
+            "end": 7.677
+          },
+          {
+            "word": "deep",
+            "start": 7.677,
+            "end": 7.883
+          },
+          {
+            "word": "sea",
+            "start": 7.883,
+            "end": 8.308
+          },
+          {
+            "word": "near",
+            "start": 8.514,
+            "end": 8.793
+          },
+          {
+            "word": "Hawaii",
+            "start": 8.793,
+            "end": 9.364
+          },
+          {
+            "word": "spotted",
+            "start": 9.376,
+            "end": 9.983
+          },
+          {
+            "word": "this",
+            "start": 10.056,
+            "end": 10.262
+          },
+          {
+            "word": "little",
+            "start": 10.274,
+            "end": 10.614
+          },
+          {
+            "word": "guy",
+            "start": 10.626,
+            "end": 11.039
+          },
+          {
+            "word": "sitting",
+            "start": 11.233,
+            "end": 11.536
+          },
+          {
+            "word": "on",
+            "start": 11.536,
+            "end": 11.621
+          },
+          {
+            "word": "a",
+            "start": 11.633,
+            "end": 11.682
+          },
+          {
+            "word": "rock",
+            "start": 11.694,
+            "end": 12.119
+          },
+          {
+            "word": "more",
+            "start": 12.191,
+            "end": 12.374
+          },
+          {
+            "word": "than",
+            "start": 12.374,
+            "end": 12.495
+          },
+          {
+            "word": "four",
+            "start": 12.495,
+            "end": 12.883
+          },
+          {
+            "word": "thousand",
+            "start": 12.895,
+            "end": 13.284
+          },
+          {
+            "word": "meters",
+            "start": 13.284,
+            "end": 13.539
+          },
+          {
+            "word": "down",
+            "start": 13.539,
+            "end": 13.878
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "3. CASPER THE GHOST OCTOPUS",
@@ -644,9 +4472,9 @@
       "shot_id": "s08_02",
       "scene": 8,
       "scene_title": "Casper",
-      "start_sec": 263.862,
-      "end_sec": 275.438,
-      "duration_sec": 11.576,
+      "start_sec": 318.642,
+      "end_sec": 332.177,
+      "duration_sec": 13.535,
       "image": {
         "path": "images/s08_02.png",
         "status": "ready"
@@ -655,8 +4483,154 @@
       "audio": {
         "path": "voiceover/s08_02.mp3",
         "status": "ready",
-        "duration_sec": 11.076,
-        "words": []
+        "duration_sec": 13.035,
+        "words": [
+          {
+            "word": "Scientists",
+            "start": 0.12,
+            "end": 0.771
+          },
+          {
+            "word": "had",
+            "start": 0.771,
+            "end": 0.931
+          },
+          {
+            "word": "never",
+            "start": 0.944,
+            "end": 1.29
+          },
+          {
+            "word": "seen",
+            "start": 1.29,
+            "end": 1.649
+          },
+          {
+            "word": "anything",
+            "start": 1.715,
+            "end": 2.141
+          },
+          {
+            "word": "like",
+            "start": 2.141,
+            "end": 2.38
+          },
+          {
+            "word": "it",
+            "start": 2.38,
+            "end": 2.566
+          },
+          {
+            "word": "It",
+            "start": 3.599,
+            "end": 3.672
+          },
+          {
+            "word": "was",
+            "start": 3.684,
+            "end": 3.805
+          },
+          {
+            "word": "pale",
+            "start": 3.805,
+            "end": 4.218
+          },
+          {
+            "word": "almost",
+            "start": 4.303,
+            "end": 4.74
+          },
+          {
+            "word": "see-through",
+            "start": 4.74,
+            "end": 5.626
+          },
+          {
+            "word": "with",
+            "start": 5.844,
+            "end": 6.002
+          },
+          {
+            "word": "no",
+            "start": 6.002,
+            "end": 6.33
+          },
+          {
+            "word": "fins",
+            "start": 6.33,
+            "end": 6.791
+          },
+          {
+            "word": "on",
+            "start": 6.803,
+            "end": 6.9
+          },
+          {
+            "word": "its",
+            "start": 6.9,
+            "end": 7.009
+          },
+          {
+            "word": "body",
+            "start": 7.009,
+            "end": 7.543
+          },
+          {
+            "word": "and",
+            "start": 7.555,
+            "end": 7.677
+          },
+          {
+            "word": "a",
+            "start": 7.677,
+            "end": 7.725
+          },
+          {
+            "word": "soft",
+            "start": 7.737,
+            "end": 8.381
+          },
+          {
+            "word": "ghostly",
+            "start": 8.599,
+            "end": 9.024
+          },
+          {
+            "word": "look",
+            "start": 9.024,
+            "end": 9.376
+          },
+          {
+            "word": "The",
+            "start": 10.044,
+            "end": 10.124
+          },
+          {
+            "word": "internet",
+            "start": 10.137,
+            "end": 10.576
+          },
+          {
+            "word": "instantly",
+            "start": 10.723,
+            "end": 11.188
+          },
+          {
+            "word": "named",
+            "start": 11.201,
+            "end": 11.56
+          },
+          {
+            "word": "it",
+            "start": 11.56,
+            "end": 11.64
+          },
+          {
+            "word": "Casper",
+            "start": 11.653,
+            "end": 12.398
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -666,9 +4640,9 @@
       "shot_id": "s08_03",
       "scene": 8,
       "scene_title": "Casper",
-      "start_sec": 275.438,
-      "end_sec": 281.45,
-      "duration_sec": 6.012,
+      "start_sec": 332.177,
+      "end_sec": 339.338,
+      "duration_sec": 7.161,
       "image": {
         "path": "images/s08_03.png",
         "status": "ready"
@@ -677,8 +4651,114 @@
       "audio": {
         "path": "voiceover/s08_03.mp3",
         "status": "ready",
-        "duration_sec": 5.512,
-        "words": []
+        "duration_sec": 6.661,
+        "words": [
+          {
+            "word": "It",
+            "start": 0.097,
+            "end": 0.17
+          },
+          {
+            "word": "may",
+            "start": 0.17,
+            "end": 0.279
+          },
+          {
+            "word": "even",
+            "start": 0.279,
+            "end": 0.473
+          },
+          {
+            "word": "be",
+            "start": 0.473,
+            "end": 0.607
+          },
+          {
+            "word": "a",
+            "start": 0.619,
+            "end": 0.667
+          },
+          {
+            "word": "species",
+            "start": 0.667,
+            "end": 1.42
+          },
+          {
+            "word": "unknown",
+            "start": 1.493,
+            "end": 1.99
+          },
+          {
+            "word": "to",
+            "start": 1.99,
+            "end": 2.063
+          },
+          {
+            "word": "science",
+            "start": 2.063,
+            "end": 2.755
+          },
+          {
+            "word": "which",
+            "start": 3.119,
+            "end": 3.265
+          },
+          {
+            "word": "shows",
+            "start": 3.265,
+            "end": 3.556
+          },
+          {
+            "word": "how",
+            "start": 3.556,
+            "end": 3.714
+          },
+          {
+            "word": "much",
+            "start": 3.714,
+            "end": 4.041
+          },
+          {
+            "word": "is",
+            "start": 4.041,
+            "end": 4.138
+          },
+          {
+            "word": "still",
+            "start": 4.151,
+            "end": 4.502
+          },
+          {
+            "word": "waiting",
+            "start": 4.502,
+            "end": 4.806
+          },
+          {
+            "word": "to",
+            "start": 4.818,
+            "end": 4.891
+          },
+          {
+            "word": "be",
+            "start": 4.891,
+            "end": 5.0
+          },
+          {
+            "word": "discovered",
+            "start": 5.012,
+            "end": 5.437
+          },
+          {
+            "word": "down",
+            "start": 5.437,
+            "end": 5.692
+          },
+          {
+            "word": "there",
+            "start": 5.704,
+            "end": 6.056
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -688,9 +4768,9 @@
       "shot_id": "s08_04",
       "scene": 8,
       "scene_title": "Casper",
-      "start_sec": 281.45,
-      "end_sec": 294.672,
-      "duration_sec": 13.222,
+      "start_sec": 339.338,
+      "end_sec": 353.866,
+      "duration_sec": 14.528,
       "image": {
         "path": "images/s08_04.png",
         "status": "ready"
@@ -699,8 +4779,209 @@
       "audio": {
         "path": "voiceover/s08_04.mp3",
         "status": "ready",
-        "duration_sec": 12.722,
-        "words": []
+        "duration_sec": 14.028,
+        "words": [
+          {
+            "word": "And",
+            "start": 0.106,
+            "end": 0.16
+          },
+          {
+            "word": "here's",
+            "start": 0.173,
+            "end": 0.465
+          },
+          {
+            "word": "the",
+            "start": 0.465,
+            "end": 0.558
+          },
+          {
+            "word": "sad",
+            "start": 0.558,
+            "end": 1.037
+          },
+          {
+            "word": "twist",
+            "start": 1.037,
+            "end": 1.582
+          },
+          {
+            "word": "Octopuses",
+            "start": 2.603,
+            "end": 3.149
+          },
+          {
+            "word": "like",
+            "start": 3.149,
+            "end": 3.343
+          },
+          {
+            "word": "this",
+            "start": 3.343,
+            "end": 3.574
+          },
+          {
+            "word": "one",
+            "start": 3.574,
+            "end": 3.974
+          },
+          {
+            "word": "may",
+            "start": 4.387,
+            "end": 4.533
+          },
+          {
+            "word": "lay",
+            "start": 4.533,
+            "end": 4.763
+          },
+          {
+            "word": "their",
+            "start": 4.763,
+            "end": 4.957
+          },
+          {
+            "word": "eggs",
+            "start": 4.969,
+            "end": 5.285
+          },
+          {
+            "word": "on",
+            "start": 5.285,
+            "end": 5.431
+          },
+          {
+            "word": "dead",
+            "start": 5.503,
+            "end": 5.734
+          },
+          {
+            "word": "sponge",
+            "start": 5.734,
+            "end": 6.062
+          },
+          {
+            "word": "stalks",
+            "start": 6.074,
+            "end": 6.511
+          },
+          {
+            "word": "that",
+            "start": 6.523,
+            "end": 6.644
+          },
+          {
+            "word": "grow",
+            "start": 6.644,
+            "end": 6.984
+          },
+          {
+            "word": "on",
+            "start": 6.984,
+            "end": 7.19
+          },
+          {
+            "word": "rare",
+            "start": 7.202,
+            "end": 7.445
+          },
+          {
+            "word": "deep-sea",
+            "start": 7.445,
+            "end": 7.87
+          },
+          {
+            "word": "rocks",
+            "start": 7.882,
+            "end": 8.452
+          },
+          {
+            "word": "Those",
+            "start": 9.123,
+            "end": 9.317
+          },
+          {
+            "word": "same",
+            "start": 9.329,
+            "end": 9.584
+          },
+          {
+            "word": "rocks",
+            "start": 9.596,
+            "end": 10.058
+          },
+          {
+            "word": "hold",
+            "start": 10.118,
+            "end": 10.373
+          },
+          {
+            "word": "metals",
+            "start": 10.373,
+            "end": 10.798
+          },
+          {
+            "word": "that",
+            "start": 10.798,
+            "end": 10.931
+          },
+          {
+            "word": "companies",
+            "start": 10.931,
+            "end": 11.32
+          },
+          {
+            "word": "want",
+            "start": 11.32,
+            "end": 11.429
+          },
+          {
+            "word": "to",
+            "start": 11.441,
+            "end": 11.477
+          },
+          {
+            "word": "mine",
+            "start": 11.477,
+            "end": 11.854
+          },
+          {
+            "word": "so",
+            "start": 12.109,
+            "end": 12.254
+          },
+          {
+            "word": "its",
+            "start": 12.254,
+            "end": 12.351
+          },
+          {
+            "word": "home",
+            "start": 12.351,
+            "end": 12.679
+          },
+          {
+            "word": "could",
+            "start": 12.691,
+            "end": 12.8
+          },
+          {
+            "word": "be",
+            "start": 12.8,
+            "end": 12.922
+          },
+          {
+            "word": "at",
+            "start": 12.922,
+            "end": 13.019
+          },
+          {
+            "word": "risk",
+            "start": 13.019,
+            "end": 13.443
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -710,9 +4991,9 @@
       "shot_id": "s09_01",
       "scene": 9,
       "scene_title": "Octopus Genius",
-      "start_sec": 294.672,
-      "end_sec": 303.662,
-      "duration_sec": 8.99,
+      "start_sec": 353.866,
+      "end_sec": 364.998,
+      "duration_sec": 11.132,
       "image": {
         "path": "images/s09_01.png",
         "status": "ready"
@@ -721,8 +5002,109 @@
       "audio": {
         "path": "voiceover/s09_01.mp3",
         "status": "ready",
-        "duration_sec": 8.49,
-        "words": []
+        "duration_sec": 10.632,
+        "words": [
+          {
+            "word": "Number",
+            "start": 0.106,
+            "end": 0.319
+          },
+          {
+            "word": "two",
+            "start": 0.332,
+            "end": 0.665
+          },
+          {
+            "word": "isn't",
+            "start": 0.785,
+            "end": 1.077
+          },
+          {
+            "word": "one",
+            "start": 1.077,
+            "end": 1.343
+          },
+          {
+            "word": "creature",
+            "start": 1.343,
+            "end": 1.928
+          },
+          {
+            "word": "It's",
+            "start": 2.947,
+            "end": 3.053
+          },
+          {
+            "word": "the",
+            "start": 3.053,
+            "end": 3.186
+          },
+          {
+            "word": "octopus",
+            "start": 3.253,
+            "end": 3.865
+          },
+          {
+            "word": "brain",
+            "start": 3.878,
+            "end": 4.277
+          },
+          {
+            "word": "itself",
+            "start": 4.277,
+            "end": 4.968
+          },
+          {
+            "word": "Octopuses",
+            "start": 6.009,
+            "end": 6.664
+          },
+          {
+            "word": "are",
+            "start": 6.676,
+            "end": 6.822
+          },
+          {
+            "word": "considered",
+            "start": 6.834,
+            "end": 7.453
+          },
+          {
+            "word": "the",
+            "start": 7.732,
+            "end": 7.805
+          },
+          {
+            "word": "most",
+            "start": 7.805,
+            "end": 8.145
+          },
+          {
+            "word": "intelligent",
+            "start": 8.157,
+            "end": 8.74
+          },
+          {
+            "word": "invertebrates",
+            "start": 8.74,
+            "end": 9.346
+          },
+          {
+            "word": "on",
+            "start": 9.407,
+            "end": 9.492
+          },
+          {
+            "word": "the",
+            "start": 9.492,
+            "end": 9.54
+          },
+          {
+            "word": "planet",
+            "start": 9.54,
+            "end": 10.038
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "2. THE GENIUS",
@@ -732,9 +5114,9 @@
       "shot_id": "s09_02",
       "scene": 9,
       "scene_title": "Octopus Genius",
-      "start_sec": 303.662,
-      "end_sec": 312.861,
-      "duration_sec": 9.199,
+      "start_sec": 364.998,
+      "end_sec": 375.059,
+      "duration_sec": 10.061,
       "image": {
         "path": "images/s09_02.png",
         "status": "ready"
@@ -743,8 +5125,119 @@
       "audio": {
         "path": "voiceover/s09_02.mp3",
         "status": "ready",
-        "duration_sec": 8.699,
-        "words": []
+        "duration_sec": 9.561,
+        "words": [
+          {
+            "word": "They",
+            "start": 0.097,
+            "end": 0.158
+          },
+          {
+            "word": "can",
+            "start": 0.158,
+            "end": 0.255
+          },
+          {
+            "word": "solve",
+            "start": 0.267,
+            "end": 0.607
+          },
+          {
+            "word": "puzzles",
+            "start": 0.619,
+            "end": 1.238
+          },
+          {
+            "word": "open",
+            "start": 1.517,
+            "end": 1.772
+          },
+          {
+            "word": "jars",
+            "start": 1.772,
+            "end": 2.342
+          },
+          {
+            "word": "and",
+            "start": 2.403,
+            "end": 2.609
+          },
+          {
+            "word": "recognize",
+            "start": 2.621,
+            "end": 3.252
+          },
+          {
+            "word": "individual",
+            "start": 3.337,
+            "end": 3.847
+          },
+          {
+            "word": "people",
+            "start": 3.859,
+            "end": 4.308
+          },
+          {
+            "word": "Some",
+            "start": 4.997,
+            "end": 5.179
+          },
+          {
+            "word": "escape",
+            "start": 5.179,
+            "end": 5.543
+          },
+          {
+            "word": "from",
+            "start": 5.543,
+            "end": 5.652
+          },
+          {
+            "word": "aquarium",
+            "start": 5.652,
+            "end": 6.138
+          },
+          {
+            "word": "tanks",
+            "start": 6.15,
+            "end": 6.49
+          },
+          {
+            "word": "at",
+            "start": 6.502,
+            "end": 6.599
+          },
+          {
+            "word": "night",
+            "start": 6.599,
+            "end": 6.902
+          },
+          {
+            "word": "and",
+            "start": 7.303,
+            "end": 7.388
+          },
+          {
+            "word": "sneak",
+            "start": 7.388,
+            "end": 7.752
+          },
+          {
+            "word": "back",
+            "start": 7.764,
+            "end": 8.104
+          },
+          {
+            "word": "before",
+            "start": 8.177,
+            "end": 8.553
+          },
+          {
+            "word": "morning",
+            "start": 8.565,
+            "end": 8.953
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -754,9 +5247,9 @@
       "shot_id": "s09_03",
       "scene": 9,
       "scene_title": "Octopus Genius",
-      "start_sec": 312.861,
-      "end_sec": 323.914,
-      "duration_sec": 11.053,
+      "start_sec": 375.059,
+      "end_sec": 388.255,
+      "duration_sec": 13.196,
       "image": {
         "path": "images/s09_03.png",
         "status": "ready"
@@ -765,8 +5258,189 @@
       "audio": {
         "path": "voiceover/s09_03.mp3",
         "status": "ready",
-        "duration_sec": 10.553,
-        "words": []
+        "duration_sec": 12.696,
+        "words": [
+          {
+            "word": "And",
+            "start": 0.097,
+            "end": 0.158
+          },
+          {
+            "word": "they",
+            "start": 0.158,
+            "end": 0.255
+          },
+          {
+            "word": "can",
+            "start": 0.255,
+            "end": 0.388
+          },
+          {
+            "word": "change",
+            "start": 0.401,
+            "end": 0.813
+          },
+          {
+            "word": "the",
+            "start": 0.825,
+            "end": 0.934
+          },
+          {
+            "word": "color",
+            "start": 0.947,
+            "end": 1.481
+          },
+          {
+            "word": "and",
+            "start": 1.481,
+            "end": 1.578
+          },
+          {
+            "word": "texture",
+            "start": 1.578,
+            "end": 2.136
+          },
+          {
+            "word": "of",
+            "start": 2.136,
+            "end": 2.209
+          },
+          {
+            "word": "their",
+            "start": 2.209,
+            "end": 2.354
+          },
+          {
+            "word": "skin",
+            "start": 2.354,
+            "end": 2.731
+          },
+          {
+            "word": "in",
+            "start": 2.743,
+            "end": 2.828
+          },
+          {
+            "word": "a",
+            "start": 2.84,
+            "end": 2.876
+          },
+          {
+            "word": "fraction",
+            "start": 2.876,
+            "end": 3.471
+          },
+          {
+            "word": "of",
+            "start": 3.471,
+            "end": 3.544
+          },
+          {
+            "word": "a",
+            "start": 3.544,
+            "end": 3.58
+          },
+          {
+            "word": "second",
+            "start": 3.58,
+            "end": 4.065
+          },
+          {
+            "word": "even",
+            "start": 4.502,
+            "end": 4.697
+          },
+          {
+            "word": "though",
+            "start": 4.697,
+            "end": 4.818
+          },
+          {
+            "word": "scientists",
+            "start": 4.818,
+            "end": 5.388
+          },
+          {
+            "word": "believe",
+            "start": 5.388,
+            "end": 5.886
+          },
+          {
+            "word": "most",
+            "start": 6.238,
+            "end": 6.651
+          },
+          {
+            "word": "octopuses",
+            "start": 6.711,
+            "end": 7.427
+          },
+          {
+            "word": "are",
+            "start": 7.561,
+            "end": 7.682
+          },
+          {
+            "word": "colorblind",
+            "start": 7.694,
+            "end": 8.398
+          },
+          {
+            "word": "How",
+            "start": 9.077,
+            "end": 9.162
+          },
+          {
+            "word": "they",
+            "start": 9.174,
+            "end": 9.259
+          },
+          {
+            "word": "match",
+            "start": 9.259,
+            "end": 9.635
+          },
+          {
+            "word": "colors",
+            "start": 9.635,
+            "end": 9.975
+          },
+          {
+            "word": "they",
+            "start": 9.975,
+            "end": 10.097
+          },
+          {
+            "word": "can't",
+            "start": 10.109,
+            "end": 10.424
+          },
+          {
+            "word": "see",
+            "start": 10.424,
+            "end": 10.934
+          },
+          {
+            "word": "is",
+            "start": 11.14,
+            "end": 11.286
+          },
+          {
+            "word": "still",
+            "start": 11.286,
+            "end": 11.504
+          },
+          {
+            "word": "a",
+            "start": 11.504,
+            "end": 11.529
+          },
+          {
+            "word": "mystery",
+            "start": 11.529,
+            "end": 12.063
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -776,9 +5450,9 @@
       "shot_id": "s09_04",
       "scene": 9,
       "scene_title": "Octopus Genius",
-      "start_sec": 323.914,
-      "end_sec": 331.65,
-      "duration_sec": 7.736,
+      "start_sec": 388.255,
+      "end_sec": 396.879,
+      "duration_sec": 8.624,
       "image": {
         "path": "images/s09_04.png",
         "status": "ready"
@@ -787,8 +5461,124 @@
       "audio": {
         "path": "voiceover/s09_04.mp3",
         "status": "ready",
-        "duration_sec": 7.236,
-        "words": []
+        "duration_sec": 8.124,
+        "words": [
+          {
+            "word": "Each",
+            "start": 0.097,
+            "end": 0.255
+          },
+          {
+            "word": "of",
+            "start": 0.255,
+            "end": 0.303
+          },
+          {
+            "word": "their",
+            "start": 0.303,
+            "end": 0.425
+          },
+          {
+            "word": "suckers",
+            "start": 0.437,
+            "end": 0.825
+          },
+          {
+            "word": "can",
+            "start": 0.837,
+            "end": 0.959
+          },
+          {
+            "word": "grab",
+            "start": 0.959,
+            "end": 1.468
+          },
+          {
+            "word": "taste",
+            "start": 1.82,
+            "end": 2.306
+          },
+          {
+            "word": "and",
+            "start": 2.512,
+            "end": 2.585
+          },
+          {
+            "word": "feel",
+            "start": 2.585,
+            "end": 2.925
+          },
+          {
+            "word": "at",
+            "start": 2.925,
+            "end": 2.985
+          },
+          {
+            "word": "the",
+            "start": 2.998,
+            "end": 3.058
+          },
+          {
+            "word": "same",
+            "start": 3.07,
+            "end": 3.398
+          },
+          {
+            "word": "time",
+            "start": 3.398,
+            "end": 3.774
+          },
+          {
+            "word": "An",
+            "start": 4.433,
+            "end": 4.53
+          },
+          {
+            "word": "octopus",
+            "start": 4.53,
+            "end": 5.282
+          },
+          {
+            "word": "can",
+            "start": 5.416,
+            "end": 5.562
+          },
+          {
+            "word": "taste",
+            "start": 5.562,
+            "end": 5.865
+          },
+          {
+            "word": "its",
+            "start": 5.865,
+            "end": 5.974
+          },
+          {
+            "word": "food",
+            "start": 5.974,
+            "end": 6.46
+          },
+          {
+            "word": "just",
+            "start": 6.593,
+            "end": 6.739
+          },
+          {
+            "word": "by",
+            "start": 6.751,
+            "end": 6.884
+          },
+          {
+            "word": "touching",
+            "start": 6.884,
+            "end": 7.321
+          },
+          {
+            "word": "it",
+            "start": 7.321,
+            "end": 7.515
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -798,9 +5588,9 @@
       "shot_id": "s10_01",
       "scene": 10,
       "scene_title": "The Hunter",
-      "start_sec": 331.65,
-      "end_sec": 338.785,
-      "duration_sec": 7.135,
+      "start_sec": 396.879,
+      "end_sec": 404.824,
+      "duration_sec": 7.945,
       "image": {
         "path": "images/s10_01.png",
         "status": "ready"
@@ -809,8 +5599,104 @@
       "audio": {
         "path": "voiceover/s10_01.mp3",
         "status": "ready",
-        "duration_sec": 6.635,
-        "words": []
+        "duration_sec": 7.445,
+        "words": [
+          {
+            "word": "Before",
+            "start": 0.106,
+            "end": 0.332
+          },
+          {
+            "word": "we",
+            "start": 0.332,
+            "end": 0.426
+          },
+          {
+            "word": "get",
+            "start": 0.426,
+            "end": 0.558
+          },
+          {
+            "word": "to",
+            "start": 0.558,
+            "end": 0.625
+          },
+          {
+            "word": "number",
+            "start": 0.625,
+            "end": 0.904
+          },
+          {
+            "word": "one",
+            "start": 0.904,
+            "end": 1.263
+          },
+          {
+            "word": "check",
+            "start": 1.529,
+            "end": 1.769
+          },
+          {
+            "word": "this",
+            "start": 1.769,
+            "end": 1.955
+          },
+          {
+            "word": "out",
+            "start": 1.968,
+            "end": 2.274
+          },
+          {
+            "word": "Deep",
+            "start": 3.311,
+            "end": 3.505
+          },
+          {
+            "word": "down",
+            "start": 3.505,
+            "end": 3.881
+          },
+          {
+            "word": "every",
+            "start": 4.318,
+            "end": 4.585
+          },
+          {
+            "word": "meal",
+            "start": 4.598,
+            "end": 4.865
+          },
+          {
+            "word": "matters",
+            "start": 4.865,
+            "end": 5.411
+          },
+          {
+            "word": "and",
+            "start": 5.508,
+            "end": 5.69
+          },
+          {
+            "word": "nothing",
+            "start": 5.702,
+            "end": 5.969
+          },
+          {
+            "word": "goes",
+            "start": 5.969,
+            "end": 6.236
+          },
+          {
+            "word": "to",
+            "start": 6.248,
+            "end": 6.321
+          },
+          {
+            "word": "waste",
+            "start": 6.321,
+            "end": 6.867
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "BONUS: THE HUNTER",
@@ -820,9 +5706,9 @@
       "shot_id": "s10_02",
       "scene": 10,
       "scene_title": "The Hunter",
-      "start_sec": 338.785,
-      "end_sec": 349.29,
-      "duration_sec": 10.505,
+      "start_sec": 404.824,
+      "end_sec": 416.766,
+      "duration_sec": 11.942,
       "image": {
         "path": "images/s10_02.png",
         "status": "ready"
@@ -831,8 +5717,159 @@
       "audio": {
         "path": "voiceover/s10_02.mp3",
         "status": "ready",
-        "duration_sec": 10.005,
-        "words": []
+        "duration_sec": 11.442,
+        "words": [
+          {
+            "word": "When",
+            "start": 0.085,
+            "end": 0.231
+          },
+          {
+            "word": "food",
+            "start": 0.243,
+            "end": 0.51
+          },
+          {
+            "word": "appears",
+            "start": 0.51,
+            "end": 1.068
+          },
+          {
+            "word": "from",
+            "start": 1.08,
+            "end": 1.262
+          },
+          {
+            "word": "crabs",
+            "start": 1.274,
+            "end": 1.723
+          },
+          {
+            "word": "to",
+            "start": 1.735,
+            "end": 1.857
+          },
+          {
+            "word": "fish",
+            "start": 1.869,
+            "end": 2.269
+          },
+          {
+            "word": "to",
+            "start": 2.269,
+            "end": 2.366
+          },
+          {
+            "word": "squid",
+            "start": 2.379,
+            "end": 2.816
+          },
+          {
+            "word": "the",
+            "start": 3.204,
+            "end": 3.277
+          },
+          {
+            "word": "whole",
+            "start": 3.289,
+            "end": 3.532
+          },
+          {
+            "word": "neighborhood",
+            "start": 3.532,
+            "end": 4.053
+          },
+          {
+            "word": "shows",
+            "start": 4.066,
+            "end": 4.442
+          },
+          {
+            "word": "up",
+            "start": 4.442,
+            "end": 4.684
+          },
+          {
+            "word": "A",
+            "start": 5.333,
+            "end": 5.393
+          },
+          {
+            "word": "dead",
+            "start": 5.393,
+            "end": 5.624
+          },
+          {
+            "word": "fish",
+            "start": 5.636,
+            "end": 6.097
+          },
+          {
+            "word": "or",
+            "start": 6.219,
+            "end": 6.316
+          },
+          {
+            "word": "a",
+            "start": 6.316,
+            "end": 6.352
+          },
+          {
+            "word": "fallen",
+            "start": 6.364,
+            "end": 6.753
+          },
+          {
+            "word": "whale",
+            "start": 6.753,
+            "end": 7.105
+          },
+          {
+            "word": "can",
+            "start": 7.105,
+            "end": 7.25
+          },
+          {
+            "word": "feed",
+            "start": 7.25,
+            "end": 7.809
+          },
+          {
+            "word": "deep-sea",
+            "start": 8.088,
+            "end": 8.512
+          },
+          {
+            "word": "animals",
+            "start": 8.525,
+            "end": 8.852
+          },
+          {
+            "word": "for",
+            "start": 8.852,
+            "end": 8.986
+          },
+          {
+            "word": "months",
+            "start": 8.998,
+            "end": 9.532
+          },
+          {
+            "word": "or",
+            "start": 9.775,
+            "end": 9.92
+          },
+          {
+            "word": "even",
+            "start": 10.066,
+            "end": 10.272
+          },
+          {
+            "word": "years",
+            "start": 10.272,
+            "end": 10.818
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -842,9 +5879,9 @@
       "shot_id": "s11_01",
       "scene": 11,
       "scene_title": "Bigfin Squid",
-      "start_sec": 349.29,
-      "end_sec": 355.511,
-      "duration_sec": 6.221,
+      "start_sec": 416.766,
+      "end_sec": 424.084,
+      "duration_sec": 7.318,
       "image": {
         "path": "images/s11_01.png",
         "status": "ready"
@@ -853,8 +5890,89 @@
       "audio": {
         "path": "voiceover/s11_01.mp3",
         "status": "ready",
-        "duration_sec": 5.721,
-        "words": []
+        "duration_sec": 6.818,
+        "words": [
+          {
+            "word": "And",
+            "start": 0.106,
+            "end": 0.199
+          },
+          {
+            "word": "number",
+            "start": 0.199,
+            "end": 0.439
+          },
+          {
+            "word": "one",
+            "start": 0.452,
+            "end": 0.771
+          },
+          {
+            "word": "the",
+            "start": 1.197,
+            "end": 1.303
+          },
+          {
+            "word": "bigfin",
+            "start": 1.303,
+            "end": 1.782
+          },
+          {
+            "word": "squid",
+            "start": 1.782,
+            "end": 2.247
+          },
+          {
+            "word": "This",
+            "start": 3.287,
+            "end": 3.421
+          },
+          {
+            "word": "might",
+            "start": 3.421,
+            "end": 3.578
+          },
+          {
+            "word": "be",
+            "start": 3.578,
+            "end": 3.675
+          },
+          {
+            "word": "the",
+            "start": 3.688,
+            "end": 3.785
+          },
+          {
+            "word": "strangest",
+            "start": 3.785,
+            "end": 4.549
+          },
+          {
+            "word": "animal",
+            "start": 4.561,
+            "end": 4.901
+          },
+          {
+            "word": "ever",
+            "start": 5.047,
+            "end": 5.241
+          },
+          {
+            "word": "caught",
+            "start": 5.241,
+            "end": 5.508
+          },
+          {
+            "word": "on",
+            "start": 5.52,
+            "end": 5.641
+          },
+          {
+            "word": "camera",
+            "start": 5.641,
+            "end": 6.212
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "1. BIGFIN SQUID",
@@ -864,9 +5982,9 @@
       "shot_id": "s11_02",
       "scene": 11,
       "scene_title": "Bigfin Squid",
-      "start_sec": 355.511,
-      "end_sec": 363.325,
-      "duration_sec": 7.814,
+      "start_sec": 424.084,
+      "end_sec": 434.197,
+      "duration_sec": 10.113,
       "image": {
         "path": "images/s11_02.png",
         "status": "ready"
@@ -875,8 +5993,129 @@
       "audio": {
         "path": "voiceover/s11_02.mp3",
         "status": "ready",
-        "duration_sec": 7.314,
-        "words": []
+        "duration_sec": 9.613,
+        "words": [
+          {
+            "word": "Its",
+            "start": 0.085,
+            "end": 0.194
+          },
+          {
+            "word": "arms",
+            "start": 0.206,
+            "end": 0.595
+          },
+          {
+            "word": "bend",
+            "start": 0.607,
+            "end": 1.08
+          },
+          {
+            "word": "sharply",
+            "start": 1.177,
+            "end": 1.723
+          },
+          {
+            "word": "outward",
+            "start": 1.735,
+            "end": 2.233
+          },
+          {
+            "word": "like",
+            "start": 2.476,
+            "end": 2.658
+          },
+          {
+            "word": "elbows",
+            "start": 2.791,
+            "end": 3.495
+          },
+          {
+            "word": "and",
+            "start": 3.738,
+            "end": 3.835
+          },
+          {
+            "word": "then",
+            "start": 3.835,
+            "end": 3.944
+          },
+          {
+            "word": "hang",
+            "start": 3.944,
+            "end": 4.235
+          },
+          {
+            "word": "straight",
+            "start": 4.248,
+            "end": 4.733
+          },
+          {
+            "word": "down",
+            "start": 4.745,
+            "end": 5.121
+          },
+          {
+            "word": "in",
+            "start": 5.121,
+            "end": 5.303
+          },
+          {
+            "word": "long",
+            "start": 5.303,
+            "end": 5.74
+          },
+          {
+            "word": "thin",
+            "start": 5.752,
+            "end": 6.129
+          },
+          {
+            "word": "threads",
+            "start": 6.129,
+            "end": 6.505
+          },
+          {
+            "word": "that",
+            "start": 6.505,
+            "end": 6.59
+          },
+          {
+            "word": "can",
+            "start": 6.59,
+            "end": 6.687
+          },
+          {
+            "word": "stretch",
+            "start": 6.687,
+            "end": 7.221
+          },
+          {
+            "word": "several",
+            "start": 7.33,
+            "end": 7.767
+          },
+          {
+            "word": "meters",
+            "start": 7.767,
+            "end": 8.07
+          },
+          {
+            "word": "below",
+            "start": 8.07,
+            "end": 8.459
+          },
+          {
+            "word": "its",
+            "start": 8.471,
+            "end": 8.58
+          },
+          {
+            "word": "body",
+            "start": 8.58,
+            "end": 9.005
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -886,9 +6125,9 @@
       "shot_id": "s11_03",
       "scene": 11,
       "scene_title": "Bigfin Squid",
-      "start_sec": 363.325,
-      "end_sec": 375.502,
-      "duration_sec": 12.177,
+      "start_sec": 434.197,
+      "end_sec": 448.568,
+      "duration_sec": 14.371,
       "image": {
         "path": "images/s11_03.png",
         "status": "ready"
@@ -897,8 +6136,184 @@
       "audio": {
         "path": "voiceover/s11_03.mp3",
         "status": "ready",
-        "duration_sec": 11.677,
-        "words": []
+        "duration_sec": 13.871,
+        "words": [
+          {
+            "word": "It",
+            "start": 0.097,
+            "end": 0.146
+          },
+          {
+            "word": "has",
+            "start": 0.158,
+            "end": 0.316
+          },
+          {
+            "word": "only",
+            "start": 0.328,
+            "end": 0.583
+          },
+          {
+            "word": "been",
+            "start": 0.583,
+            "end": 0.765
+          },
+          {
+            "word": "seen",
+            "start": 0.765,
+            "end": 1.177
+          },
+          {
+            "word": "alive",
+            "start": 1.189,
+            "end": 1.699
+          },
+          {
+            "word": "a",
+            "start": 1.808,
+            "end": 1.857
+          },
+          {
+            "word": "few",
+            "start": 1.869,
+            "end": 2.427
+          },
+          {
+            "word": "dozen",
+            "start": 2.488,
+            "end": 2.791
+          },
+          {
+            "word": "times",
+            "start": 2.803,
+            "end": 3.398
+          },
+          {
+            "word": "and",
+            "start": 3.616,
+            "end": 3.799
+          },
+          {
+            "word": "almost",
+            "start": 3.811,
+            "end": 4.211
+          },
+          {
+            "word": "every",
+            "start": 4.369,
+            "end": 4.672
+          },
+          {
+            "word": "sighting",
+            "start": 4.672,
+            "end": 5.133
+          },
+          {
+            "word": "came",
+            "start": 5.146,
+            "end": 5.461
+          },
+          {
+            "word": "from",
+            "start": 5.473,
+            "end": 5.692
+          },
+          {
+            "word": "deep-sea",
+            "start": 5.801,
+            "end": 6.25
+          },
+          {
+            "word": "robots",
+            "start": 6.262,
+            "end": 7.015
+          },
+          {
+            "word": "Scientists",
+            "start": 7.673,
+            "end": 8.28
+          },
+          {
+            "word": "still",
+            "start": 8.292,
+            "end": 8.522
+          },
+          {
+            "word": "don't",
+            "start": 8.522,
+            "end": 8.68
+          },
+          {
+            "word": "know",
+            "start": 8.68,
+            "end": 8.826
+          },
+          {
+            "word": "exactly",
+            "start": 8.826,
+            "end": 9.384
+          },
+          {
+            "word": "how",
+            "start": 9.396,
+            "end": 9.578
+          },
+          {
+            "word": "it",
+            "start": 9.578,
+            "end": 9.615
+          },
+          {
+            "word": "hunts",
+            "start": 9.615,
+            "end": 10.137
+          },
+          {
+            "word": "how",
+            "start": 10.331,
+            "end": 10.476
+          },
+          {
+            "word": "big",
+            "start": 10.634,
+            "end": 10.853
+          },
+          {
+            "word": "it",
+            "start": 10.853,
+            "end": 10.938
+          },
+          {
+            "word": "really",
+            "start": 10.95,
+            "end": 11.156
+          },
+          {
+            "word": "gets",
+            "start": 11.156,
+            "end": 11.702
+          },
+          {
+            "word": "or",
+            "start": 12.066,
+            "end": 12.175
+          },
+          {
+            "word": "how",
+            "start": 12.188,
+            "end": 12.357
+          },
+          {
+            "word": "it",
+            "start": 12.357,
+            "end": 12.454
+          },
+          {
+            "word": "reproduces",
+            "start": 12.467,
+            "end": 13.268
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -908,9 +6323,9 @@
       "shot_id": "s11_04",
       "scene": 11,
       "scene_title": "Bigfin Squid",
-      "start_sec": 375.502,
-      "end_sec": 384.962,
-      "duration_sec": 9.46,
+      "start_sec": 448.568,
+      "end_sec": 458.968,
+      "duration_sec": 10.4,
       "image": {
         "path": "images/s11_04.png",
         "status": "ready"
@@ -919,8 +6334,144 @@
       "audio": {
         "path": "voiceover/s11_04.mp3",
         "status": "ready",
-        "duration_sec": 8.96,
-        "words": []
+        "duration_sec": 9.9,
+        "words": [
+          {
+            "word": "It",
+            "start": 0.097,
+            "end": 0.218
+          },
+          {
+            "word": "drifts",
+            "start": 0.231,
+            "end": 0.655
+          },
+          {
+            "word": "in",
+            "start": 0.667,
+            "end": 0.765
+          },
+          {
+            "word": "the",
+            "start": 0.765,
+            "end": 0.862
+          },
+          {
+            "word": "dark",
+            "start": 0.862,
+            "end": 1.274
+          },
+          {
+            "word": "motionless",
+            "start": 1.493,
+            "end": 2.439
+          },
+          {
+            "word": "like",
+            "start": 2.646,
+            "end": 2.791
+          },
+          {
+            "word": "something",
+            "start": 2.803,
+            "end": 3.18
+          },
+          {
+            "word": "out",
+            "start": 3.192,
+            "end": 3.301
+          },
+          {
+            "word": "of",
+            "start": 3.301,
+            "end": 3.337
+          },
+          {
+            "word": "a",
+            "start": 3.349,
+            "end": 3.398
+          },
+          {
+            "word": "science-fiction",
+            "start": 3.41,
+            "end": 4.102
+          },
+          {
+            "word": "movie",
+            "start": 4.102,
+            "end": 4.454
+          },
+          {
+            "word": "And",
+            "start": 5.129,
+            "end": 5.214
+          },
+          {
+            "word": "it",
+            "start": 5.214,
+            "end": 5.263
+          },
+          {
+            "word": "has",
+            "start": 5.275,
+            "end": 5.372
+          },
+          {
+            "word": "been",
+            "start": 5.384,
+            "end": 5.554
+          },
+          {
+            "word": "living",
+            "start": 5.566,
+            "end": 5.857
+          },
+          {
+            "word": "down",
+            "start": 5.869,
+            "end": 6.209
+          },
+          {
+            "word": "there",
+            "start": 6.209,
+            "end": 6.537
+          },
+          {
+            "word": "completely",
+            "start": 6.707,
+            "end": 7.314
+          },
+          {
+            "word": "hidden",
+            "start": 7.314,
+            "end": 7.763
+          },
+          {
+            "word": "for",
+            "start": 7.981,
+            "end": 8.151
+          },
+          {
+            "word": "who",
+            "start": 8.151,
+            "end": 8.285
+          },
+          {
+            "word": "knows",
+            "start": 8.297,
+            "end": 8.734
+          },
+          {
+            "word": "how",
+            "start": 8.734,
+            "end": 8.891
+          },
+          {
+            "word": "long",
+            "start": 8.903,
+            "end": 9.292
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -930,9 +6481,9 @@
       "shot_id": "s12_01",
       "scene": 12,
       "scene_title": "Outro",
-      "start_sec": 384.962,
-      "end_sec": 392.75,
-      "duration_sec": 7.788,
+      "start_sec": 458.968,
+      "end_sec": 468.48,
+      "duration_sec": 9.512,
       "image": {
         "path": "images/s12_01.png",
         "status": "ready"
@@ -941,8 +6492,139 @@
       "audio": {
         "path": "voiceover/s12_01.mp3",
         "status": "ready",
-        "duration_sec": 7.288,
-        "words": []
+        "duration_sec": 9.012,
+        "words": [
+          {
+            "word": "We've",
+            "start": 0.085,
+            "end": 0.231
+          },
+          {
+            "word": "explored",
+            "start": 0.243,
+            "end": 0.813
+          },
+          {
+            "word": "more",
+            "start": 0.934,
+            "end": 1.286
+          },
+          {
+            "word": "of",
+            "start": 1.286,
+            "end": 1.359
+          },
+          {
+            "word": "the",
+            "start": 1.359,
+            "end": 1.42
+          },
+          {
+            "word": "surface",
+            "start": 1.432,
+            "end": 1.93
+          },
+          {
+            "word": "of",
+            "start": 1.942,
+            "end": 2.002
+          },
+          {
+            "word": "the",
+            "start": 2.015,
+            "end": 2.051
+          },
+          {
+            "word": "Moon",
+            "start": 2.051,
+            "end": 2.476
+          },
+          {
+            "word": "than",
+            "start": 2.658,
+            "end": 2.767
+          },
+          {
+            "word": "the",
+            "start": 2.767,
+            "end": 2.901
+          },
+          {
+            "word": "deep",
+            "start": 2.998,
+            "end": 3.204
+          },
+          {
+            "word": "sea",
+            "start": 3.204,
+            "end": 3.641
+          },
+          {
+            "word": "beneath",
+            "start": 3.653,
+            "end": 4.272
+          },
+          {
+            "word": "our",
+            "start": 4.612,
+            "end": 4.782
+          },
+          {
+            "word": "own",
+            "start": 4.782,
+            "end": 5.061
+          },
+          {
+            "word": "oceans",
+            "start": 5.073,
+            "end": 5.692
+          },
+          {
+            "word": "Who",
+            "start": 6.388,
+            "end": 6.441
+          },
+          {
+            "word": "knows",
+            "start": 6.454,
+            "end": 6.707
+          },
+          {
+            "word": "what",
+            "start": 6.707,
+            "end": 6.84
+          },
+          {
+            "word": "else",
+            "start": 6.84,
+            "end": 7.119
+          },
+          {
+            "word": "is",
+            "start": 7.132,
+            "end": 7.239
+          },
+          {
+            "word": "still",
+            "start": 7.239,
+            "end": 7.451
+          },
+          {
+            "word": "hiding",
+            "start": 7.451,
+            "end": 7.757
+          },
+          {
+            "word": "down",
+            "start": 7.771,
+            "end": 8.076
+          },
+          {
+            "word": "there",
+            "start": 8.076,
+            "end": 8.409
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",
@@ -952,9 +6634,9 @@
       "shot_id": "s12_02",
       "scene": 12,
       "scene_title": "Outro",
-      "start_sec": 392.75,
-      "end_sec": 399.232,
-      "duration_sec": 6.482,
+      "start_sec": 468.48,
+      "end_sec": 476.085,
+      "duration_sec": 7.605,
       "image": {
         "path": "images/s12_02.png",
         "status": "ready"
@@ -963,8 +6645,119 @@
       "audio": {
         "path": "voiceover/s12_02.mp3",
         "status": "ready",
-        "duration_sec": 5.982,
-        "words": []
+        "duration_sec": 7.105,
+        "words": [
+          {
+            "word": "Which",
+            "start": 0.093,
+            "end": 0.213
+          },
+          {
+            "word": "one",
+            "start": 0.213,
+            "end": 0.332
+          },
+          {
+            "word": "looked",
+            "start": 0.346,
+            "end": 0.545
+          },
+          {
+            "word": "the",
+            "start": 0.545,
+            "end": 0.612
+          },
+          {
+            "word": "most",
+            "start": 0.612,
+            "end": 0.971
+          },
+          {
+            "word": "alien",
+            "start": 0.984,
+            "end": 1.383
+          },
+          {
+            "word": "to",
+            "start": 1.396,
+            "end": 1.516
+          },
+          {
+            "word": "you",
+            "start": 1.529,
+            "end": 1.782
+          },
+          {
+            "word": "Tell",
+            "start": 2.795,
+            "end": 2.928
+          },
+          {
+            "word": "us",
+            "start": 2.928,
+            "end": 3.038
+          },
+          {
+            "word": "in",
+            "start": 3.038,
+            "end": 3.086
+          },
+          {
+            "word": "the",
+            "start": 3.086,
+            "end": 3.147
+          },
+          {
+            "word": "comments",
+            "start": 3.159,
+            "end": 3.766
+          },
+          {
+            "word": "and",
+            "start": 3.984,
+            "end": 4.106
+          },
+          {
+            "word": "subscribe",
+            "start": 4.106,
+            "end": 4.846
+          },
+          {
+            "word": "so",
+            "start": 5.016,
+            "end": 5.137
+          },
+          {
+            "word": "you",
+            "start": 5.149,
+            "end": 5.295
+          },
+          {
+            "word": "don't",
+            "start": 5.307,
+            "end": 5.55
+          },
+          {
+            "word": "miss",
+            "start": 5.55,
+            "end": 5.744
+          },
+          {
+            "word": "the",
+            "start": 5.756,
+            "end": 5.829
+          },
+          {
+            "word": "next",
+            "start": 5.841,
+            "end": 6.108
+          },
+          {
+            "word": "dive",
+            "start": 6.108,
+            "end": 6.521
+          }
+        ]
       },
       "motion": "none",
       "overlay_text": "",

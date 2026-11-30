@@ -39,12 +39,18 @@ def main(topic: str, cut: float = 3.6, zoom: float = 1.14):
     for e in shots:
         files = pool(e["visual_description"].replace("footage", "", 1))
         assert files, e["id"]
-        total = json.loads(Path(f"voiceover/{e['id']}.json").read_text())["duration_sec"] + 0.5
-        sents = [x for x in re.split(r"(?<=[.!?])\s+", e["narration"]) if x.strip()]
-        W = sum(len(x) for x in sents)
+        side = json.loads(Path(f"voiceover/{e['id']}.json").read_text())
+        total = side["duration_sec"] + 0.5
+        spans = side.get("sentences")
+        if spans:  # exact sentence timings from the voice stage: cut on the words
+            starts = [0.0] + [s["start"] for s in spans[1:]]
+            lens = [b - a for a, b in zip(starts, starts[1:] + [total])]
+        else:
+            sents = [x for x in re.split(r"(?<=[.!?])\s+", e["narration"]) if x.strip()]
+            W = sum(len(x) for x in sents)
+            lens = [total * len(t) / W for t in sents]
         out, k = [], 0
-        for t in sents:
-            d = total * len(t) / W
+        for d in lens:
             n = max(1, math.ceil(d / cut))
             for _ in range(n):
                 f = files[k % len(files)]; k += 1

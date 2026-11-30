@@ -107,9 +107,10 @@ def _overlay_cinematic(text: str, dur: float) -> str:
     t_in, t_out = 0.5, max(dur - 0.5, 1.2)
     a = _fade(t_in, t_out)
     if text.upper() == text:
-        return (f",drawtext=fontfile={FONT_CINE}:text='{t}':fontsize=78:fontcolor=white:"
-                f"x=110:y=h-250:alpha='{a}':{shadow},"
-                f"drawbox=x=112:y=ih-156:w=160:h=7:color=0xF2A93B:t=fill:enable='between(t,{t_in},{t_out})'")
+        # stats sit top-left, clear of the burnt-in captions at the bottom
+        return (f",drawtext=fontfile={FONT_CINE}:text='{t}':fontsize=70:fontcolor=white:"
+                f"x=110:y=175:alpha='{a}':{shadow},"
+                f"drawbox=x=112:y=262:w=150:h=7:color=0xF2A93B:t=fill:enable='between(t,{t_in},{t_out})'")
     return (f",drawtext=fontfile={FONT_CINE}:text='{t}':fontsize=52:fontcolor=white:"
             f"box=1:boxcolor=black@0.5:boxborderw=20:x=110:y=h-210:alpha='{a}'")
 
@@ -163,7 +164,14 @@ def render_beats(entry: dict, index: int, beats: list, topic_dir: Path, out: Pat
             # footage plays at real speed; AI clips may stretch to fill a long line
             speed = 1.0 if b.get("start") is not None else min(max(d / CLIP_SEC, 1.0), 1.6)
             z = float(b.get("zoom", 1.0))  # a little zoom pushes corner logos out of frame
-            chains.append(f"[{src}:v]scale={int(W * z)}:{int(H * z)}:force_original_aspect_ratio=increase,crop={W}:{H},"
+            if b.get("start") is not None:  # footage: a slow push in (or out) so no shot sits still
+                drift = 0.03 if j % 2 == 0 else -0.025
+                base = z * (1 if drift > 0 else 1 + abs(drift) * d)
+                sc = (f"scale=w='trunc({W}*{base:.4f}*(1+{drift}*t)/2)*2':h=-2:eval=frame,"
+                      f"scale=w='max(iw,{W})':h='max(ih,{H})':eval=frame")
+            else:
+                sc = f"scale={int(W * z)}:{int(H * z)}:force_original_aspect_ratio=increase"
+            chains.append(f"[{src}:v]setpts=PTS-STARTPTS,{sc},crop={W}:{H},"
                           f"setpts={speed:.3f}*(PTS-STARTPTS),fps={FPS},tpad=stop_mode=clone:stop_duration={d:.2f},"
                           f"trim=duration={d:.3f},setpts=PTS-STARTPTS,setsar=1[q{n}]")
             labels.append(f"[q{n}]"); n += 1
@@ -487,7 +495,10 @@ def run(ctx: Context) -> dict:
                  f"eq=contrast=1.10:saturation=1.08:gamma=1.04:brightness='0.02+{flash}':eval=frame,"
                  f"crop=w=iw-40:h=ih-40:x='20+14*sin(t*41)*({env})':y='20+11*cos(t*37)*({env})',"
                  f"scale={W}:{H}")
-        finish = (f"vignette=angle=PI/7,noise=alls=7:allf=t+u,"
+        caps = p.dir / "captions.ass"
+        sub = (f"subtitles={caps}:fontsdir=/usr/share/fonts/opentype/inter,"
+               if caps.exists() and not only else "")
+        finish = (f"vignette=angle=PI/7,noise=alls=7:allf=t+u,{sub}"
                   f"drawbox=x=0:y=0:w=iw:h={bar}:color=black:t=fill,"
                   f"drawbox=x=0:y=ih-{bar}:w=iw:h={bar}:color=black:t=fill,"
                   f"fade=t=in:st=0:d=1.0,fade=t=out:st={fade_out:.2f}:d=1.5,format=yuv420p[v]")

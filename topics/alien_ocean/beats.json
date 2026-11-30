@@ -2,31 +2,31 @@
  "s01_01": [
   {
    "path": "footage/bigfin_a.mp4",
-   "weight": 106,
+   "weight": 242,
    "start": 14.52,
    "zoom": 1.14
   },
   {
    "path": "footage/casper_a.mp4",
-   "weight": 89,
+   "weight": 242,
    "start": 7.08,
    "zoom": 1.14
   },
   {
    "path": "footage/dumbo_a.mp4",
-   "weight": 285,
+   "weight": 266,
    "start": 7.81,
    "zoom": 1.14
   },
   {
    "path": "footage/whip_a.mp4",
-   "weight": 264,
+   "weight": 279,
    "start": 7.19,
    "zoom": 1.14
   },
   {
    "path": "footage/glass_a.mp4",
-   "weight": 264,
+   "weight": 279,
    "start": 10.73,
    "zoom": 1.14
   }
@@ -34,984 +34,1098 @@
  "s01_02": [
   {
    "path": "footage/octo_eye.mp4",
-   "weight": 273,
+   "weight": 265,
    "start": 9.4,
    "zoom": 1.14
   },
   {
    "path": "footage/squid_orange.mp4",
-   "weight": 273,
+   "weight": 265,
    "start": 12.33,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_face.mp4",
-   "weight": 257,
+   "weight": 273,
    "start": 7.45,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_eye.mp4",
-   "weight": 115,
-   "start": 12.53,
+   "weight": 262,
+   "start": 12.45,
    "zoom": 1.14
   }
  ],
  "s01_03": [
   {
    "path": "footage/bigfin_b.mp4",
-   "weight": 229,
+   "weight": 261,
    "start": 14.52,
    "zoom": 1.14
   },
   {
    "path": "footage/cirrate_a.mp4",
-   "weight": 229,
+   "weight": 261,
    "start": 14.72,
    "zoom": 1.14
   },
   {
    "path": "footage/darksquid_a.mp4",
-   "weight": 331,
+   "weight": 351,
    "start": 15.14,
    "zoom": 1.14
   },
   {
    "path": "footage/bigfin_b.mp4",
-   "weight": 331,
-   "start": 17.21,
+   "weight": 351,
+   "start": 17.53,
    "zoom": 1.14
   }
  ],
  "s02_01": [
   {
    "path": "footage/octo_suckers.mp4",
-   "weight": 347,
+   "weight": 265,
    "start": 7.71,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_pink.mp4",
-   "weight": 152,
+   "weight": 265,
    "start": 7.29,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_purple.mp4",
-   "weight": 209,
+   "weight": 242,
    "start": 8.99,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_suckers.mp4",
-   "weight": 271,
-   "start": 11.57,
+   "weight": 264,
+   "start": 10.76,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_pink.mp4",
-   "weight": 271,
-   "start": 9.2,
+   "weight": 263,
+   "start": 10.34,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octo_purple.mp4",
+   "weight": 263,
+   "start": 11.81,
    "zoom": 1.14
   }
  ],
  "s02_02": [
   {
    "path": "footage/octo_red.mp4",
-   "weight": 159,
+   "weight": 242,
    "start": 4.85,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_walk.mp4",
-   "weight": 334,
+   "weight": 242,
    "start": 9.05,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_pale.mp4",
-   "weight": 334,
+   "weight": 242,
    "start": 9.54,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octo_red.mp4",
+   "weight": 242,
+   "start": 7.67,
    "zoom": 1.14
   }
  ],
  "s02_03": [
   {
    "path": "footage/octo_suckers.mp4",
-   "weight": 169,
-   "start": 14.68,
+   "weight": 242,
+   "start": 13.8,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_rock.mp4",
-   "weight": 354,
+   "weight": 334,
    "start": 9.36,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_friday.mp4",
-   "weight": 147,
+   "weight": 242,
    "start": 17.38,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_suckers.mp4",
-   "weight": 295,
-   "start": 16.77,
+   "weight": 332,
+   "start": 16.62,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_rock.mp4",
-   "weight": 295,
-   "start": 13.3,
+   "weight": 332,
+   "start": 13.1,
    "zoom": 1.14
   }
  ],
  "s02_04": [
   {
    "path": "footage/octo_purple.mp4",
-   "weight": 321,
-   "start": 11.48,
+   "weight": 287,
+   "start": 14.84,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_pale.mp4",
-   "weight": 321,
-   "start": 13.28,
+   "weight": 287,
+   "start": 12.37,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_walk.mp4",
-   "weight": 321,
-   "start": 12.78,
+   "weight": 287,
+   "start": 11.87,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octo_purple.mp4",
+   "weight": 287,
+   "start": 18.12,
    "zoom": 1.14
   }
  ],
  "s03_01": [
   {
    "path": "footage/swarm_a.mp4",
-   "weight": 237,
+   "weight": 317,
    "start": 7.76,
    "zoom": 1.14
   },
   {
    "path": "footage/swarm_a.mp4",
-   "weight": 325,
-   "start": 10.54,
+   "weight": 210,
+   "start": 11.33,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/swarm_a.mp4",
+   "weight": 210,
+   "start": 13.83,
    "zoom": 1.14
   }
  ],
  "s03_02": [
   {
    "path": "footage/cafe_a.mp4",
-   "weight": 354,
+   "weight": 327,
    "start": 15.19,
    "zoom": 1.14
   },
   {
    "path": "footage/swarm_a.mp4",
-   "weight": 354,
-   "start": 14.18,
+   "weight": 327,
+   "start": 16.33,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/cafe_a.mp4",
+   "weight": 327,
+   "start": 18.86,
    "zoom": 1.14
   }
  ],
  "s03_03": [
   {
    "path": "footage/squid_two.mp4",
-   "weight": 299,
+   "weight": 334,
    "start": 4.85,
    "zoom": 1.14
   },
   {
    "path": "footage/squid_blue.mp4",
-   "weight": 232,
+   "weight": 271,
    "start": 8.68,
    "zoom": 1.14
   },
   {
    "path": "footage/squid_two.mp4",
-   "weight": 232,
-   "start": 8.25,
+   "weight": 271,
+   "start": 8.59,
    "zoom": 1.14
   }
  ],
  "s03_04": [
   {
    "path": "footage/squid_blue.mp4",
-   "weight": 266,
-   "start": 11.4,
+   "weight": 274,
+   "start": 11.79,
    "zoom": 1.14
   },
   {
    "path": "footage/squid_d2.mp4",
-   "weight": 266,
+   "weight": 274,
    "start": 6.03,
    "zoom": 1.14
   },
   {
    "path": "footage/squid_blue.mp4",
-   "weight": 266,
-   "start": 14.45,
+   "weight": 274,
+   "start": 14.92,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/squid_d2.mp4",
+   "weight": 274,
+   "start": 9.16,
    "zoom": 1.14
   }
  ],
  "s04_01": [
   {
    "path": "footage/glass_a.mp4",
-   "weight": 242,
-   "start": 13.77,
+   "weight": 343,
+   "start": 13.92,
    "zoom": 1.14
   },
   {
    "path": "footage/glass_a.mp4",
-   "weight": 216,
-   "start": 16.59,
+   "weight": 189,
+   "start": 17.75,
    "zoom": 1.14
   },
   {
    "path": "footage/glass_a.mp4",
-   "weight": 216,
-   "start": 19.16,
+   "weight": 189,
+   "start": 20.04,
    "zoom": 1.14
   },
   {
    "path": "footage/glass_a.mp4",
-   "weight": 308,
-   "start": 21.72,
+   "weight": 211,
+   "start": 22.32,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/glass_a.mp4",
+   "weight": 211,
+   "start": 24.83,
    "zoom": 1.14
   }
  ],
  "s04_02": [
   {
    "path": "footage/glass_b.mp4",
-   "weight": 106,
+   "weight": 242,
    "start": 3.1,
    "zoom": 1.14
   },
   {
    "path": "footage/cockatoo_a.mp4",
-   "weight": 270,
+   "weight": 279,
    "start": 2.61,
    "zoom": 1.14
   },
   {
    "path": "footage/glass_b.mp4",
-   "weight": 270,
-   "start": 4.56,
+   "weight": 279,
+   "start": 5.92,
    "zoom": 1.14
   },
   {
    "path": "footage/cockatoo_a.mp4",
-   "weight": 270,
-   "start": 5.71,
+   "weight": 279,
+   "start": 5.8,
    "zoom": 1.14
   }
  ],
  "s04_03": [
   {
    "path": "footage/glass_a.mp4",
-   "weight": 282,
-   "start": 25.2,
+   "weight": 241,
+   "start": 27.34,
    "zoom": 1.14
   },
   {
    "path": "footage/glass_b.mp4",
-   "weight": 282,
-   "start": 7.65,
+   "weight": 241,
+   "start": 9.11,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/glass_a.mp4",
+   "weight": 241,
+   "start": 30.16,
    "zoom": 1.14
   }
  ],
  "s04_04": [
   {
    "path": "footage/glass_b.mp4",
-   "weight": 245,
-   "start": 10.88,
-   "zoom": 1.14
-  },
-  {
-   "path": "footage/cockatoo_a.mp4",
-   "weight": 245,
-   "start": 8.8,
-   "zoom": 1.14
-  },
-  {
-   "path": "footage/glass_b.mp4",
-   "weight": 234,
+   "weight": 292,
    "start": 3.1,
    "zoom": 1.14
   },
   {
    "path": "footage/cockatoo_a.mp4",
-   "weight": 234,
+   "weight": 292,
    "start": 2.61,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/glass_b.mp4",
+   "weight": 277,
+   "start": 6.42,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/cockatoo_a.mp4",
+   "weight": 277,
+   "start": 5.93,
    "zoom": 1.14
   }
  ],
  "s05_01": [
   {
    "path": "footage/whip_b.mp4",
-   "weight": 228,
+   "weight": 336,
    "start": 9.56,
    "zoom": 1.14
   },
   {
    "path": "footage/whip_b.mp4",
-   "weight": 125,
-   "start": 12.24,
+   "weight": 242,
+   "start": 13.32,
    "zoom": 1.14
   },
   {
    "path": "footage/whip_b.mp4",
-   "weight": 302,
-   "start": 13.89,
+   "weight": 279,
+   "start": 16.14,
    "zoom": 1.14
   },
   {
    "path": "footage/whip_b.mp4",
-   "weight": 302,
-   "start": 17.31,
+   "weight": 279,
+   "start": 19.33,
    "zoom": 1.14
   }
  ],
  "s05_02": [
   {
    "path": "footage/whip_a.mp4",
-   "weight": 272,
-   "start": 10.24,
+   "weight": 327,
+   "start": 10.39,
    "zoom": 1.14
   },
   {
    "path": "footage/whip_b.mp4",
-   "weight": 272,
-   "start": 20.72,
+   "weight": 327,
+   "start": 22.53,
    "zoom": 1.14
   },
   {
    "path": "footage/whip_a.mp4",
-   "weight": 272,
-   "start": 13.36,
+   "weight": 327,
+   "start": 14.05,
    "zoom": 1.14
   }
  ],
  "s05_03": [
   {
    "path": "footage/redsquid_a.mp4",
-   "weight": 138,
+   "weight": 242,
    "start": 4.67,
    "zoom": 1.14
   },
   {
    "path": "footage/redsquid_b.mp4",
-   "weight": 325,
+   "weight": 352,
    "start": 8.59,
    "zoom": 1.14
   },
   {
    "path": "footage/redsquid_c.mp4",
-   "weight": 325,
+   "weight": 352,
    "start": 8.88,
    "zoom": 1.14
   },
   {
    "path": "footage/redsquid_a.mp4",
-   "weight": 321,
-   "start": 6.45,
+   "weight": 226,
+   "start": 7.49,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/redsquid_b.mp4",
+   "weight": 226,
+   "start": 12.51,
    "zoom": 1.14
   }
  ],
  "s05_04": [
   {
    "path": "footage/whip_a.mp4",
-   "weight": 275,
-   "start": 16.47,
+   "weight": 327,
+   "start": 17.72,
    "zoom": 1.14
   },
   {
    "path": "footage/redsquid_b.mp4",
-   "weight": 275,
-   "start": 12.24,
+   "weight": 327,
+   "start": 15.17,
    "zoom": 1.14
   },
   {
    "path": "footage/whip_a.mp4",
-   "weight": 275,
-   "start": 19.63,
+   "weight": 327,
+   "start": 21.39,
    "zoom": 1.14
   }
  ],
  "s06_01": [
   {
    "path": "footage/warty_a.mp4",
-   "weight": 264,
+   "weight": 208,
    "start": 12.81,
    "zoom": 1.14
   },
   {
    "path": "footage/warty_a.mp4",
-   "weight": 216,
-   "start": 15.86,
+   "weight": 208,
+   "start": 15.29,
    "zoom": 1.14
   },
   {
    "path": "footage/warty_a.mp4",
-   "weight": 216,
-   "start": 18.41,
+   "weight": 243,
+   "start": 17.76,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/warty_a.mp4",
+   "weight": 243,
+   "start": 20.6,
    "zoom": 1.14
   }
  ],
  "s06_02": [
   {
    "path": "footage/octo_den.mp4",
-   "weight": 308,
+   "weight": 243,
    "start": 4.67,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_rock2.mp4",
-   "weight": 308,
+   "weight": 243,
    "start": 9.36,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_den.mp4",
-   "weight": 195,
-   "start": 8.15,
+   "weight": 243,
+   "start": 7.5,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_rock2.mp4",
-   "weight": 195,
-   "start": 12.84,
+   "weight": 245,
+   "start": 12.19,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octo_den.mp4",
+   "weight": 245,
+   "start": 10.32,
    "zoom": 1.14
   }
  ],
  "s06_03": [
   {
    "path": "footage/warty_a.mp4",
-   "weight": 229,
-   "start": 20.97,
+   "weight": 220,
+   "start": 23.43,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_camo.mp4",
-   "weight": 229,
+   "weight": 220,
    "start": 8.58,
    "zoom": 1.14
   },
   {
    "path": "footage/warty_a.mp4",
-   "weight": 229,
-   "start": 23.66,
+   "weight": 220,
+   "start": 26.03,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_camo.mp4",
-   "weight": 229,
-   "start": 11.28,
+   "weight": 220,
+   "start": 11.18,
    "zoom": 1.14
   },
   {
    "path": "footage/warty_a.mp4",
-   "weight": 192,
-   "start": 26.35,
+   "weight": 257,
+   "start": 28.63,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_camo.mp4",
-   "weight": 192,
-   "start": 13.97,
+   "weight": 257,
+   "start": 13.78,
    "zoom": 1.14
   }
  ],
  "s06_04": [
   {
    "path": "footage/octo_rock.mp4",
-   "weight": 309,
-   "start": 16.65,
+   "weight": 323,
+   "start": 16.82,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_den.mp4",
-   "weight": 309,
-   "start": 10.5,
+   "weight": 323,
+   "start": 13.18,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_rock.mp4",
-   "weight": 173,
-   "start": 20.13,
+   "weight": 261,
+   "start": 20.45,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_den.mp4",
-   "weight": 253,
-   "start": 13.99,
+   "weight": 269,
+   "start": 16.81,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_rock.mp4",
-   "weight": 253,
-   "start": 22.26,
+   "weight": 269,
+   "start": 23.46,
    "zoom": 1.14
   }
  ],
  "s07_01": [
   {
    "path": "footage/dumbo_a.mp4",
-   "weight": 204,
-   "start": 11.05,
+   "weight": 181,
+   "start": 10.87,
    "zoom": 1.14
   },
   {
    "path": "footage/dumbo_a.mp4",
-   "weight": 355,
-   "start": 13.49,
+   "weight": 181,
+   "start": 13.08,
    "zoom": 1.14
   },
   {
    "path": "footage/dumbo_a.mp4",
-   "weight": 355,
-   "start": 17.45,
+   "weight": 267,
+   "start": 15.29,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/dumbo_a.mp4",
+   "weight": 267,
+   "start": 18.36,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/dumbo_a.mp4",
+   "weight": 267,
+   "start": 21.43,
    "zoom": 1.14
   }
  ],
  "s07_02": [
   {
    "path": "footage/dumbo_c.mp4",
-   "weight": 310,
+   "weight": 274,
    "start": 6.71,
    "zoom": 1.14
   },
   {
    "path": "footage/dumbo_d.mp4",
-   "weight": 310,
+   "weight": 274,
    "start": 13.91,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/dumbo_c.mp4",
+   "weight": 274,
+   "start": 9.84,
    "zoom": 1.14
   }
  ],
  "s07_03": [
   {
    "path": "footage/dumbo_b.mp4",
-   "weight": 245,
+   "weight": 260,
    "start": 7.57,
    "zoom": 1.14
   },
   {
    "path": "footage/cirrate_a.mp4",
-   "weight": 245,
-   "start": 17.4,
+   "weight": 260,
+   "start": 17.72,
    "zoom": 1.14
   },
   {
    "path": "footage/dumbo_b.mp4",
-   "weight": 245,
-   "start": 10.42,
+   "weight": 260,
+   "start": 10.57,
    "zoom": 1.14
   },
   {
    "path": "footage/cirrate_a.mp4",
-   "weight": 184,
-   "start": 20.25,
+   "weight": 279,
+   "start": 20.72,
    "zoom": 1.14
   },
   {
    "path": "footage/dumbo_b.mp4",
-   "weight": 184,
-   "start": 13.27,
+   "weight": 279,
+   "start": 13.57,
    "zoom": 1.14
   }
  ],
  "s07_04": [
   {
    "path": "footage/dumbo_a.mp4",
-   "weight": 327,
-   "start": 21.4,
+   "weight": 203,
+   "start": 24.5,
    "zoom": 1.14
   },
   {
    "path": "footage/dumbo_c.mp4",
-   "weight": 320,
-   "start": 10.2,
+   "weight": 203,
+   "start": 12.98,
    "zoom": 1.14
   },
   {
    "path": "footage/dumbo_a.mp4",
-   "weight": 320,
-   "start": 25.07,
+   "weight": 330,
+   "start": 26.93,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/dumbo_c.mp4",
+   "weight": 330,
+   "start": 15.41,
    "zoom": 1.14
   }
  ],
  "s08_01": [
   {
    "path": "footage/casper_a.mp4",
-   "weight": 271,
-   "start": 8.38,
+   "weight": 228,
+   "start": 9.9,
    "zoom": 1.14
   },
   {
    "path": "footage/casper_a.mp4",
-   "weight": 305,
-   "start": 11.49,
+   "weight": 228,
+   "start": 12.58,
    "zoom": 1.14
   },
   {
    "path": "footage/casper_a.mp4",
-   "weight": 305,
-   "start": 14.94,
+   "weight": 346,
+   "start": 15.26,
    "zoom": 1.14
   },
   {
    "path": "footage/casper_a.mp4",
-   "weight": 305,
-   "start": 18.39,
+   "weight": 346,
+   "start": 19.12,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/casper_a.mp4",
+   "weight": 346,
+   "start": 22.99,
    "zoom": 1.14
   }
  ],
  "s08_02": [
   {
    "path": "footage/casper_a.mp4",
-   "weight": 302,
-   "start": 21.84,
+   "weight": 350,
+   "start": 26.85,
    "zoom": 1.14
   },
   {
    "path": "footage/casper_a.mp4",
-   "weight": 291,
-   "start": 25.26,
+   "weight": 322,
+   "start": 30.75,
    "zoom": 1.14
   },
   {
    "path": "footage/casper_a.mp4",
-   "weight": 291,
-   "start": 28.57,
+   "weight": 322,
+   "start": 7.08,
    "zoom": 1.14
   },
   {
    "path": "footage/casper_a.mp4",
-   "weight": 274,
-   "start": 31.88,
+   "weight": 360,
+   "start": 10.7,
    "zoom": 1.14
   }
  ],
  "s08_03": [
   {
    "path": "footage/casper_a.mp4",
-   "weight": 301,
-   "start": 7.08,
+   "weight": 358,
+   "start": 14.7,
    "zoom": 1.14
   },
   {
    "path": "footage/casper_a.mp4",
-   "weight": 301,
-   "start": 10.49,
+   "weight": 358,
+   "start": 18.68,
    "zoom": 1.14
   }
  ],
  "s08_04": [
   {
    "path": "footage/casper_a.mp4",
-   "weight": 157,
-   "start": 13.89,
+   "weight": 252,
+   "start": 22.66,
    "zoom": 1.14
   },
   {
    "path": "footage/casper_a.mp4",
-   "weight": 309,
-   "start": 15.87,
+   "weight": 325,
+   "start": 25.58,
    "zoom": 1.14
   },
   {
    "path": "footage/casper_a.mp4",
-   "weight": 309,
-   "start": 19.35,
+   "weight": 325,
+   "start": 29.23,
    "zoom": 1.14
   },
   {
    "path": "footage/casper_a.mp4",
-   "weight": 274,
-   "start": 22.84,
+   "weight": 275,
+   "start": 7.08,
    "zoom": 1.14
   },
   {
    "path": "footage/casper_a.mp4",
-   "weight": 274,
-   "start": 25.98,
+   "weight": 275,
+   "start": 10.23,
    "zoom": 1.14
   }
  ],
  "s09_01": [
   {
    "path": "footage/octo_face.mp4",
-   "weight": 201,
-   "start": 10.42,
+   "weight": 285,
+   "start": 10.59,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_face.mp4",
-   "weight": 201,
-   "start": 12.83,
+   "weight": 307,
+   "start": 13.84,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_face.mp4",
-   "weight": 248,
-   "start": 15.24,
+   "weight": 260,
+   "start": 17.31,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_face.mp4",
-   "weight": 248,
-   "start": 18.13,
+   "weight": 260,
+   "start": 20.31,
    "zoom": 1.14
   }
  ],
  "s09_02": [
   {
    "path": "footage/octo_eye.mp4",
-   "weight": 223,
-   "start": 14.08,
+   "weight": 245,
+   "start": 15.47,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_pink.mp4",
-   "weight": 223,
-   "start": 12.31,
+   "weight": 245,
+   "start": 13.37,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_eye.mp4",
-   "weight": 237,
-   "start": 16.71,
+   "weight": 258,
+   "start": 18.32,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_pink.mp4",
-   "weight": 237,
-   "start": 14.94,
+   "weight": 258,
+   "start": 16.22,
    "zoom": 1.14
   }
  ],
  "s09_03": [
   {
    "path": "footage/octo_sponge.mp4",
-   "weight": 265,
+   "weight": 299,
    "start": 6.85,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_camo.mp4",
-   "weight": 265,
-   "start": 16.29,
+   "weight": 299,
+   "start": 16.75,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_blue.mp4",
-   "weight": 265,
+   "weight": 299,
    "start": 4.33,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_sponge.mp4",
-   "weight": 309,
-   "start": 9.9,
+   "weight": 211,
+   "start": 10.24,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octo_camo.mp4",
+   "weight": 211,
+   "start": 20.14,
    "zoom": 1.14
   }
  ],
  "s09_04": [
   {
    "path": "footage/octo_suckers.mp4",
-   "weight": 219,
-   "start": 20.12,
+   "weight": 217,
+   "start": 20.33,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_friday.mp4",
-   "weight": 219,
-   "start": 19.26,
+   "weight": 217,
+   "start": 20.21,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_suckers.mp4",
-   "weight": 336,
-   "start": 22.71,
+   "weight": 214,
+   "start": 22.91,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octo_friday.mp4",
+   "weight": 214,
+   "start": 22.78,
    "zoom": 1.14
   }
  ],
  "s10_01": [
   {
    "path": "footage/squid_crab.mp4",
-   "weight": 311,
+   "weight": 321,
    "start": 4.83,
    "zoom": 1.14
   },
   {
    "path": "footage/squid_crab.mp4",
-   "weight": 201,
-   "start": 8.34,
+   "weight": 237,
+   "start": 8.44,
    "zoom": 1.14
   },
   {
    "path": "footage/squid_crab.mp4",
-   "weight": 201,
-   "start": 10.75,
+   "weight": 237,
+   "start": 11.21,
    "zoom": 1.14
   }
  ],
  "s10_02": [
   {
    "path": "footage/squid_crab.mp4",
-   "weight": 259,
-   "start": 13.16,
+   "weight": 263,
+   "start": 13.97,
    "zoom": 1.14
   },
   {
    "path": "footage/cafe_a.mp4",
-   "weight": 259,
-   "start": 19.14,
+   "weight": 263,
+   "start": 22.53,
    "zoom": 1.14
   },
   {
    "path": "footage/squid_crab.mp4",
-   "weight": 266,
-   "start": 16.16,
+   "weight": 334,
+   "start": 17.0,
    "zoom": 1.14
   },
   {
    "path": "footage/cafe_a.mp4",
-   "weight": 266,
-   "start": 22.13,
+   "weight": 334,
+   "start": 25.56,
    "zoom": 1.14
   }
  ],
  "s11_01": [
   {
    "path": "footage/bigfin_a.mp4",
-   "weight": 228,
-   "start": 15.98,
+   "weight": 319,
+   "start": 17.34,
    "zoom": 1.14
   },
   {
    "path": "footage/bigfin_a.mp4",
-   "weight": 197,
-   "start": 18.66,
+   "weight": 206,
+   "start": 20.93,
    "zoom": 1.14
   },
   {
    "path": "footage/bigfin_a.mp4",
-   "weight": 197,
-   "start": 21.03,
+   "weight": 206,
+   "start": 23.4,
    "zoom": 1.14
   }
  ],
  "s11_02": [
   {
    "path": "footage/bigfin_b.mp4",
-   "weight": 260,
-   "start": 20.91,
+   "weight": 337,
+   "start": 21.44,
    "zoom": 1.14
   },
   {
    "path": "footage/bigfin_b.mp4",
-   "weight": 260,
-   "start": 23.92,
+   "weight": 337,
+   "start": 25.21,
    "zoom": 1.14
   },
   {
    "path": "footage/bigfin_b.mp4",
-   "weight": 260,
-   "start": 26.92,
+   "weight": 337,
+   "start": 28.98,
    "zoom": 1.14
   }
  ],
  "s11_03": [
   {
    "path": "footage/bigfin_a.mp4",
-   "weight": 311,
-   "start": 23.4,
+   "weight": 253,
+   "start": 25.86,
    "zoom": 1.14
   },
   {
    "path": "footage/bigfin_a.mp4",
-   "weight": 311,
-   "start": 26.91,
+   "weight": 253,
+   "start": 28.79,
    "zoom": 1.14
   },
   {
    "path": "footage/bigfin_a.mp4",
-   "weight": 298,
-   "start": 30.41,
+   "weight": 253,
+   "start": 31.72,
    "zoom": 1.14
   },
   {
    "path": "footage/bigfin_a.mp4",
-   "weight": 298,
-   "start": 33.8,
+   "weight": 339,
+   "start": 34.65,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/bigfin_a.mp4",
+   "weight": 339,
+   "start": 38.44,
    "zoom": 1.14
   }
  ],
  "s11_04": [
   {
    "path": "footage/bigfin_b.mp4",
-   "weight": 242,
-   "start": 29.93,
-   "zoom": 1.14
-  },
-  {
-   "path": "footage/bigfin_b.mp4",
-   "weight": 242,
+   "weight": 251,
    "start": 32.75,
    "zoom": 1.14
   },
   {
    "path": "footage/bigfin_b.mp4",
-   "weight": 231,
-   "start": 35.58,
+   "weight": 251,
+   "start": 35.66,
    "zoom": 1.14
   },
   {
    "path": "footage/bigfin_b.mp4",
-   "weight": 231,
-   "start": 38.28,
+   "weight": 269,
+   "start": 38.57,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/bigfin_b.mp4",
+   "weight": 269,
+   "start": 41.66,
    "zoom": 1.14
   }
  ],
  "s12_01": [
   {
    "path": "footage/darksquid_b.mp4",
-   "weight": 254,
+   "weight": 313,
    "start": 15.14,
    "zoom": 1.14
   },
   {
    "path": "footage/squid_orange2.mp4",
-   "weight": 254,
+   "weight": 313,
    "start": 12.33,
    "zoom": 1.14
   },
   {
    "path": "footage/octo_suckers.mp4",
-   "weight": 271,
-   "start": 26.47,
+   "weight": 324,
+   "start": 25.45,
    "zoom": 1.14
   }
  ],
  "s12_02": [
   {
    "path": "footage/dumbo_a.mp4",
-   "weight": 230,
-   "start": 28.67,
+   "weight": 271,
+   "start": 30.63,
    "zoom": 1.14
   },
   {
    "path": "footage/casper_a.mp4",
-   "weight": 209,
-   "start": 29.12,
+   "weight": 245,
+   "start": 13.38,
    "zoom": 1.14
   },
   {
    "path": "footage/bigfin_a.mp4",
-   "weight": 209,
-   "start": 37.18,
+   "weight": 245,
+   "start": 42.23,
    "zoom": 1.14
   }
  ]

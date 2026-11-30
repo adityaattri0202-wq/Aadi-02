@@ -10,450 +10,451 @@ Style: Cap,Inter Display Black,98,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,-1
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
-Dialogue: 0,0:00:00.15,0:00:01.00,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}THREE{\c&HFFFFFF&} {\c&H00E4FF&}HEARTS{\c&HFFFFFF&}
-Dialogue: 0,0:00:02.52,0:00:03.17,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}BLUE{\c&HFFFFFF&} {\c&H00E4FF&}BLOOD{\c&HFFFFFF&}
-Dialogue: 0,0:00:04.94,0:00:05.42,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ARMS THAT CAN
-Dialogue: 0,0:00:05.43,0:00:06.65,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THINK FOR THEMSELVES
-Dialogue: 0,0:00:07.61,0:00:07.95,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND SOME OF
-Dialogue: 0,0:00:07.96,0:00:08.97,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEM LIVE {\c&H00E4FF&}MILES{\c&HFFFFFF&}
-Dialogue: 0,0:00:08.98,0:00:10.48,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BELOW THE SURFACE
-Dialogue: 0,0:00:10.67,0:00:12.01,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IN TOTAL {\c&H00E4FF&}DARKNESS{\c&HFFFFFF&}
-Dialogue: 0,0:00:13.18,0:00:14.42,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IF {\c&H00E4FF&}ALIENS{\c&HFFFFFF&} EVER
-Dialogue: 0,0:00:14.43,0:00:15.26,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}VISITED EARTH
-Dialogue: 0,0:00:15.40,0:00:15.82,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY MIGHT LOOK
-Dialogue: 0,0:00:15.83,0:00:16.43,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A LOT LIKE
-Dialogue: 0,0:00:16.44,0:00:17.17,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE CREATURES IN
-Dialogue: 0,0:00:17.18,0:00:17.90,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THIS VIDEO
-Dialogue: 0,0:00:18.50,0:00:19.32,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EXCEPT THESE AREN'T
-Dialogue: 0,0:00:19.33,0:00:20.27,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FROM ANOTHER PLANET
-Dialogue: 0,0:00:21.24,0:00:22.12,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY'RE FROM OURS
-Dialogue: 0,0:00:23.85,0:00:24.35,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EVERY CLIP YOU'RE
-Dialogue: 0,0:00:24.36,0:00:25.19,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ABOUT TO SEE
-Dialogue: 0,0:00:25.20,0:00:26.55,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IS {\c&H00E4FF&}REAL{\c&HFFFFFF&} FOOTAGE
-Dialogue: 0,0:00:26.74,0:00:27.69,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FILMED BY DEEP-SEA
-Dialogue: 0,0:00:27.70,0:00:28.47,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ROBOTS
-Dialogue: 0,0:00:29.06,0:00:29.65,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND STAY UNTIL
-Dialogue: 0,0:00:29.66,0:00:30.21,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER ONE
-Dialogue: 0,0:00:30.36,0:00:31.16,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BECAUSE IT'S SO
-Dialogue: 0,0:00:31.17,0:00:32.34,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}RARE THAT SCIENTISTS
-Dialogue: 0,0:00:32.35,0:00:32.74,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HAVE SEEN IT
-Dialogue: 0,0:00:32.75,0:00:33.79,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ALIVE {\c&H00E4FF&}ONLY{\c&HFFFFFF&} A
-Dialogue: 0,0:00:33.80,0:00:34.97,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HANDFUL OF TIMES
-Dialogue: 0,0:00:36.13,0:00:36.62,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}FIRST{\c&HFFFFFF&}
-Dialogue: 0,0:00:37.02,0:00:38.09,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHY DO OCTOPUSES
-Dialogue: 0,0:00:38.10,0:00:39.39,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND SQUID FEEL
-Dialogue: 0,0:00:39.49,0:00:40.41,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SO {\c&H00E4FF&}ALIEN{\c&HFFFFFF&}
-Dialogue: 0,0:00:41.39,0:00:41.85,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}START WITH THE
-Dialogue: 0,0:00:41.86,0:00:42.33,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}HEART{\c&HFFFFFF&}
-Dialogue: 0,0:00:43.81,0:00:45.04,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OCTOPUSES HAVE {\c&H00E4FF&}THREE{\c&HFFFFFF&}
-Dialogue: 0,0:00:45.05,0:00:45.49,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OF THEM
-Dialogue: 0,0:00:46.44,0:00:47.41,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}TWO{\c&HFFFFFF&} PUMP {\c&H00E4FF&}BLOOD{\c&HFFFFFF&}
-Dialogue: 0,0:00:47.42,0:00:48.34,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THROUGH THE GILLS
-Dialogue: 0,0:00:48.48,0:00:49.42,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND ONE PUMPS
-Dialogue: 0,0:00:49.43,0:00:49.70,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT TO THE
-Dialogue: 0,0:00:49.71,0:00:50.08,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}REST OF THE
-Dialogue: 0,0:00:50.09,0:00:50.57,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BODY
-Dialogue: 0,0:00:51.70,0:00:52.36,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND THEIR {\c&H00E4FF&}BLOOD{\c&HFFFFFF&}
-Dialogue: 0,0:00:52.37,0:00:53.07,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IS {\c&H00E4FF&}BLUE{\c&HFFFFFF&}
-Dialogue: 0,0:00:54.11,0:00:55.14,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}INSTEAD OF IRON
-Dialogue: 0,0:00:55.46,0:00:56.36,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT USES {\c&H00E4FF&}COPPER{\c&HFFFFFF&}
-Dialogue: 0,0:00:56.37,0:00:57.48,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO CARRY OXYGEN
-Dialogue: 0,0:00:57.77,0:00:58.51,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHICH WORKS BETTER
-Dialogue: 0,0:00:58.52,0:00:59.35,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IN COLD WATER
-Dialogue: 0,0:00:59.36,0:01:00.27,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WITH LITTLE OXYGEN
-Dialogue: 0,0:01:01.41,0:01:01.86,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEN THERE'S THE
-Dialogue: 0,0:01:01.87,0:01:02.37,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}BRAIN{\c&HFFFFFF&}
-Dialogue: 0,0:01:03.81,0:01:04.15,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MOST OF AN
-Dialogue: 0,0:01:04.16,0:01:05.98,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OCTOPUS'S NEURONS AREN'T
-Dialogue: 0,0:01:05.99,0:01:06.58,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IN ITS HEAD
-Dialogue: 0,0:01:07.17,0:01:07.48,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY'RE IN ITS
-Dialogue: 0,0:01:07.49,0:01:08.13,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ARMS
-Dialogue: 0,0:01:09.56,0:01:10.43,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EACH ARM CAN
-Dialogue: 0,0:01:10.44,0:01:11.07,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TASTE
-Dialogue: 0,0:01:11.17,0:01:11.75,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TOUCH
-Dialogue: 0,0:01:11.89,0:01:12.61,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND REACT ON
-Dialogue: 0,0:01:12.62,0:01:13.12,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ITS OWN
-Dialogue: 0,0:01:13.28,0:01:14.16,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ALMOST LIKE {\c&H00E4FF&}EIGHT{\c&HFFFFFF&}
-Dialogue: 0,0:01:14.17,0:01:15.11,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EXTRA {\c&H00E4FF&}BRAINS{\c&HFFFFFF&}
-Dialogue: 0,0:01:16.20,0:01:16.50,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND WHEN THEY
-Dialogue: 0,0:01:16.51,0:01:17.44,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NEED TO ESCAPE
-Dialogue: 0,0:01:17.79,0:01:18.38,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MANY OF THEM
-Dialogue: 0,0:01:18.39,0:01:19.11,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CAN DO SOMETHING
-Dialogue: 0,0:01:19.12,0:01:19.95,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}NO{\c&HFFFFFF&} FISH CAN
-Dialogue: 0,0:01:19.96,0:01:20.40,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DO
-Dialogue: 0,0:01:20.84,0:01:21.56,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SQUIRT A CLOUD
-Dialogue: 0,0:01:21.57,0:01:22.00,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OF {\c&H00E4FF&}INK{\c&HFFFFFF&}
-Dialogue: 0,0:01:22.34,0:01:23.32,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A {\c&H00E4FF&}DARK{\c&HFFFFFF&} DECOY
-Dialogue: 0,0:01:23.33,0:01:24.50,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAT CONFUSES WHATEVER
-Dialogue: 0,0:01:24.52,0:01:25.34,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IS CHASING THEM
-Dialogue: 0,0:01:25.68,0:01:26.11,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHILE THEY JET
-Dialogue: 0,0:01:26.12,0:01:26.61,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AWAY
-Dialogue: 0,0:01:27.72,0:01:28.44,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER {\c&H00E4FF&}EIGHT{\c&HFFFFFF&}
-Dialogue: 0,0:01:28.86,0:01:29.93,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE SQUID SWARM
-Dialogue: 0,0:01:30.89,0:01:31.53,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DOWN HERE
-Dialogue: 0,0:01:31.74,0:01:32.34,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SQUID
-Dialogue: 0,0:01:32.59,0:01:33.44,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DON'T ALWAYS HUNT
-Dialogue: 0,0:01:33.45,0:01:33.93,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ALONE
-Dialogue: 0,0:01:35.08,0:01:35.47,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THIS IS A
-Dialogue: 0,0:01:35.48,0:01:37.05,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}REAL{\c&HFFFFFF&} FEEDING FRENZY
-Dialogue: 0,0:01:37.06,0:01:38.06,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FILMED IN THE
-Dialogue: 0,0:01:38.07,0:01:38.50,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DEEP
-Dialogue: 0,0:01:38.71,0:01:39.55,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WITH SQUID
-Dialogue: 0,0:01:39.69,0:01:40.39,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DARTING IN FROM
-Dialogue: 0,0:01:40.40,0:01:41.18,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE {\c&H00E4FF&}DARKNESS{\c&HFFFFFF&}
-Dialogue: 0,0:01:41.33,0:01:41.92,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DRAWN BY THE
-Dialogue: 0,0:01:41.93,0:01:42.56,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIGHTS
-Dialogue: 0,0:01:42.67,0:01:43.20,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND THE FOOD
-Dialogue: 0,0:01:43.21,0:01:43.77,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AROUND THEM
-Dialogue: 0,0:01:44.88,0:01:45.61,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SQUID ARE SOME
-Dialogue: 0,0:01:45.62,0:01:46.44,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OF THE FASTEST
-Dialogue: 0,0:01:46.45,0:01:47.10,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ANIMALS IN THE
-Dialogue: 0,0:01:47.11,0:01:47.64,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEA
-Dialogue: 0,0:01:48.22,0:01:49.28,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY SHOOT WATER
-Dialogue: 0,0:01:49.31,0:01:49.56,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OUT OF A
-Dialogue: 0,0:01:49.57,0:01:50.57,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FUNNEL TO BLAST
-Dialogue: 0,0:01:50.58,0:01:51.09,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FORWARD
-Dialogue: 0,0:01:51.28,0:01:51.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIKE A LIVING
-Dialogue: 0,0:01:51.84,0:01:52.51,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}JET ENGINE
-Dialogue: 0,0:01:53.64,0:01:54.99,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SOME DEEP-SEA SQUID
-Dialogue: 0,0:01:55.07,0:01:56.16,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CAN EVEN FLASH
-Dialogue: 0,0:01:56.17,0:01:57.18,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIGHT ACROSS THEIR
-Dialogue: 0,0:01:57.19,0:01:57.78,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BODIES
-Dialogue: 0,0:01:58.04,0:01:58.94,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SENDING SIGNALS IN
-Dialogue: 0,0:01:58.95,0:01:59.79,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A WORLD WHERE
-Dialogue: 0,0:01:59.80,0:02:00.78,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE {\c&H00E4FF&}ONLY{\c&HFFFFFF&} LIGHT
-Dialogue: 0,0:02:00.83,0:02:01.54,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IS THE LIGHT
-Dialogue: 0,0:02:01.55,0:02:02.58,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAT ANIMALS MAKE
-Dialogue: 0,0:02:02.59,0:02:03.46,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEMSELVES
-Dialogue: 0,0:02:04.59,0:02:05.41,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER {\c&H00E4FF&}SEVEN{\c&HFFFFFF&}
-Dialogue: 0,0:02:05.71,0:02:07.07,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE COCKATOO SQUID
-Dialogue: 0,0:02:08.00,0:02:08.30,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT'S PART OF
-Dialogue: 0,0:02:08.31,0:02:08.89,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A FAMILY OF
-Dialogue: 0,0:02:08.90,0:02:09.90,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}GLASS SQUIDS
-Dialogue: 0,0:02:10.03,0:02:10.42,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND YOU CAN
-Dialogue: 0,0:02:10.43,0:02:11.19,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEE WHY
-Dialogue: 0,0:02:11.80,0:02:12.80,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ITS BODY IS
-Dialogue: 0,0:02:12.81,0:02:14.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ALMOST COMPLETELY {\c&H00E4FF&}TRANSPARENT{\c&HFFFFFF&}
-Dialogue: 0,0:02:16.00,0:02:16.38,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LOOK AT THOSE
-Dialogue: 0,0:02:16.39,0:02:16.97,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EYES
-Dialogue: 0,0:02:18.43,0:02:18.76,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY SIT ON
-Dialogue: 0,0:02:18.77,0:02:19.12,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TOP OF THE
-Dialogue: 0,0:02:19.13,0:02:19.64,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BODY LIKE A
-Dialogue: 0,0:02:19.65,0:02:20.80,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}PAIR OF HEADLIGHTS
-Dialogue: 0,0:02:20.89,0:02:21.50,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND UNDER THEM
-Dialogue: 0,0:02:21.51,0:02:22.28,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ARE LITTLE LIGHTS
-Dialogue: 0,0:02:22.29,0:02:23.73,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAT GLOW DOWNWARD
-Dialogue: 0,0:02:23.74,0:02:24.22,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO HIDE ITS
-Dialogue: 0,0:02:24.23,0:02:25.16,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SHADOW FROM HUNTERS
-Dialogue: 0,0:02:25.17,0:02:25.69,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BELOW
-Dialogue: 0,0:02:26.81,0:02:27.97,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SOME GLASS SQUID
-Dialogue: 0,0:02:28.17,0:02:28.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CAN EVEN PULL
-Dialogue: 0,0:02:28.84,0:02:29.34,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEIR HEADS INTO
-Dialogue: 0,0:02:29.35,0:02:30.13,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEIR BODIES
-Dialogue: 0,0:02:30.23,0:02:30.90,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND PUFF UP
-Dialogue: 0,0:02:30.91,0:02:31.61,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIKE A BALLOON
-Dialogue: 0,0:02:31.68,0:02:32.31,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHEN THEY FEEL
-Dialogue: 0,0:02:32.32,0:02:32.91,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THREATENED
-Dialogue: 0,0:02:34.03,0:02:35.13,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MANY GLASS SQUID
-Dialogue: 0,0:02:35.14,0:02:35.92,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FILL A BIG
-Dialogue: 0,0:02:35.93,0:02:36.49,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CHAMBER IN THEIR
-Dialogue: 0,0:02:36.50,0:02:37.09,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BODIES WITH A
-Dialogue: 0,0:02:37.09,0:02:38.56,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIGHTER LIQUID RICH
-Dialogue: 0,0:02:38.59,0:02:39.29,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IN AMMONIA
-Dialogue: 0,0:02:39.87,0:02:40.23,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT WORKS LIKE
-Dialogue: 0,0:02:40.24,0:02:41.48,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A BUILT-IN FLOAT
-Dialogue: 0,0:02:41.77,0:02:42.11,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SO THEY CAN
-Dialogue: 0,0:02:42.12,0:02:42.69,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HANG IN THE
-Dialogue: 0,0:02:42.70,0:02:43.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WATER WITHOUT SWIMMING
-Dialogue: 0,0:02:43.84,0:02:44.29,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AT ALL
-Dialogue: 0,0:02:45.41,0:02:46.46,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER {\c&H00E4FF&}SIX{\c&HFFFFFF&}
-Dialogue: 0,0:02:46.57,0:02:47.79,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE WHIPLASH SQUID
-Dialogue: 0,0:02:48.77,0:02:49.84,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WATCH THOSE ARMS
-Dialogue: 0,0:02:51.18,0:02:51.62,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}TWO{\c&HFFFFFF&} OF THEM
-Dialogue: 0,0:02:51.63,0:02:52.97,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ARE INCREDIBLY LONG
-Dialogue: 0,0:02:53.16,0:02:54.00,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TRAILING BEHIND IT
-Dialogue: 0,0:02:54.01,0:02:54.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIKE STRANDS OF
-Dialogue: 0,0:02:54.84,0:02:55.68,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}RED{\c&HFFFFFF&} SPAGHETTI
-Dialogue: 0,0:02:56.77,0:02:57.66,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SCIENTISTS THINK IT
-Dialogue: 0,0:02:57.67,0:02:58.25,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HANGS IN THE
-Dialogue: 0,0:02:58.26,0:02:58.82,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WATER
-Dialogue: 0,0:02:59.00,0:02:59.49,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND LETS THOSE
-Dialogue: 0,0:02:59.50,0:03:01.08,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}STICKY TENTACLES DANGLE
-Dialogue: 0,0:03:01.09,0:03:01.63,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BELOW
-Dialogue: 0,0:03:02.03,0:03:03.21,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIKE FISHING LINES
-Dialogue: 0,0:03:03.39,0:03:04.12,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WAITING FOR SOMETHING
-Dialogue: 0,0:03:04.12,0:03:04.98,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SMALL TO BUMP
-Dialogue: 0,0:03:04.99,0:03:05.44,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}INTO THEM
-Dialogue: 0,0:03:06.57,0:03:07.09,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND NOTICE THE
-Dialogue: 0,0:03:07.10,0:03:07.62,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}COLOR
-Dialogue: 0,0:03:08.98,0:03:09.75,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DEEP {\c&H00E4FF&}RED{\c&HFFFFFF&}
-Dialogue: 0,0:03:09.95,0:03:11.16,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IS ALMOST {\c&H00E4FF&}INVISIBLE{\c&HFFFFFF&}
-Dialogue: 0,0:03:11.16,0:03:12.41,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DOWN HERE BECAUSE
-Dialogue: 0,0:03:12.41,0:03:13.06,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}RED{\c&HFFFFFF&} LIGHT FROM
-Dialogue: 0,0:03:13.07,0:03:14.31,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE SURFACE {\c&H00E4FF&}NEVER{\c&HFFFFFF&}
-Dialogue: 0,0:03:14.32,0:03:15.42,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}REACHES THIS DEEP
-Dialogue: 0,0:03:16.03,0:03:16.80,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO A PREDATOR
-Dialogue: 0,0:03:17.18,0:03:18.01,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A {\c&H00E4FF&}RED{\c&HFFFFFF&} SQUID
-Dialogue: 0,0:03:18.09,0:03:18.74,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IS BASICALLY A
-Dialogue: 0,0:03:18.75,0:03:19.42,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SHADOW
-Dialogue: 0,0:03:20.55,0:03:21.29,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY'RE RARELY SEEN
-Dialogue: 0,0:03:21.30,0:03:21.92,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ALIVE
-Dialogue: 0,0:03:22.25,0:03:22.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND MOST OF
-Dialogue: 0,0:03:22.84,0:03:23.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHAT SCIENTISTS KNOW
-Dialogue: 0,0:03:23.84,0:03:24.53,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ABOUT THEM COMES
-Dialogue: 0,0:03:24.54,0:03:24.91,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FROM JUST A
-Dialogue: 0,0:03:24.92,0:03:26.26,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HANDFUL OF ENCOUNTERS
-Dialogue: 0,0:03:26.27,0:03:27.62,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WITH DEEP-SEA ROBOTS
-Dialogue: 0,0:03:27.62,0:03:28.22,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIKE THE ONE
-Dialogue: 0,0:03:28.23,0:03:29.23,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAT FILMED THIS
-Dialogue: 0,0:03:30.36,0:03:31.29,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER {\c&H00E4FF&}FIVE{\c&HFFFFFF&}
-Dialogue: 0,0:03:31.62,0:03:33.12,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE DEEP-SEA OCTOPUS
-Dialogue: 0,0:03:33.12,0:03:33.56,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MOM
-Dialogue: 0,0:03:34.51,0:03:35.18,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND HER STORY
-Dialogue: 0,0:03:35.19,0:03:35.66,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MIGHT BE THE
-Dialogue: 0,0:03:35.67,0:03:36.93,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MOST EXTREME
-Dialogue: 0,0:03:37.12,0:03:37.65,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IN THE ANIMAL
-Dialogue: 0,0:03:37.66,0:03:38.21,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}KINGDOM
-Dialogue: 0,0:03:39.37,0:03:40.67,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SCIENTISTS ONCE WATCHED
-Dialogue: 0,0:03:40.68,0:03:41.95,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A DEEP-SEA OCTOPUS
-Dialogue: 0,0:03:41.96,0:03:43.03,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}GUARD HER EGGS
-Dialogue: 0,0:03:43.12,0:03:43.76,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ON A ROCKY
-Dialogue: 0,0:03:43.77,0:03:44.92,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LEDGE FOR {\c&H00E4FF&}FOUR{\c&HFFFFFF&}
-Dialogue: 0,0:03:45.02,0:03:45.42,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND A HALF
-Dialogue: 0,0:03:45.43,0:03:46.06,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}YEARS{\c&HFFFFFF&}
-Dialogue: 0,0:03:46.64,0:03:47.63,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAT'S THE {\c&H00E4FF&}LONGEST{\c&HFFFFFF&}
-Dialogue: 0,0:03:47.64,0:03:48.76,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BROODING PERIOD EVER
-Dialogue: 0,0:03:48.77,0:03:49.93,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}RECORDED FOR ANY
-Dialogue: 0,0:03:49.94,0:03:50.42,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ANIMAL
-Dialogue: 0,0:03:51.54,0:03:52.14,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DURING ALL THAT
-Dialogue: 0,0:03:52.15,0:03:52.59,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TIME
-Dialogue: 0,0:03:52.94,0:03:53.92,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SHE {\c&H00E4FF&}NEVER{\c&HFFFFFF&} LEFT
-Dialogue: 0,0:03:54.08,0:03:54.42,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND SHE WAS
-Dialogue: 0,0:03:54.43,0:03:55.35,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}NEVER{\c&HFFFFFF&} SEEN EATING
-Dialogue: 0,0:03:55.94,0:03:56.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SHE JUST CLEANED
-Dialogue: 0,0:03:56.84,0:03:57.56,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND PROTECTED HER
-Dialogue: 0,0:03:57.56,0:03:58.07,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EGGS
-Dialogue: 0,0:03:58.38,0:03:59.10,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}UNTIL THEY FINALLY
-Dialogue: 0,0:03:59.11,0:03:59.76,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HATCHED
-Dialogue: 0,0:04:00.34,0:04:00.63,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEN
-Dialogue: 0,0:04:00.77,0:04:01.79,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIKE MOST OCTOPUS
-Dialogue: 0,0:04:01.80,0:04:02.49,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MOTHERS
-Dialogue: 0,0:04:02.60,0:04:03.70,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HER LIFE CAME
-Dialogue: 0,0:04:03.71,0:04:04.36,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO AN END
-Dialogue: 0,0:04:05.47,0:04:06.44,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SCIENTISTS THINK THE
-Dialogue: 0,0:04:06.45,0:04:08.19,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}COLD SLOWS EVERYTHING
-Dialogue: 0,0:04:08.20,0:04:08.80,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DOWN
-Dialogue: 0,0:04:09.12,0:04:09.62,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FROM THE MOTHER'S
-Dialogue: 0,0:04:09.63,0:04:10.13,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BODY TO THE
-Dialogue: 0,0:04:10.14,0:04:10.68,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}GROWTH OF HER
-Dialogue: 0,0:04:10.69,0:04:11.35,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BABIES
-Dialogue: 0,0:04:11.94,0:04:12.47,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND THAT LONG
-Dialogue: 0,0:04:12.48,0:04:13.59,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WAIT PAYS OFF
-Dialogue: 0,0:04:14.54,0:04:14.95,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHEN THE YOUNG
-Dialogue: 0,0:04:14.96,0:04:16.09,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FINALLY HATCH
-Dialogue: 0,0:04:16.24,0:04:16.73,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY COME OUT
-Dialogue: 0,0:04:16.74,0:04:17.53,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BIG AND READY
-Dialogue: 0,0:04:17.54,0:04:18.31,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO SURVIVE ON
-Dialogue: 0,0:04:18.32,0:04:18.81,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEIR OWN
-Dialogue: 0,0:04:19.93,0:04:20.66,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER {\c&H00E4FF&}FOUR{\c&HFFFFFF&}
-Dialogue: 0,0:04:21.11,0:04:22.57,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE DUMBO OCTOPUS
-Dialogue: 0,0:04:23.54,0:04:24.98,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THOSE FLAPPING EAR-LIKE
-Dialogue: 0,0:04:24.99,0:04:25.88,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FINS ARE HOW
-Dialogue: 0,0:04:25.89,0:04:26.74,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT SWIMS
-Dialogue: 0,0:04:26.93,0:04:27.92,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}GENTLY ROWING THROUGH
-Dialogue: 0,0:04:27.93,0:04:28.71,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE WATER LIKE
-Dialogue: 0,0:04:28.72,0:04:29.56,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A TINY {\c&H00E4FF&}GHOST{\c&HFFFFFF&}
-Dialogue: 0,0:04:29.57,0:04:30.42,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WITH WINGS
-Dialogue: 0,0:04:31.55,0:04:32.96,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DUMBOS LIVE DEEPER
-Dialogue: 0,0:04:32.97,0:04:33.98,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAN ALMOST ANY
-Dialogue: 0,0:04:33.99,0:04:35.02,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OTHER OCTOPUS
-Dialogue: 0,0:04:35.35,0:04:35.75,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND SOME HAVE
-Dialogue: 0,0:04:35.76,0:04:36.94,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BEEN SPOTTED NEARLY
-Dialogue: 0,0:04:37.03,0:04:38.20,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}SEVEN{\c&HFFFFFF&} {\c&H00E4FF&}THOUSAND{\c&HFFFFFF&} {\c&H00E4FF&}METERS{\c&HFFFFFF&}
-Dialogue: 0,0:04:38.21,0:04:38.64,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DOWN
-Dialogue: 0,0:04:39.75,0:04:40.25,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEIR ARMS ARE
-Dialogue: 0,0:04:40.26,0:04:41.20,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LINED WITH TINY
-Dialogue: 0,0:04:41.21,0:04:42.47,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FINGER-LIKE HAIRS CALLED
-Dialogue: 0,0:04:42.48,0:04:43.18,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CIRRI
-Dialogue: 0,0:04:43.50,0:04:44.19,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND WEBBING BETWEEN
-Dialogue: 0,0:04:44.19,0:04:45.16,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE ARMS TURNS
-Dialogue: 0,0:04:45.17,0:04:46.21,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEIR BODY INTO
-Dialogue: 0,0:04:46.22,0:04:46.97,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AN UMBRELLA
-Dialogue: 0,0:04:47.56,0:04:47.86,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SOME OF THEIR
-Dialogue: 0,0:04:47.87,0:04:49.31,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}RELATIVES LOOK SO
-Dialogue: 0,0:04:49.35,0:04:50.26,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}STRANGE
-Dialogue: 0,0:04:50.37,0:04:51.39,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY BARELY SEEM
-Dialogue: 0,0:04:51.40,0:04:51.99,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}REAL{\c&HFFFFFF&}
-Dialogue: 0,0:04:53.11,0:04:54.42,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}UNLIKE MOST OCTOPUSES
-Dialogue: 0,0:04:54.56,0:04:55.61,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DUMBOS DON'T HAVE
-Dialogue: 0,0:04:55.64,0:04:56.61,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}INK{\c&HFFFFFF&} SACS
-Dialogue: 0,0:04:57.18,0:04:57.70,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DOWN WHERE THEY
-Dialogue: 0,0:04:57.71,0:04:58.24,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIVE
-Dialogue: 0,0:04:58.54,0:04:59.44,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THERE'S ALMOST NOTHING
-Dialogue: 0,0:04:59.45,0:05:00.33,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO HIDE FROM
-Dialogue: 0,0:05:00.67,0:05:01.23,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND NOTHING TO
-Dialogue: 0,0:05:01.24,0:05:01.71,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEE AN {\c&H00E4FF&}INK{\c&HFFFFFF&}
-Dialogue: 0,0:05:01.72,0:05:02.68,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CLOUD ANYWAY
-Dialogue: 0,0:05:03.80,0:05:04.72,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER {\c&H00E4FF&}THREE{\c&HFFFFFF&}
-Dialogue: 0,0:05:05.20,0:05:05.93,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}CASPER{\c&HFFFFFF&}
-Dialogue: 0,0:05:06.06,0:05:07.42,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE {\c&H00E4FF&}GHOST{\c&HFFFFFF&} OCTOPUS
-Dialogue: 0,0:05:08.34,0:05:09.52,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IN 2016
-Dialogue: 0,0:05:09.82,0:05:10.78,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A NOAA ROBOT
-Dialogue: 0,0:05:10.79,0:05:11.57,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EXPLORING THE DEEP
-Dialogue: 0,0:05:11.58,0:05:12.08,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEA
-Dialogue: 0,0:05:12.21,0:05:13.74,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NEAR HAWAII SPOTTED
-Dialogue: 0,0:05:13.75,0:05:14.81,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THIS LITTLE GUY
-Dialogue: 0,0:05:14.93,0:05:15.38,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SITTING ON A
-Dialogue: 0,0:05:15.39,0:05:16.18,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ROCK MORE THAN
-Dialogue: 0,0:05:16.19,0:05:17.23,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}FOUR{\c&HFFFFFF&} {\c&H00E4FF&}THOUSAND{\c&HFFFFFF&} {\c&H00E4FF&}METERS{\c&HFFFFFF&}
-Dialogue: 0,0:05:17.24,0:05:17.65,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DOWN
-Dialogue: 0,0:05:18.76,0:05:19.92,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SCIENTISTS HAD {\c&H00E4FF&}NEVER{\c&HFFFFFF&}
-Dialogue: 0,0:05:19.93,0:05:21.01,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEEN ANYTHING LIKE
-Dialogue: 0,0:05:21.02,0:05:21.29,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT
-Dialogue: 0,0:05:22.24,0:05:22.94,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT WAS PALE
-Dialogue: 0,0:05:22.94,0:05:24.35,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ALMOST SEE-THROUGH
-Dialogue: 0,0:05:24.49,0:05:25.44,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WITH {\c&H00E4FF&}NO{\c&HFFFFFF&} FINS
-Dialogue: 0,0:05:25.44,0:05:26.19,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ON ITS BODY
-Dialogue: 0,0:05:26.20,0:05:27.10,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND A SOFT
-Dialogue: 0,0:05:27.24,0:05:28.10,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}GHOSTLY LOOK
-Dialogue: 0,0:05:28.69,0:05:29.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE INTERNET INSTANTLY
-Dialogue: 0,0:05:29.84,0:05:31.12,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NAMED IT {\c&H00E4FF&}CASPER{\c&HFFFFFF&}
-Dialogue: 0,0:05:32.27,0:05:32.64,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT MAY EVEN
-Dialogue: 0,0:05:32.65,0:05:33.66,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BE A SPECIES
-Dialogue: 0,0:05:33.67,0:05:35.01,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}UNKNOWN TO SCIENCE
-Dialogue: 0,0:05:35.30,0:05:35.88,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHICH SHOWS HOW
-Dialogue: 0,0:05:35.89,0:05:36.67,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MUCH IS STILL
-Dialogue: 0,0:05:36.68,0:05:37.18,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WAITING TO BE
-Dialogue: 0,0:05:37.19,0:05:38.31,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DISCOVERED DOWN THERE
-Dialogue: 0,0:05:39.44,0:05:39.89,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND HERE'S THE
-Dialogue: 0,0:05:39.90,0:05:41.00,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SAD TWIST
-Dialogue: 0,0:05:41.94,0:05:42.90,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OCTOPUSES LIKE THIS
-Dialogue: 0,0:05:42.91,0:05:43.39,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ONE
-Dialogue: 0,0:05:43.73,0:05:44.30,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MAY LAY THEIR
-Dialogue: 0,0:05:44.31,0:05:45.06,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EGGS ON DEAD
-Dialogue: 0,0:05:45.07,0:05:45.97,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SPONGE STALKS THAT
-Dialogue: 0,0:05:45.98,0:05:46.77,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}GROW ON RARE
-Dialogue: 0,0:05:46.78,0:05:47.87,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DEEP-SEA ROCKS
-Dialogue: 0,0:05:48.46,0:05:49.45,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THOSE SAME ROCKS
-Dialogue: 0,0:05:49.46,0:05:50.26,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HOLD METALS THAT
-Dialogue: 0,0:05:50.27,0:05:50.81,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}COMPANIES WANT TO
-Dialogue: 0,0:05:50.81,0:05:51.27,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MINE
-Dialogue: 0,0:05:51.45,0:05:52.02,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SO ITS HOME
-Dialogue: 0,0:05:52.03,0:05:52.35,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}COULD BE AT
-Dialogue: 0,0:05:52.36,0:05:52.86,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}RISK
-Dialogue: 0,0:05:53.97,0:05:54.93,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER {\c&H00E4FF&}TWO{\c&HFFFFFF&} ISN'T
-Dialogue: 0,0:05:54.94,0:05:55.87,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ONE CREATURE
-Dialogue: 0,0:05:56.81,0:05:57.73,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT'S THE OCTOPUS
-Dialogue: 0,0:05:57.74,0:05:58.91,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}BRAIN{\c&HFFFFFF&} ITSELF
-Dialogue: 0,0:05:59.88,0:06:01.40,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OCTOPUSES ARE CONSIDERED
-Dialogue: 0,0:06:01.60,0:06:02.60,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE MOST INTELLIGENT
-Dialogue: 0,0:06:02.61,0:06:03.40,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}INVERTEBRATES ON THE
-Dialogue: 0,0:06:03.41,0:06:03.98,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}PLANET
-Dialogue: 0,0:06:05.09,0:06:05.61,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY CAN SOLVE
-Dialogue: 0,0:06:05.62,0:06:06.32,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}PUZZLES
-Dialogue: 0,0:06:06.51,0:06:07.61,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OPEN JARS AND
-Dialogue: 0,0:06:07.62,0:06:09.39,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}RECOGNIZE INDIVIDUAL PEOPLE
-Dialogue: 0,0:06:10.00,0:06:10.64,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SOME ESCAPE FROM
-Dialogue: 0,0:06:10.65,0:06:11.59,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AQUARIUM TANKS AT
-Dialogue: 0,0:06:11.60,0:06:11.98,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NIGHT
-Dialogue: 0,0:06:12.30,0:06:13.17,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND SNEAK BACK
-Dialogue: 0,0:06:13.18,0:06:14.03,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BEFORE MORNING
-Dialogue: 0,0:06:15.16,0:06:15.45,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND THEY CAN
-Dialogue: 0,0:06:15.46,0:06:16.53,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CHANGE THE COLOR
-Dialogue: 0,0:06:16.54,0:06:17.26,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND TEXTURE OF
-Dialogue: 0,0:06:17.27,0:06:17.89,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEIR SKIN IN
-Dialogue: 0,0:06:17.90,0:06:18.59,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A FRACTION OF
-Dialogue: 0,0:06:18.60,0:06:19.20,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A SECOND
-Dialogue: 0,0:06:19.56,0:06:20.44,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EVEN THOUGH SCIENTISTS
-Dialogue: 0,0:06:20.45,0:06:21.03,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BELIEVE
-Dialogue: 0,0:06:21.30,0:06:22.74,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MOST OCTOPUSES ARE
-Dialogue: 0,0:06:22.75,0:06:23.54,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}COLORBLIND
-Dialogue: 0,0:06:24.14,0:06:24.68,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HOW THEY MATCH
-Dialogue: 0,0:06:24.69,0:06:25.47,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}COLORS THEY CAN'T
-Dialogue: 0,0:06:25.48,0:06:26.07,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEE
-Dialogue: 0,0:06:26.20,0:06:26.58,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IS STILL A
-Dialogue: 0,0:06:26.59,0:06:27.20,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}MYSTERY{\c&HFFFFFF&}
-Dialogue: 0,0:06:28.35,0:06:28.68,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EACH OF THEIR
-Dialogue: 0,0:06:28.69,0:06:29.80,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SUCKERS CAN GRAB
-Dialogue: 0,0:06:30.07,0:06:30.64,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TASTE
-Dialogue: 0,0:06:30.77,0:06:31.24,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND FEEL AT
-Dialogue: 0,0:06:31.25,0:06:32.11,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE SAME TIME
-Dialogue: 0,0:06:32.69,0:06:33.81,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AN OCTOPUS CAN
-Dialogue: 0,0:06:33.82,0:06:34.79,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TASTE ITS FOOD
-Dialogue: 0,0:06:34.85,0:06:35.57,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}JUST BY TOUCHING
-Dialogue: 0,0:06:35.58,0:06:35.85,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT
-Dialogue: 0,0:06:36.99,0:06:37.43,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BEFORE WE GET
-Dialogue: 0,0:06:37.44,0:06:38.22,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO NUMBER ONE
-Dialogue: 0,0:06:38.41,0:06:39.23,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CHECK THIS OUT
-Dialogue: 0,0:06:40.19,0:06:40.84,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DEEP DOWN
-Dialogue: 0,0:06:41.20,0:06:42.37,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EVERY MEAL MATTERS
-Dialogue: 0,0:06:42.39,0:06:43.12,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND NOTHING GOES
-Dialogue: 0,0:06:43.13,0:06:43.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO WASTE
-Dialogue: 0,0:06:44.91,0:06:45.89,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHEN FOOD APPEARS
-Dialogue: 0,0:06:45.90,0:06:46.68,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FROM CRABS TO
-Dialogue: 0,0:06:46.69,0:06:47.72,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FISH TO SQUID
-Dialogue: 0,0:06:48.03,0:06:48.88,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE WHOLE NEIGHBORHOOD
-Dialogue: 0,0:06:48.89,0:06:49.59,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SHOWS UP
-Dialogue: 0,0:06:50.16,0:06:51.00,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A DEAD FISH
-Dialogue: 0,0:06:51.04,0:06:51.57,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OR A FALLEN
-Dialogue: 0,0:06:51.58,0:06:52.71,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHALE CAN FEED
-Dialogue: 0,0:06:52.91,0:06:53.81,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DEEP-SEA ANIMALS FOR
-Dialogue: 0,0:06:53.82,0:06:54.44,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}MONTHS{\c&HFFFFFF&}
-Dialogue: 0,0:06:54.60,0:06:55.72,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OR EVEN {\c&H00E4FF&}YEARS{\c&HFFFFFF&}
-Dialogue: 0,0:06:56.87,0:06:57.62,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND NUMBER ONE
-Dialogue: 0,0:06:57.96,0:06:59.09,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE BIGFIN SQUID
-Dialogue: 0,0:07:00.05,0:07:00.44,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THIS MIGHT BE
-Dialogue: 0,0:07:00.45,0:07:01.75,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE {\c&H00E4FF&}STRANGEST{\c&HFFFFFF&} ANIMAL
-Dialogue: 0,0:07:01.81,0:07:02.40,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EVER CAUGHT ON
-Dialogue: 0,0:07:02.41,0:07:03.06,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CAMERA
-Dialogue: 0,0:07:04.17,0:07:05.24,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ITS ARMS BEND
-Dialogue: 0,0:07:05.26,0:07:06.40,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SHARPLY OUTWARD
-Dialogue: 0,0:07:06.56,0:07:07.66,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIKE {\c&H00E4FF&}ELBOWS{\c&HFFFFFF&}
-Dialogue: 0,0:07:07.82,0:07:08.32,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND THEN HANG
-Dialogue: 0,0:07:08.33,0:07:09.38,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}STRAIGHT DOWN IN
-Dialogue: 0,0:07:09.39,0:07:10.58,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LONG THIN THREADS
-Dialogue: 0,0:07:10.59,0:07:11.38,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAT CAN STRETCH
-Dialogue: 0,0:07:11.41,0:07:12.55,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEVERAL {\c&H00E4FF&}METERS{\c&HFFFFFF&} BELOW
-Dialogue: 0,0:07:12.56,0:07:13.17,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ITS BODY
-Dialogue: 0,0:07:14.29,0:07:14.77,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT HAS {\c&H00E4FF&}ONLY{\c&HFFFFFF&}
-Dialogue: 0,0:07:14.78,0:07:15.98,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BEEN SEEN ALIVE
-Dialogue: 0,0:07:16.00,0:07:16.99,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A FEW DOZEN
-Dialogue: 0,0:07:17.00,0:07:17.68,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TIMES
-Dialogue: 0,0:07:17.81,0:07:18.86,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND ALMOST EVERY
-Dialogue: 0,0:07:18.87,0:07:19.97,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SIGHTING CAME FROM
-Dialogue: 0,0:07:20.00,0:07:21.29,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DEEP-SEA ROBOTS
-Dialogue: 0,0:07:21.87,0:07:22.87,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SCIENTISTS STILL DON'T
-Dialogue: 0,0:07:22.88,0:07:23.76,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}KNOW EXACTLY HOW
-Dialogue: 0,0:07:23.77,0:07:24.41,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT HUNTS
-Dialogue: 0,0:07:24.53,0:07:25.14,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HOW BIG IT
-Dialogue: 0,0:07:25.15,0:07:25.98,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}REALLY GETS
-Dialogue: 0,0:07:26.26,0:07:26.65,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OR HOW IT
-Dialogue: 0,0:07:26.66,0:07:27.55,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}REPRODUCES
-Dialogue: 0,0:07:28.66,0:07:29.32,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT DRIFTS IN
-Dialogue: 0,0:07:29.33,0:07:29.92,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE {\c&H00E4FF&}DARK{\c&HFFFFFF&}
-Dialogue: 0,0:07:30.06,0:07:31.09,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MOTIONLESS
-Dialogue: 0,0:07:31.21,0:07:31.86,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIKE SOMETHING OUT
-Dialogue: 0,0:07:31.87,0:07:32.66,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OF A SCIENCE-FICTION
-Dialogue: 0,0:07:32.67,0:07:33.10,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MOVIE
-Dialogue: 0,0:07:33.70,0:07:33.94,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND IT HAS
-Dialogue: 0,0:07:33.95,0:07:34.77,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BEEN LIVING DOWN
-Dialogue: 0,0:07:34.78,0:07:36.41,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THERE COMPLETELY HIDDEN
-Dialogue: 0,0:07:36.55,0:07:37.29,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FOR WHO KNOWS
-Dialogue: 0,0:07:37.30,0:07:37.94,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HOW LONG
-Dialogue: 0,0:07:39.05,0:07:40.24,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WE'VE EXPLORED MORE
-Dialogue: 0,0:07:40.25,0:07:40.90,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OF THE SURFACE
-Dialogue: 0,0:07:40.91,0:07:41.52,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OF THE MOON
-Dialogue: 0,0:07:41.63,0:07:42.16,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAN THE DEEP
-Dialogue: 0,0:07:42.17,0:07:43.32,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEA BENEATH
-Dialogue: 0,0:07:43.58,0:07:44.74,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OUR OWN OCEANS
-Dialogue: 0,0:07:45.36,0:07:45.80,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHO KNOWS WHAT
-Dialogue: 0,0:07:45.81,0:07:46.41,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ELSE IS STILL
-Dialogue: 0,0:07:46.42,0:07:47.46,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HIDING DOWN THERE
-Dialogue: 0,0:07:48.57,0:07:49.02,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHICH ONE LOOKED
-Dialogue: 0,0:07:49.03,0:07:49.87,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE MOST {\c&H00E4FF&}ALIEN{\c&HFFFFFF&}
-Dialogue: 0,0:07:49.88,0:07:50.34,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO YOU
-Dialogue: 0,0:07:51.28,0:07:51.56,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TELL US IN
-Dialogue: 0,0:07:51.57,0:07:52.33,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE COMMENTS
-Dialogue: 0,0:07:52.46,0:07:53.62,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND SUBSCRIBE SO
-Dialogue: 0,0:07:53.63,0:07:54.23,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}YOU DON'T MISS
-Dialogue: 0,0:07:54.24,0:07:55.08,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE NEXT DIVE
+Dialogue: 0,0:00:00.16,0:00:01.07,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}THREE{\c&HFFFFFF&} {\c&H00E4FF&}HEARTS{\c&HFFFFFF&}
+Dialogue: 0,0:00:02.69,0:00:03.38,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}BLUE{\c&HFFFFFF&} {\c&H00E4FF&}BLOOD{\c&HFFFFFF&}
+Dialogue: 0,0:00:05.25,0:00:05.73,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ARMS THAT CAN
+Dialogue: 0,0:00:05.74,0:00:07.13,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THINK FOR THEMSELVES
+Dialogue: 0,0:00:08.25,0:00:08.66,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND SOME OF
+Dialogue: 0,0:00:08.67,0:00:09.90,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEM LIVE {\c&H00E4FF&}MILES{\c&HFFFFFF&}
+Dialogue: 0,0:00:09.91,0:00:11.41,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BELOW THE SURFACE
+Dialogue: 0,0:00:11.77,0:00:13.23,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IN TOTAL {\c&H00E4FF&}DARKNESS{\c&HFFFFFF&}
+Dialogue: 0,0:00:14.50,0:00:15.82,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IF {\c&H00E4FF&}ALIENS{\c&HFFFFFF&} EVER
+Dialogue: 0,0:00:15.83,0:00:16.72,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}VISITED EARTH
+Dialogue: 0,0:00:16.88,0:00:17.35,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY MIGHT LOOK
+Dialogue: 0,0:00:17.36,0:00:18.07,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A LOT LIKE
+Dialogue: 0,0:00:18.08,0:00:18.86,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE CREATURES IN
+Dialogue: 0,0:00:18.87,0:00:19.65,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THIS VIDEO
+Dialogue: 0,0:00:20.41,0:00:21.24,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EXCEPT THESE AREN'T
+Dialogue: 0,0:00:21.25,0:00:22.29,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FROM ANOTHER PLANET
+Dialogue: 0,0:00:23.45,0:00:24.39,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY'RE FROM OURS
+Dialogue: 0,0:00:26.13,0:00:26.71,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EVERY CLIP YOU'RE
+Dialogue: 0,0:00:26.72,0:00:27.70,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ABOUT TO SEE
+Dialogue: 0,0:00:27.71,0:00:29.08,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IS {\c&H00E4FF&}REAL{\c&HFFFFFF&} FOOTAGE
+Dialogue: 0,0:00:29.26,0:00:30.38,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FILMED BY DEEP-SEA
+Dialogue: 0,0:00:30.39,0:00:31.24,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ROBOTS
+Dialogue: 0,0:00:31.98,0:00:32.62,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND STAY UNTIL
+Dialogue: 0,0:00:32.63,0:00:33.23,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER ONE
+Dialogue: 0,0:00:33.39,0:00:34.28,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BECAUSE IT'S SO
+Dialogue: 0,0:00:34.29,0:00:35.48,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}RARE THAT SCIENTISTS
+Dialogue: 0,0:00:35.49,0:00:35.94,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HAVE SEEN IT
+Dialogue: 0,0:00:35.95,0:00:37.15,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ALIVE {\c&H00E4FF&}ONLY{\c&HFFFFFF&} A
+Dialogue: 0,0:00:37.16,0:00:38.43,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HANDFUL OF TIMES
+Dialogue: 0,0:00:39.72,0:00:40.28,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}FIRST{\c&HFFFFFF&}
+Dialogue: 0,0:00:40.74,0:00:41.91,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHY DO OCTOPUSES
+Dialogue: 0,0:00:41.91,0:00:43.48,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND SQUID FEEL
+Dialogue: 0,0:00:43.57,0:00:44.78,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SO {\c&H00E4FF&}ALIEN{\c&HFFFFFF&}
+Dialogue: 0,0:00:45.94,0:00:46.50,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}START WITH THE
+Dialogue: 0,0:00:46.51,0:00:47.03,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}HEART{\c&HFFFFFF&}
+Dialogue: 0,0:00:48.52,0:00:49.95,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OCTOPUSES HAVE {\c&H00E4FF&}THREE{\c&HFFFFFF&}
+Dialogue: 0,0:00:49.95,0:00:50.41,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OF THEM
+Dialogue: 0,0:00:51.56,0:00:52.88,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}TWO{\c&HFFFFFF&} PUMP {\c&H00E4FF&}BLOOD{\c&HFFFFFF&}
+Dialogue: 0,0:00:52.89,0:00:53.91,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THROUGH THE GILLS
+Dialogue: 0,0:00:54.06,0:00:55.07,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND ONE PUMPS
+Dialogue: 0,0:00:55.08,0:00:55.37,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT TO THE
+Dialogue: 0,0:00:55.38,0:00:55.78,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}REST OF THE
+Dialogue: 0,0:00:55.79,0:00:56.32,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BODY
+Dialogue: 0,0:00:57.57,0:00:58.38,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND THEIR {\c&H00E4FF&}BLOOD{\c&HFFFFFF&}
+Dialogue: 0,0:00:58.39,0:00:59.09,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IS {\c&H00E4FF&}BLUE{\c&HFFFFFF&}
+Dialogue: 0,0:01:00.22,0:01:01.20,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}INSTEAD OF IRON
+Dialogue: 0,0:01:01.60,0:01:02.58,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT USES {\c&H00E4FF&}COPPER{\c&HFFFFFF&}
+Dialogue: 0,0:01:02.59,0:01:03.74,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO CARRY OXYGEN
+Dialogue: 0,0:01:04.06,0:01:04.82,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHICH WORKS BETTER
+Dialogue: 0,0:01:04.83,0:01:05.81,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IN COLD WATER
+Dialogue: 0,0:01:05.82,0:01:06.77,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WITH LITTLE OXYGEN
+Dialogue: 0,0:01:08.04,0:01:08.47,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEN THERE'S THE
+Dialogue: 0,0:01:08.48,0:01:08.99,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}BRAIN{\c&HFFFFFF&}
+Dialogue: 0,0:01:10.58,0:01:10.96,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MOST OF AN
+Dialogue: 0,0:01:10.97,0:01:12.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OCTOPUS'S NEURONS AREN'T
+Dialogue: 0,0:01:12.84,0:01:13.47,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IN ITS HEAD
+Dialogue: 0,0:01:14.22,0:01:14.53,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY'RE IN ITS
+Dialogue: 0,0:01:14.54,0:01:15.23,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ARMS
+Dialogue: 0,0:01:16.79,0:01:17.57,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EACH ARM CAN
+Dialogue: 0,0:01:17.58,0:01:18.69,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TASTE TOUCH
+Dialogue: 0,0:01:18.83,0:01:19.61,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND REACT ON
+Dialogue: 0,0:01:19.62,0:01:20.23,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ITS OWN
+Dialogue: 0,0:01:20.44,0:01:21.04,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ALMOST LIKE
+Dialogue: 0,0:01:21.17,0:01:22.44,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}EIGHT{\c&HFFFFFF&} EXTRA {\c&H00E4FF&}BRAINS{\c&HFFFFFF&}
+Dialogue: 0,0:01:23.64,0:01:23.92,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND WHEN THEY
+Dialogue: 0,0:01:23.93,0:01:24.94,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NEED TO ESCAPE
+Dialogue: 0,0:01:25.34,0:01:26.02,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MANY OF THEM
+Dialogue: 0,0:01:26.03,0:01:26.85,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CAN DO SOMETHING
+Dialogue: 0,0:01:26.86,0:01:27.73,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}NO{\c&HFFFFFF&} FISH CAN
+Dialogue: 0,0:01:27.74,0:01:28.16,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DO
+Dialogue: 0,0:01:28.67,0:01:29.42,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SQUIRT A CLOUD
+Dialogue: 0,0:01:29.43,0:01:29.96,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OF {\c&H00E4FF&}INK{\c&HFFFFFF&}
+Dialogue: 0,0:01:30.33,0:01:31.34,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A {\c&H00E4FF&}DARK{\c&HFFFFFF&} DECOY
+Dialogue: 0,0:01:31.36,0:01:32.69,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAT CONFUSES WHATEVER
+Dialogue: 0,0:01:32.70,0:01:33.59,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IS CHASING THEM
+Dialogue: 0,0:01:34.03,0:01:34.54,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHILE THEY JET
+Dialogue: 0,0:01:34.55,0:01:35.09,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AWAY
+Dialogue: 0,0:01:36.35,0:01:37.13,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER {\c&H00E4FF&}EIGHT{\c&HFFFFFF&}
+Dialogue: 0,0:01:37.60,0:01:38.76,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE SQUID SWARM
+Dialogue: 0,0:01:39.91,0:01:40.66,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DOWN HERE
+Dialogue: 0,0:01:40.85,0:01:41.50,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SQUID
+Dialogue: 0,0:01:41.84,0:01:42.72,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DON'T ALWAYS HUNT
+Dialogue: 0,0:01:42.73,0:01:43.24,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ALONE
+Dialogue: 0,0:01:44.52,0:01:44.96,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THIS IS A
+Dialogue: 0,0:01:44.97,0:01:46.59,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}REAL{\c&HFFFFFF&} FEEDING FRENZY
+Dialogue: 0,0:01:46.60,0:01:47.48,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FILMED IN THE
+Dialogue: 0,0:01:47.49,0:01:47.97,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DEEP
+Dialogue: 0,0:01:48.18,0:01:49.59,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WITH SQUID DARTING
+Dialogue: 0,0:01:49.60,0:01:49.98,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IN FROM THE
+Dialogue: 0,0:01:49.99,0:01:50.73,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}DARKNESS{\c&HFFFFFF&}
+Dialogue: 0,0:01:50.97,0:01:51.57,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DRAWN BY THE
+Dialogue: 0,0:01:51.58,0:01:52.29,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIGHTS
+Dialogue: 0,0:01:52.43,0:01:53.02,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND THE FOOD
+Dialogue: 0,0:01:53.03,0:01:53.62,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AROUND THEM
+Dialogue: 0,0:01:54.84,0:01:55.56,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SQUID ARE SOME
+Dialogue: 0,0:01:55.57,0:01:56.46,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OF THE FASTEST
+Dialogue: 0,0:01:56.47,0:01:57.01,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ANIMALS IN THE
+Dialogue: 0,0:01:57.02,0:01:57.56,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEA
+Dialogue: 0,0:01:58.29,0:01:59.34,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY SHOOT WATER
+Dialogue: 0,0:01:59.38,0:01:59.60,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OUT OF A
+Dialogue: 0,0:01:59.61,0:02:00.79,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FUNNEL TO BLAST
+Dialogue: 0,0:02:00.80,0:02:01.39,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FORWARD
+Dialogue: 0,0:02:01.76,0:02:02.33,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIKE A LIVING
+Dialogue: 0,0:02:02.34,0:02:03.10,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}JET ENGINE
+Dialogue: 0,0:02:04.35,0:02:05.81,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SOME DEEP-SEA SQUID
+Dialogue: 0,0:02:05.82,0:02:06.92,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CAN EVEN FLASH
+Dialogue: 0,0:02:06.94,0:02:07.88,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIGHT ACROSS THEIR
+Dialogue: 0,0:02:07.89,0:02:08.53,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BODIES
+Dialogue: 0,0:02:08.84,0:02:09.88,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SENDING SIGNALS IN
+Dialogue: 0,0:02:09.89,0:02:10.57,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A WORLD WHERE
+Dialogue: 0,0:02:10.58,0:02:11.66,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE {\c&H00E4FF&}ONLY{\c&HFFFFFF&} LIGHT
+Dialogue: 0,0:02:11.83,0:02:12.51,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IS THE LIGHT
+Dialogue: 0,0:02:12.52,0:02:13.51,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAT ANIMALS MAKE
+Dialogue: 0,0:02:13.52,0:02:14.45,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEMSELVES
+Dialogue: 0,0:02:15.68,0:02:16.52,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER {\c&H00E4FF&}SEVEN{\c&HFFFFFF&}
+Dialogue: 0,0:02:16.77,0:02:18.20,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE COCKATOO SQUID
+Dialogue: 0,0:02:19.33,0:02:19.67,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT'S PART OF
+Dialogue: 0,0:02:19.68,0:02:20.33,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A FAMILY OF
+Dialogue: 0,0:02:20.34,0:02:21.45,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}GLASS SQUIDS
+Dialogue: 0,0:02:21.65,0:02:22.01,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND YOU CAN
+Dialogue: 0,0:02:22.02,0:02:22.86,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEE WHY
+Dialogue: 0,0:02:23.62,0:02:24.39,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ITS BODY IS
+Dialogue: 0,0:02:24.40,0:02:26.58,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ALMOST COMPLETELY {\c&H00E4FF&}TRANSPARENT{\c&HFFFFFF&}
+Dialogue: 0,0:02:27.84,0:02:28.33,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LOOK AT THOSE
+Dialogue: 0,0:02:28.34,0:02:28.98,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EYES
+Dialogue: 0,0:02:30.42,0:02:30.80,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY SIT ON
+Dialogue: 0,0:02:30.81,0:02:31.19,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TOP OF THE
+Dialogue: 0,0:02:31.20,0:02:31.77,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BODY LIKE A
+Dialogue: 0,0:02:31.78,0:02:32.95,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}PAIR OF HEADLIGHTS
+Dialogue: 0,0:02:33.08,0:02:33.64,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND UNDER THEM
+Dialogue: 0,0:02:33.65,0:02:34.45,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ARE LITTLE LIGHTS
+Dialogue: 0,0:02:34.46,0:02:35.88,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAT GLOW DOWNWARD
+Dialogue: 0,0:02:35.89,0:02:36.39,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO HIDE ITS
+Dialogue: 0,0:02:36.40,0:02:37.48,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SHADOW FROM HUNTERS
+Dialogue: 0,0:02:37.49,0:02:38.07,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BELOW
+Dialogue: 0,0:02:39.32,0:02:40.62,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SOME GLASS SQUID
+Dialogue: 0,0:02:40.86,0:02:41.63,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CAN EVEN PULL
+Dialogue: 0,0:02:41.64,0:02:42.25,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEIR HEADS INTO
+Dialogue: 0,0:02:42.26,0:02:43.08,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEIR BODIES
+Dialogue: 0,0:02:43.19,0:02:44.03,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND PUFF UP
+Dialogue: 0,0:02:44.04,0:02:44.68,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIKE A BALLOON
+Dialogue: 0,0:02:44.69,0:02:45.32,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHEN THEY FEEL
+Dialogue: 0,0:02:45.33,0:02:45.95,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THREATENED
+Dialogue: 0,0:02:47.17,0:02:48.56,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MANY GLASS SQUID
+Dialogue: 0,0:02:48.57,0:02:49.30,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FILL A BIG
+Dialogue: 0,0:02:49.31,0:02:49.97,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CHAMBER IN THEIR
+Dialogue: 0,0:02:49.98,0:02:50.67,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BODIES WITH A
+Dialogue: 0,0:02:50.68,0:02:52.32,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIGHTER LIQUID RICH
+Dialogue: 0,0:02:52.39,0:02:53.18,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IN AMMONIA
+Dialogue: 0,0:02:53.94,0:02:54.31,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT WORKS LIKE
+Dialogue: 0,0:02:54.32,0:02:55.75,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A BUILT-IN FLOAT
+Dialogue: 0,0:02:56.06,0:02:56.47,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SO THEY CAN
+Dialogue: 0,0:02:56.48,0:02:57.13,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HANG IN THE
+Dialogue: 0,0:02:57.14,0:02:58.47,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WATER WITHOUT SWIMMING
+Dialogue: 0,0:02:58.48,0:02:58.97,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AT ALL
+Dialogue: 0,0:03:00.23,0:03:01.36,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER {\c&H00E4FF&}SIX{\c&HFFFFFF&}
+Dialogue: 0,0:03:01.60,0:03:02.89,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE WHIPLASH SQUID
+Dialogue: 0,0:03:04.03,0:03:05.08,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WATCH THOSE ARMS
+Dialogue: 0,0:03:06.59,0:03:07.06,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}TWO{\c&HFFFFFF&} OF THEM
+Dialogue: 0,0:03:07.07,0:03:08.60,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ARE INCREDIBLY LONG
+Dialogue: 0,0:03:08.81,0:03:09.89,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TRAILING BEHIND IT
+Dialogue: 0,0:03:09.90,0:03:10.89,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIKE STRANDS OF
+Dialogue: 0,0:03:10.90,0:03:11.77,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}RED{\c&HFFFFFF&} SPAGHETTI
+Dialogue: 0,0:03:13.00,0:03:13.96,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SCIENTISTS THINK IT
+Dialogue: 0,0:03:13.97,0:03:14.64,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HANGS IN THE
+Dialogue: 0,0:03:14.65,0:03:15.25,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WATER
+Dialogue: 0,0:03:15.40,0:03:16.06,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND LETS THOSE
+Dialogue: 0,0:03:16.07,0:03:17.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}STICKY TENTACLES DANGLE
+Dialogue: 0,0:03:17.84,0:03:18.48,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BELOW
+Dialogue: 0,0:03:18.97,0:03:20.24,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIKE FISHING LINES
+Dialogue: 0,0:03:20.44,0:03:21.24,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WAITING FOR SOMETHING
+Dialogue: 0,0:03:21.25,0:03:22.29,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SMALL TO BUMP
+Dialogue: 0,0:03:22.30,0:03:22.80,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}INTO THEM
+Dialogue: 0,0:03:24.03,0:03:24.61,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND NOTICE THE
+Dialogue: 0,0:03:24.62,0:03:25.20,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}COLOR
+Dialogue: 0,0:03:26.59,0:03:27.39,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DEEP {\c&H00E4FF&}RED{\c&HFFFFFF&}
+Dialogue: 0,0:03:27.59,0:03:28.81,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IS ALMOST {\c&H00E4FF&}INVISIBLE{\c&HFFFFFF&}
+Dialogue: 0,0:03:28.82,0:03:30.10,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DOWN HERE BECAUSE
+Dialogue: 0,0:03:30.11,0:03:30.75,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}RED{\c&HFFFFFF&} LIGHT FROM
+Dialogue: 0,0:03:30.76,0:03:32.02,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE SURFACE {\c&H00E4FF&}NEVER{\c&HFFFFFF&}
+Dialogue: 0,0:03:32.03,0:03:33.32,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}REACHES THIS DEEP
+Dialogue: 0,0:03:34.07,0:03:34.93,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO A PREDATOR
+Dialogue: 0,0:03:35.36,0:03:36.30,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A {\c&H00E4FF&}RED{\c&HFFFFFF&} SQUID
+Dialogue: 0,0:03:36.49,0:03:37.19,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IS BASICALLY A
+Dialogue: 0,0:03:37.20,0:03:37.95,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SHADOW
+Dialogue: 0,0:03:39.21,0:03:40.12,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY'RE RARELY SEEN
+Dialogue: 0,0:03:40.13,0:03:40.79,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ALIVE
+Dialogue: 0,0:03:41.21,0:03:41.74,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND MOST OF
+Dialogue: 0,0:03:41.75,0:03:42.94,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHAT SCIENTISTS KNOW
+Dialogue: 0,0:03:42.95,0:03:43.70,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ABOUT THEM COMES
+Dialogue: 0,0:03:43.71,0:03:44.11,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FROM JUST A
+Dialogue: 0,0:03:44.12,0:03:45.50,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HANDFUL OF ENCOUNTERS
+Dialogue: 0,0:03:45.51,0:03:46.94,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WITH DEEP-SEA ROBOTS
+Dialogue: 0,0:03:46.95,0:03:47.59,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIKE THE ONE
+Dialogue: 0,0:03:47.60,0:03:48.73,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAT FILMED THIS
+Dialogue: 0,0:03:49.99,0:03:50.95,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER {\c&H00E4FF&}FIVE{\c&HFFFFFF&}
+Dialogue: 0,0:03:51.34,0:03:52.87,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE DEEP-SEA OCTOPUS
+Dialogue: 0,0:03:52.88,0:03:53.35,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MOM
+Dialogue: 0,0:03:54.50,0:03:55.21,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND HER STORY
+Dialogue: 0,0:03:55.22,0:03:55.73,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MIGHT BE THE
+Dialogue: 0,0:03:55.74,0:03:57.08,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MOST EXTREME
+Dialogue: 0,0:03:57.37,0:03:58.00,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IN THE ANIMAL
+Dialogue: 0,0:03:58.00,0:03:58.58,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}KINGDOM
+Dialogue: 0,0:03:59.85,0:04:01.29,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SCIENTISTS ONCE WATCHED
+Dialogue: 0,0:04:01.30,0:04:02.76,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A DEEP-SEA OCTOPUS
+Dialogue: 0,0:04:02.77,0:04:03.59,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}GUARD HER EGGS
+Dialogue: 0,0:04:03.60,0:04:04.31,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ON A ROCKY
+Dialogue: 0,0:04:04.32,0:04:05.57,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LEDGE FOR {\c&H00E4FF&}FOUR{\c&HFFFFFF&}
+Dialogue: 0,0:04:05.69,0:04:06.12,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND A HALF
+Dialogue: 0,0:04:06.13,0:04:06.80,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}YEARS{\c&HFFFFFF&}
+Dialogue: 0,0:04:07.57,0:04:08.69,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAT'S THE {\c&H00E4FF&}LONGEST{\c&HFFFFFF&}
+Dialogue: 0,0:04:08.70,0:04:09.93,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BROODING PERIOD EVER
+Dialogue: 0,0:04:09.94,0:04:11.25,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}RECORDED FOR ANY
+Dialogue: 0,0:04:11.26,0:04:11.78,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ANIMAL
+Dialogue: 0,0:04:13.01,0:04:13.62,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DURING ALL THAT
+Dialogue: 0,0:04:13.63,0:04:14.14,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TIME
+Dialogue: 0,0:04:14.53,0:04:15.58,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SHE {\c&H00E4FF&}NEVER{\c&HFFFFFF&} LEFT
+Dialogue: 0,0:04:16.01,0:04:16.40,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND SHE WAS
+Dialogue: 0,0:04:16.41,0:04:17.49,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}NEVER{\c&HFFFFFF&} SEEN EATING
+Dialogue: 0,0:04:18.25,0:04:19.07,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SHE JUST CLEANED
+Dialogue: 0,0:04:19.08,0:04:19.86,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND PROTECTED HER
+Dialogue: 0,0:04:19.87,0:04:20.37,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EGGS
+Dialogue: 0,0:04:20.70,0:04:21.49,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}UNTIL THEY FINALLY
+Dialogue: 0,0:04:21.50,0:04:22.21,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HATCHED
+Dialogue: 0,0:04:22.99,0:04:23.77,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEN LIKE MOST
+Dialogue: 0,0:04:23.81,0:04:25.03,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OCTOPUS MOTHERS
+Dialogue: 0,0:04:25.17,0:04:26.30,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HER LIFE CAME
+Dialogue: 0,0:04:26.31,0:04:27.00,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO AN END
+Dialogue: 0,0:04:28.26,0:04:29.36,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SCIENTISTS THINK THE
+Dialogue: 0,0:04:29.37,0:04:31.33,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}COLD SLOWS EVERYTHING
+Dialogue: 0,0:04:31.34,0:04:31.95,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DOWN
+Dialogue: 0,0:04:32.10,0:04:32.71,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FROM THE MOTHER'S
+Dialogue: 0,0:04:32.72,0:04:33.31,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BODY TO THE
+Dialogue: 0,0:04:33.32,0:04:33.91,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}GROWTH OF HER
+Dialogue: 0,0:04:33.92,0:04:34.60,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BABIES
+Dialogue: 0,0:04:35.37,0:04:36.01,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND THAT LONG
+Dialogue: 0,0:04:36.02,0:04:37.32,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WAIT PAYS OFF
+Dialogue: 0,0:04:38.46,0:04:38.92,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHEN THE YOUNG
+Dialogue: 0,0:04:38.93,0:04:40.19,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FINALLY HATCH
+Dialogue: 0,0:04:40.39,0:04:40.95,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY COME OUT
+Dialogue: 0,0:04:40.96,0:04:41.40,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BIG
+Dialogue: 0,0:04:41.60,0:04:42.04,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND READY TO
+Dialogue: 0,0:04:42.05,0:04:43.03,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SURVIVE ON THEIR
+Dialogue: 0,0:04:43.04,0:04:43.45,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OWN
+Dialogue: 0,0:04:44.69,0:04:45.65,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER {\c&H00E4FF&}FOUR{\c&HFFFFFF&}
+Dialogue: 0,0:04:45.85,0:04:47.44,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE DUMBO OCTOPUS
+Dialogue: 0,0:04:48.58,0:04:49.92,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THOSE FLAPPING EAR-LIKE
+Dialogue: 0,0:04:49.93,0:04:50.89,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FINS ARE HOW
+Dialogue: 0,0:04:50.90,0:04:51.77,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT SWIMS
+Dialogue: 0,0:04:52.09,0:04:53.16,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}GENTLY ROWING THROUGH
+Dialogue: 0,0:04:53.17,0:04:53.76,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE WATER
+Dialogue: 0,0:04:53.93,0:04:54.58,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIKE A TINY
+Dialogue: 0,0:04:54.59,0:04:55.94,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}GHOST{\c&HFFFFFF&} WITH WINGS
+Dialogue: 0,0:04:57.18,0:04:58.61,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DUMBOS LIVE DEEPER
+Dialogue: 0,0:04:58.62,0:04:59.75,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAN ALMOST ANY
+Dialogue: 0,0:04:59.76,0:05:00.89,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OTHER OCTOPUS
+Dialogue: 0,0:05:01.24,0:05:01.59,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND SOME HAVE
+Dialogue: 0,0:05:01.60,0:05:02.93,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BEEN SPOTTED NEARLY
+Dialogue: 0,0:05:03.01,0:05:04.27,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}SEVEN{\c&HFFFFFF&} {\c&H00E4FF&}THOUSAND{\c&HFFFFFF&} {\c&H00E4FF&}METERS{\c&HFFFFFF&}
+Dialogue: 0,0:05:04.28,0:05:04.73,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DOWN
+Dialogue: 0,0:05:05.99,0:05:06.55,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEIR ARMS ARE
+Dialogue: 0,0:05:06.56,0:05:07.61,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LINED WITH TINY
+Dialogue: 0,0:05:07.62,0:05:09.05,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FINGER-LIKE HAIRS CALLED
+Dialogue: 0,0:05:09.06,0:05:09.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CIRRI
+Dialogue: 0,0:05:10.19,0:05:10.95,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND WEBBING BETWEEN
+Dialogue: 0,0:05:10.96,0:05:11.80,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE ARMS TURNS
+Dialogue: 0,0:05:11.81,0:05:12.89,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEIR BODY INTO
+Dialogue: 0,0:05:12.90,0:05:13.71,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AN UMBRELLA
+Dialogue: 0,0:05:14.47,0:05:14.86,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SOME OF THEIR
+Dialogue: 0,0:05:14.87,0:05:16.14,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}RELATIVES LOOK SO
+Dialogue: 0,0:05:16.15,0:05:17.16,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}STRANGE
+Dialogue: 0,0:05:17.32,0:05:18.47,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY BARELY SEEM
+Dialogue: 0,0:05:18.48,0:05:19.04,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}REAL{\c&HFFFFFF&}
+Dialogue: 0,0:05:20.28,0:05:21.77,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}UNLIKE MOST OCTOPUSES
+Dialogue: 0,0:05:21.90,0:05:23.05,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DUMBOS DON'T HAVE
+Dialogue: 0,0:05:23.10,0:05:24.10,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}INK{\c&HFFFFFF&} SACS
+Dialogue: 0,0:05:24.88,0:05:25.48,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DOWN WHERE THEY
+Dialogue: 0,0:05:25.49,0:05:26.04,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIVE
+Dialogue: 0,0:05:26.21,0:05:27.26,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THERE'S ALMOST NOTHING
+Dialogue: 0,0:05:27.27,0:05:28.27,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO HIDE FROM
+Dialogue: 0,0:05:28.63,0:05:29.24,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND NOTHING TO
+Dialogue: 0,0:05:29.25,0:05:29.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEE AN {\c&H00E4FF&}INK{\c&HFFFFFF&}
+Dialogue: 0,0:05:29.84,0:05:31.05,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CLOUD ANYWAY
+Dialogue: 0,0:05:32.28,0:05:33.21,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER {\c&H00E4FF&}THREE{\c&HFFFFFF&}
+Dialogue: 0,0:05:33.71,0:05:34.53,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}CASPER{\c&HFFFFFF&}
+Dialogue: 0,0:05:34.70,0:05:36.16,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE {\c&H00E4FF&}GHOST{\c&HFFFFFF&} OCTOPUS
+Dialogue: 0,0:05:37.29,0:05:38.55,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IN 2016
+Dialogue: 0,0:05:38.88,0:05:39.89,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A NOAA ROBOT
+Dialogue: 0,0:05:39.90,0:05:40.85,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EXPLORING THE DEEP
+Dialogue: 0,0:05:40.86,0:05:41.46,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEA
+Dialogue: 0,0:05:41.60,0:05:43.15,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NEAR HAWAII SPOTTED
+Dialogue: 0,0:05:43.16,0:05:44.29,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THIS LITTLE GUY
+Dialogue: 0,0:05:44.34,0:05:44.82,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SITTING ON A
+Dialogue: 0,0:05:44.83,0:05:45.64,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ROCK MORE THAN
+Dialogue: 0,0:05:45.65,0:05:46.70,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}FOUR{\c&HFFFFFF&} {\c&H00E4FF&}THOUSAND{\c&HFFFFFF&} {\c&H00E4FF&}METERS{\c&HFFFFFF&}
+Dialogue: 0,0:05:46.71,0:05:47.16,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DOWN
+Dialogue: 0,0:05:48.45,0:05:49.92,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SCIENTISTS HAD {\c&H00E4FF&}NEVER{\c&HFFFFFF&}
+Dialogue: 0,0:05:49.93,0:05:51.05,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEEN ANYTHING LIKE
+Dialogue: 0,0:05:51.06,0:05:51.35,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT
+Dialogue: 0,0:05:52.49,0:05:53.32,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT WAS PALE
+Dialogue: 0,0:05:53.41,0:05:54.97,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ALMOST SEE-THROUGH
+Dialogue: 0,0:05:55.13,0:05:56.17,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WITH {\c&H00E4FF&}NO{\c&HFFFFFF&} FINS
+Dialogue: 0,0:05:56.18,0:05:57.11,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ON ITS BODY
+Dialogue: 0,0:05:57.13,0:05:58.14,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND A SOFT
+Dialogue: 0,0:05:58.29,0:05:59.18,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}GHOSTLY LOOK
+Dialogue: 0,0:05:59.97,0:06:01.22,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE INTERNET INSTANTLY
+Dialogue: 0,0:06:01.23,0:06:02.64,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NAMED IT {\c&H00E4FF&}CASPER{\c&HFFFFFF&}
+Dialogue: 0,0:06:03.92,0:06:04.38,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT MAY EVEN
+Dialogue: 0,0:06:04.39,0:06:05.51,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BE A SPECIES
+Dialogue: 0,0:06:05.54,0:06:07.04,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}UNKNOWN TO SCIENCE
+Dialogue: 0,0:06:07.20,0:06:07.82,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHICH SHOWS HOW
+Dialogue: 0,0:06:07.83,0:06:08.64,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MUCH IS STILL
+Dialogue: 0,0:06:08.65,0:06:09.17,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WAITING TO BE
+Dialogue: 0,0:06:09.18,0:06:10.41,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DISCOVERED DOWN THERE
+Dialogue: 0,0:06:11.65,0:06:12.19,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND HERE'S THE
+Dialogue: 0,0:06:12.20,0:06:13.49,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SAD TWIST
+Dialogue: 0,0:06:14.63,0:06:15.69,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OCTOPUSES LIKE THIS
+Dialogue: 0,0:06:15.70,0:06:16.15,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ONE
+Dialogue: 0,0:06:16.51,0:06:17.16,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MAY LAY THEIR
+Dialogue: 0,0:06:17.17,0:06:17.96,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EGGS ON DEAD
+Dialogue: 0,0:06:17.97,0:06:19.04,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SPONGE STALKS THAT
+Dialogue: 0,0:06:19.05,0:06:19.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}GROW ON RARE
+Dialogue: 0,0:06:19.84,0:06:20.96,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DEEP-SEA ROCKS
+Dialogue: 0,0:06:21.73,0:06:22.66,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THOSE SAME ROCKS
+Dialogue: 0,0:06:22.67,0:06:23.61,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HOLD METALS THAT
+Dialogue: 0,0:06:23.62,0:06:24.20,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}COMPANIES WANT TO
+Dialogue: 0,0:06:24.21,0:06:24.74,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MINE
+Dialogue: 0,0:06:24.94,0:06:25.29,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SO
+Dialogue: 0,0:06:25.45,0:06:26.13,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ITS HOME COULD
+Dialogue: 0,0:06:26.14,0:06:26.98,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BE AT RISK
+Dialogue: 0,0:06:28.23,0:06:29.29,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NUMBER {\c&H00E4FF&}TWO{\c&HFFFFFF&} ISN'T
+Dialogue: 0,0:06:29.30,0:06:30.34,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ONE CREATURE
+Dialogue: 0,0:06:31.48,0:06:32.44,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT'S THE OCTOPUS
+Dialogue: 0,0:06:32.45,0:06:33.74,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}BRAIN{\c&HFFFFFF&} ITSELF
+Dialogue: 0,0:06:34.86,0:06:36.42,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OCTOPUSES ARE CONSIDERED
+Dialogue: 0,0:06:36.43,0:06:37.66,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE MOST INTELLIGENT
+Dialogue: 0,0:06:37.67,0:06:38.48,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}INVERTEBRATES ON THE
+Dialogue: 0,0:06:38.49,0:06:39.10,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}PLANET
+Dialogue: 0,0:06:40.36,0:06:40.94,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEY CAN SOLVE
+Dialogue: 0,0:06:40.95,0:06:41.75,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}PUZZLES
+Dialogue: 0,0:06:41.91,0:06:43.28,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OPEN JARS AND
+Dialogue: 0,0:06:43.29,0:06:45.14,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}RECOGNIZE INDIVIDUAL PEOPLE
+Dialogue: 0,0:06:45.92,0:06:46.67,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SOME ESCAPE FROM
+Dialogue: 0,0:06:46.68,0:06:47.63,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AQUARIUM TANKS AT
+Dialogue: 0,0:06:47.64,0:06:48.06,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}NIGHT
+Dialogue: 0,0:06:48.38,0:06:49.41,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND SNEAK BACK
+Dialogue: 0,0:06:49.42,0:06:50.37,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BEFORE MORNING
+Dialogue: 0,0:06:51.56,0:06:51.89,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND THEY CAN
+Dialogue: 0,0:06:51.90,0:06:53.08,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CHANGE THE COLOR
+Dialogue: 0,0:06:53.09,0:06:53.84,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND TEXTURE OF
+Dialogue: 0,0:06:53.85,0:06:54.49,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THEIR SKIN IN
+Dialogue: 0,0:06:54.50,0:06:55.22,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A FRACTION OF
+Dialogue: 0,0:06:55.23,0:06:55.87,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A SECOND
+Dialogue: 0,0:06:56.29,0:06:57.25,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EVEN THOUGH SCIENTISTS
+Dialogue: 0,0:06:57.26,0:06:57.85,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BELIEVE
+Dialogue: 0,0:06:58.12,0:06:59.36,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MOST OCTOPUSES ARE
+Dialogue: 0,0:06:59.37,0:07:00.25,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}COLORBLIND
+Dialogue: 0,0:07:01.00,0:07:01.60,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HOW THEY MATCH
+Dialogue: 0,0:07:01.61,0:07:02.52,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}COLORS THEY CAN'T
+Dialogue: 0,0:07:02.53,0:07:03.22,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEE
+Dialogue: 0,0:07:03.35,0:07:03.81,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IS STILL A
+Dialogue: 0,0:07:03.82,0:07:04.51,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}MYSTERY{\c&HFFFFFF&}
+Dialogue: 0,0:07:05.74,0:07:06.13,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EACH OF THEIR
+Dialogue: 0,0:07:06.14,0:07:07.35,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SUCKERS CAN GRAB
+Dialogue: 0,0:07:07.56,0:07:08.19,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TASTE
+Dialogue: 0,0:07:08.52,0:07:09.07,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND FEEL AT
+Dialogue: 0,0:07:09.08,0:07:09.99,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE SAME TIME
+Dialogue: 0,0:07:10.76,0:07:11.88,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AN OCTOPUS CAN
+Dialogue: 0,0:07:11.89,0:07:12.98,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TASTE ITS FOOD
+Dialogue: 0,0:07:13.04,0:07:13.81,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}JUST BY TOUCHING
+Dialogue: 0,0:07:13.81,0:07:14.07,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT
+Dialogue: 0,0:07:15.31,0:07:15.84,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BEFORE WE GET
+Dialogue: 0,0:07:15.85,0:07:16.66,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO NUMBER ONE
+Dialogue: 0,0:07:16.90,0:07:17.79,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CHECK THIS OUT
+Dialogue: 0,0:07:18.93,0:07:19.66,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DEEP DOWN
+Dialogue: 0,0:07:20.05,0:07:21.19,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EVERY MEAL MATTERS
+Dialogue: 0,0:07:21.20,0:07:22.03,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND NOTHING GOES
+Dialogue: 0,0:07:22.04,0:07:22.80,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO WASTE
+Dialogue: 0,0:07:24.06,0:07:25.15,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHEN FOOD APPEARS
+Dialogue: 0,0:07:25.16,0:07:25.91,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FROM CRABS TO
+Dialogue: 0,0:07:25.92,0:07:27.02,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FISH TO SQUID
+Dialogue: 0,0:07:27.24,0:07:28.31,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE WHOLE NEIGHBORHOOD
+Dialogue: 0,0:07:28.34,0:07:29.06,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SHOWS UP
+Dialogue: 0,0:07:29.82,0:07:30.72,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A DEAD FISH
+Dialogue: 0,0:07:30.79,0:07:31.38,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OR A FALLEN
+Dialogue: 0,0:07:31.39,0:07:32.61,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHALE CAN FEED
+Dialogue: 0,0:07:32.88,0:07:33.85,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DEEP-SEA ANIMALS FOR
+Dialogue: 0,0:07:33.86,0:07:34.54,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}MONTHS{\c&HFFFFFF&}
+Dialogue: 0,0:07:34.85,0:07:35.99,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OR EVEN {\c&H00E4FF&}YEARS{\c&HFFFFFF&}
+Dialogue: 0,0:07:37.24,0:07:38.01,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND NUMBER ONE
+Dialogue: 0,0:07:38.44,0:07:39.74,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE BIGFIN SQUID
+Dialogue: 0,0:07:40.90,0:07:41.25,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THIS MIGHT BE
+Dialogue: 0,0:07:41.26,0:07:42.65,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE {\c&H00E4FF&}STRANGEST{\c&HFFFFFF&} ANIMAL
+Dialogue: 0,0:07:42.78,0:07:43.37,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}EVER CAUGHT ON
+Dialogue: 0,0:07:43.38,0:07:44.03,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}CAMERA
+Dialogue: 0,0:07:45.28,0:07:46.45,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ITS ARMS BEND
+Dialogue: 0,0:07:46.50,0:07:47.92,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SHARPLY OUTWARD LIKE
+Dialogue: 0,0:07:47.99,0:07:48.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}{\c&H00E4FF&}ELBOWS{\c&HFFFFFF&}
+Dialogue: 0,0:07:49.15,0:07:49.70,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND THEN HANG
+Dialogue: 0,0:07:49.71,0:07:50.87,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}STRAIGHT DOWN IN
+Dialogue: 0,0:07:50.88,0:07:52.41,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LONG THIN THREADS
+Dialogue: 0,0:07:52.42,0:07:53.32,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAT CAN STRETCH
+Dialogue: 0,0:07:53.36,0:07:54.54,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEVERAL {\c&H00E4FF&}METERS{\c&HFFFFFF&} BELOW
+Dialogue: 0,0:07:54.55,0:07:55.21,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ITS BODY
+Dialogue: 0,0:07:56.45,0:07:56.97,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT HAS {\c&H00E4FF&}ONLY{\c&HFFFFFF&}
+Dialogue: 0,0:07:56.98,0:07:58.49,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BEEN SEEN ALIVE
+Dialogue: 0,0:07:58.55,0:07:59.63,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}A FEW DOZEN
+Dialogue: 0,0:07:59.64,0:08:00.41,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TIMES
+Dialogue: 0,0:08:00.57,0:08:01.72,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND ALMOST EVERY
+Dialogue: 0,0:08:01.73,0:08:02.80,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SIGHTING CAME FROM
+Dialogue: 0,0:08:02.84,0:08:04.23,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DEEP-SEA ROBOTS
+Dialogue: 0,0:08:04.99,0:08:06.05,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SCIENTISTS STILL DON'T
+Dialogue: 0,0:08:06.06,0:08:07.06,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}KNOW EXACTLY HOW
+Dialogue: 0,0:08:07.07,0:08:07.76,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT HUNTS
+Dialogue: 0,0:08:08.08,0:08:08.83,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HOW BIG IT
+Dialogue: 0,0:08:08.84,0:08:09.73,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}REALLY GETS
+Dialogue: 0,0:08:10.07,0:08:10.54,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OR HOW IT
+Dialogue: 0,0:08:10.55,0:08:11.51,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}REPRODUCES
+Dialogue: 0,0:08:12.74,0:08:13.42,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}IT DRIFTS IN
+Dialogue: 0,0:08:13.43,0:08:14.06,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE {\c&H00E4FF&}DARK{\c&HFFFFFF&}
+Dialogue: 0,0:08:14.24,0:08:15.32,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MOTIONLESS
+Dialogue: 0,0:08:15.48,0:08:16.17,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}LIKE SOMETHING OUT
+Dialogue: 0,0:08:16.18,0:08:17.05,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OF A SCIENCE-FICTION
+Dialogue: 0,0:08:17.06,0:08:17.53,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MOVIE
+Dialogue: 0,0:08:18.30,0:08:18.55,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND IT HAS
+Dialogue: 0,0:08:18.56,0:08:19.52,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}BEEN LIVING DOWN
+Dialogue: 0,0:08:19.53,0:08:19.97,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THERE
+Dialogue: 0,0:08:20.09,0:08:21.33,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}COMPLETELY HIDDEN
+Dialogue: 0,0:08:21.50,0:08:22.17,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}FOR WHO KNOWS
+Dialogue: 0,0:08:22.18,0:08:22.87,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HOW LONG
+Dialogue: 0,0:08:24.11,0:08:25.44,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WE'VE EXPLORED MORE
+Dialogue: 0,0:08:25.45,0:08:26.22,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OF THE SURFACE
+Dialogue: 0,0:08:26.23,0:08:26.88,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OF THE MOON
+Dialogue: 0,0:08:27.03,0:08:27.62,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THAN THE DEEP
+Dialogue: 0,0:08:27.63,0:08:28.87,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SEA BENEATH OUR
+Dialogue: 0,0:08:28.88,0:08:29.89,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}OWN OCEANS
+Dialogue: 0,0:08:30.66,0:08:31.23,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHO KNOWS WHAT
+Dialogue: 0,0:08:31.24,0:08:31.98,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}ELSE IS STILL
+Dialogue: 0,0:08:31.99,0:08:33.17,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}HIDING DOWN THERE
+Dialogue: 0,0:08:34.46,0:08:35.06,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}WHICH ONE LOOKED
+Dialogue: 0,0:08:35.07,0:08:36.01,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE MOST {\c&H00E4FF&}ALIEN{\c&HFFFFFF&}
+Dialogue: 0,0:08:36.02,0:08:36.53,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TO YOU
+Dialogue: 0,0:08:37.67,0:08:38.05,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}TELL US IN
+Dialogue: 0,0:08:38.06,0:08:38.88,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}THE COMMENTS
+Dialogue: 0,0:08:39.03,0:08:40.05,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}AND SUBSCRIBE
+Dialogue: 0,0:08:40.19,0:08:40.79,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}SO YOU DON'T
+Dialogue: 0,0:08:40.80,0:08:41.37,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}MISS THE NEXT
+Dialogue: 0,0:08:41.38,0:08:41.92,Cap,,0,0,0,,{\fscx70\fscy70\t(0,90,\fscx108\fscy108)\t(90,160,\fscx100\fscy100)}DIVE

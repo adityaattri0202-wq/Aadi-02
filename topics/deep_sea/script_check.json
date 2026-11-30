@@ -1,0 +1,212 @@
+{
+  "word_count": 1098,
+  "runtime_minutes_fast": 7.32,
+  "runtime_minutes_slow": 8.45,
+  "target_minutes": 8.0,
+  "sections": [
+    {
+      "title": "Cold Open",
+      "line": 6,
+      "words": 104,
+      "shots": 4
+    },
+    {
+      "title": "Sea Pig",
+      "line": 19,
+      "words": 79,
+      "shots": 3
+    },
+    {
+      "title": "Sea Spider",
+      "line": 29,
+      "words": 107,
+      "shots": 4
+    },
+    {
+      "title": "Giant Isopod",
+      "line": 42,
+      "words": 104,
+      "shots": 4
+    },
+    {
+      "title": "Dragonfish",
+      "line": 55,
+      "words": 84,
+      "shots": 3
+    },
+    {
+      "title": "Ghost Shark",
+      "line": 65,
+      "words": 106,
+      "shots": 4
+    },
+    {
+      "title": "Hagfish",
+      "line": 78,
+      "words": 108,
+      "shots": 4
+    },
+    {
+      "title": "Siphonophore",
+      "line": 91,
+      "words": 74,
+      "shots": 3
+    },
+    {
+      "title": "Glass Squid",
+      "line": 101,
+      "words": 92,
+      "shots": 4
+    },
+    {
+      "title": "Dumbo Octopus",
+      "line": 114,
+      "words": 91,
+      "shots": 4
+    },
+    {
+      "title": "Headless Chicken Monster",
+      "line": 127,
+      "words": 89,
+      "shots": 4
+    },
+    {
+      "title": "Outro",
+      "line": 140,
+      "words": 60,
+      "shots": 2
+    }
+  ],
+  "shot_count": 43,
+  "verify_tags": [
+    {
+      "line": 4,
+      "note": ""
+    },
+    {
+      "line": 11,
+      "note": "pressure analogy"
+    },
+    {
+      "line": 21,
+      "note": "sea pig group"
+    },
+    {
+      "line": 24,
+      "note": "Scotoplanes herds"
+    },
+    {
+      "line": 27,
+      "note": ""
+    },
+    {
+      "line": 34,
+      "note": "deep-sea leg span"
+    },
+    {
+      "line": 37,
+      "note": "gut peristalsis circulation, 2017 study"
+    },
+    {
+      "line": 44,
+      "note": "relation to woodlice"
+    },
+    {
+      "line": 47,
+      "note": "size"
+    },
+    {
+      "line": 50,
+      "note": "Toba Aquarium isopod"
+    },
+    {
+      "line": 60,
+      "note": "red bioluminescence"
+    },
+    {
+      "line": 63,
+      "note": "ultra-black skin, barbel"
+    },
+    {
+      "line": 70,
+      "note": "divergence date"
+    },
+    {
+      "line": 73,
+      "note": "tooth plates and spine"
+    },
+    {
+      "line": 76,
+      "note": "tenaculum"
+    },
+    {
+      "line": 83,
+      "note": "slime expansion"
+    },
+    {
+      "line": 86,
+      "note": "knotting behavior"
+    },
+    {
+      "line": 89,
+      "note": "age of lineage"
+    },
+    {
+      "line": 96,
+      "note": "zooid specialization"
+    },
+    {
+      "line": 99,
+      "note": "Praya dubia length"
+    },
+    {
+      "line": 106,
+      "note": ""
+    },
+    {
+      "line": 109,
+      "note": "counter-illumination"
+    },
+    {
+      "line": 112,
+      "note": "identification"
+    },
+    {
+      "line": 116,
+      "note": "name origin"
+    },
+    {
+      "line": 119,
+      "note": "depth record"
+    },
+    {
+      "line": 122,
+      "note": "feeding"
+    },
+    {
+      "line": 132,
+      "note": "Enypniastes swimming"
+    },
+    {
+      "line": 135,
+      "note": ""
+    },
+    {
+      "line": 142,
+      "note": "fraction explored"
+    }
+  ],
+  "unverified_facts": [
+    "Sea spiders circulate oxygen partly by pumping their gut (Woods et al. 2017).",
+    "A giant isopod at Toba Aquarium, Japan went more than five years without eating.",
+    "A dumbo octopus was filmed at about 6,957 m in the Java Trench (2020)."
+  ],
+  "missing_sections": [],
+  "errors": [],
+  "warnings": [
+    "29 [VERIFY] tag(s) unresolved (allowed in draft mode)",
+    "3 unverified fact(s) in topic.yaml"
+  ],
+  "passed": true,
+  "publish": false
+}

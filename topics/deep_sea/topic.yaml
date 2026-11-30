@@ -1,0 +1,16 @@
+name: "10 Deep-Sea Creatures That Look Fake (But Are 100% Real)"
+slug: deep_sea
+style: config/style_cinematic_real.yaml
+target_minutes: 8
+required_sections: ["Cold Open", "Sea Pig", "Sea Spider", "Giant Isopod", "Dragonfish", "Ghost Shark", "Hagfish", "Siphonophore", "Glass Squid", "Dumbo Octopus", "Headless Chicken Monster", "Outro"]
+# Footage: NOAA Ocean Exploration (public domain), see footage/sources.json.
+facts:
+  - claim: "Sea spiders circulate oxygen partly by pumping their gut (Woods et al. 2017)."
+    source: "TODO"
+    verified: false
+  - claim: "A giant isopod at Toba Aquarium, Japan went more than five years without eating."
+    source: "TODO"
+    verified: false
+  - claim: "A dumbo octopus was filmed at about 6,957 m in the Java Trench (2020)."
+    source: "TODO"
+    verified: false

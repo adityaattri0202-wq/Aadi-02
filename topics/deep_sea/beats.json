@@ -1,0 +1,1042 @@
+{
+ "s01_01": [
+  {
+   "path": "footage/chicken_1.mp4",
+   "weight": 126,
+   "start": 45.15,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_1.mp4",
+   "weight": 189,
+   "start": 18.81,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octopus_0.mp4",
+   "weight": 311,
+   "start": 40.23,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/squid_2.mp4",
+   "weight": 311,
+   "start": 30.69,
+   "zoom": 1.14
+  }
+ ],
+ "s01_02": [
+  {
+   "path": "footage/dragon_0.mp4",
+   "weight": 204,
+   "start": 22.28,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/isopod_4.mp4",
+   "weight": 272,
+   "start": 28.51,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seaspider_0.mp4",
+   "weight": 272,
+   "start": 19.1,
+   "zoom": 1.14
+  }
+ ],
+ "s01_03": [
+  {
+   "path": "footage/siphon_1.mp4",
+   "weight": 269,
+   "start": 12.27,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/hagfish_1.mp4",
+   "weight": 266,
+   "start": 18.69,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/squid_1.mp4",
+   "weight": 266,
+   "start": 27.18,
+   "zoom": 1.14
+  }
+ ],
+ "s01_04": [
+  {
+   "path": "footage/seapig_0.mp4",
+   "weight": 347,
+   "start": 21.58,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chicken_0.mp4",
+   "weight": 347,
+   "start": 30.68,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chicken_1.mp4",
+   "weight": 221,
+   "start": 45.15,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_1.mp4",
+   "weight": 221,
+   "start": 18.81,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octopus_0.mp4",
+   "weight": 88,
+   "start": 40.23,
+   "zoom": 1.14
+  }
+ ],
+ "s02_01": [
+  {
+   "path": "footage/seapig_0.mp4",
+   "weight": 193,
+   "start": 8.19,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seapig_0.mp4",
+   "weight": 153,
+   "start": 10.62,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seapig_0.mp4",
+   "weight": 313,
+   "start": 12.65,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seapig_0.mp4",
+   "weight": 313,
+   "start": 16.28,
+   "zoom": 1.14
+  }
+ ],
+ "s02_02": [
+  {
+   "path": "footage/seapig_1.mp4",
+   "weight": 250,
+   "start": 7.1,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seapig_1.mp4",
+   "weight": 250,
+   "start": 10.1,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seapig_1.mp4",
+   "weight": 250,
+   "start": 13.1,
+   "zoom": 1.14
+  }
+ ],
+ "s02_03": [
+  {
+   "path": "footage/seapig_0.mp4",
+   "weight": 199,
+   "start": 19.91,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seapig_0.mp4",
+   "weight": 199,
+   "start": 22.4,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seapig_0.mp4",
+   "weight": 319,
+   "start": 24.89,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seapig_0.mp4",
+   "weight": 319,
+   "start": 28.57,
+   "zoom": 1.14
+  }
+ ],
+ "s03_01": [
+  {
+   "path": "footage/seaspider_0.mp4",
+   "weight": 242,
+   "start": 7.37,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seaspider_1.mp4",
+   "weight": 199,
+   "start": 10.04,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seaspider_2.mp4",
+   "weight": 199,
+   "start": 9.91,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seaspider_3.mp4",
+   "weight": 251,
+   "start": 12.46,
+   "zoom": 1.14
+  }
+ ],
+ "s03_02": [
+  {
+   "path": "footage/seaspider_0.mp4",
+   "weight": 258,
+   "start": 10.29,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seaspider_1.mp4",
+   "weight": 258,
+   "start": 12.53,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seaspider_2.mp4",
+   "weight": 170,
+   "start": 12.4,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seaspider_3.mp4",
+   "weight": 214,
+   "start": 15.47,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seaspider_4.mp4",
+   "weight": 214,
+   "start": 12.46,
+   "zoom": 1.14
+  }
+ ],
+ "s03_03": [
+  {
+   "path": "footage/seaspider_0.mp4",
+   "weight": 254,
+   "start": 13.37,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seaspider_1.mp4",
+   "weight": 303,
+   "start": 15.61,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seaspider_2.mp4",
+   "weight": 303,
+   "start": 14.61,
+   "zoom": 1.14
+  }
+ ],
+ "s03_04": [
+  {
+   "path": "footage/seaspider_0.mp4",
+   "weight": 311,
+   "start": 16.41,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seaspider_1.mp4",
+   "weight": 311,
+   "start": 19.15,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seaspider_2.mp4",
+   "weight": 339,
+   "start": 18.14,
+   "zoom": 1.14
+  }
+ ],
+ "s04_01": [
+  {
+   "path": "footage/isopod_4.mp4",
+   "weight": 199,
+   "start": 10.5,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/isopod_4.mp4",
+   "weight": 292,
+   "start": 13.0,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/isopod_4.mp4",
+   "weight": 292,
+   "start": 16.42,
+   "zoom": 1.14
+  }
+ ],
+ "s04_02": [
+  {
+   "path": "footage/isopod_4.mp4",
+   "weight": 191,
+   "start": 19.84,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/isopod_4.mp4",
+   "weight": 191,
+   "start": 22.25,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/isopod_4.mp4",
+   "weight": 288,
+   "start": 24.66,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/isopod_4.mp4",
+   "weight": 194,
+   "start": 28.04,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/isopod_4.mp4",
+   "weight": 194,
+   "start": 30.48,
+   "zoom": 1.14
+  }
+ ],
+ "s04_03": [
+  {
+   "path": "footage/isopod_4.mp4",
+   "weight": 291,
+   "start": 32.93,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/isopod_4.mp4",
+   "weight": 346,
+   "start": 36.34,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/isopod_4.mp4",
+   "weight": 258,
+   "start": 40.3,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/isopod_4.mp4",
+   "weight": 258,
+   "start": 43.38,
+   "zoom": 1.14
+  }
+ ],
+ "s04_04": [
+  {
+   "path": "footage/isopod_0.mp4",
+   "weight": 278,
+   "start": 6.97,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/isopod_1.mp4",
+   "weight": 278,
+   "start": 5.51,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/isopod_2.mp4",
+   "weight": 285,
+   "start": 12.32,
+   "zoom": 1.14
+  }
+ ],
+ "s05_01": [
+  {
+   "path": "footage/dragon_0.mp4",
+   "weight": 236,
+   "start": 8.43,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/dragon_0.mp4",
+   "weight": 211,
+   "start": 11.29,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/dragon_0.mp4",
+   "weight": 211,
+   "start": 13.9,
+   "zoom": 1.14
+  }
+ ],
+ "s05_02": [
+  {
+   "path": "footage/dragon_0.mp4",
+   "weight": 283,
+   "start": 16.51,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/dragon_0.mp4",
+   "weight": 234,
+   "start": 19.84,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/dragon_0.mp4",
+   "weight": 234,
+   "start": 22.68,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/dragon_0.mp4",
+   "weight": 234,
+   "start": 25.52,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/dragon_0.mp4",
+   "weight": 234,
+   "start": 28.35,
+   "zoom": 1.14
+  }
+ ],
+ "s05_03": [
+  {
+   "path": "footage/dragon_0.mp4",
+   "weight": 267,
+   "start": 31.19,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/dragon_0.mp4",
+   "weight": 267,
+   "start": 34.36,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/dragon_0.mp4",
+   "weight": 267,
+   "start": 8.43,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/dragon_0.mp4",
+   "weight": 355,
+   "start": 11.59,
+   "zoom": 1.14
+  }
+ ],
+ "s06_01": [
+  {
+   "path": "footage/chimaera_0.mp4",
+   "weight": 271,
+   "start": 6.39,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_1.mp4",
+   "weight": 97,
+   "start": 7.27,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_2.mp4",
+   "weight": 165,
+   "start": 10.21,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_0.mp4",
+   "weight": 252,
+   "start": 9.6,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_1.mp4",
+   "weight": 198,
+   "start": 8.74,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_2.mp4",
+   "weight": 198,
+   "start": 12.36,
+   "zoom": 1.14
+  }
+ ],
+ "s06_02": [
+  {
+   "path": "footage/chimaera_0.mp4",
+   "weight": 192,
+   "start": 12.61,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_1.mp4",
+   "weight": 192,
+   "start": 11.22,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_2.mp4",
+   "weight": 225,
+   "start": 14.84,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_0.mp4",
+   "weight": 225,
+   "start": 15.03,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_1.mp4",
+   "weight": 341,
+   "start": 13.64,
+   "zoom": 1.14
+  }
+ ],
+ "s06_03": [
+  {
+   "path": "footage/chimaera_0.mp4",
+   "weight": 266,
+   "start": 17.79,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_1.mp4",
+   "weight": 266,
+   "start": 17.56,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_2.mp4",
+   "weight": 357,
+   "start": 17.59,
+   "zoom": 1.14
+  }
+ ],
+ "s06_04": [
+  {
+   "path": "footage/chimaera_0.mp4",
+   "weight": 191,
+   "start": 20.95,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_1.mp4",
+   "weight": 198,
+   "start": 20.71,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_2.mp4",
+   "weight": 198,
+   "start": 21.66,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_0.mp4",
+   "weight": 356,
+   "start": 23.36,
+   "zoom": 1.14
+  }
+ ],
+ "s07_01": [
+  {
+   "path": "footage/hagfish_0.mp4",
+   "weight": 193,
+   "start": 6.44,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/hagfish_1.mp4",
+   "weight": 278,
+   "start": 7.23,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/hagfish_2.mp4",
+   "weight": 278,
+   "start": 8.67,
+   "zoom": 1.14
+  }
+ ],
+ "s07_02": [
+  {
+   "path": "footage/hagfish_0.mp4",
+   "weight": 250,
+   "start": 8.87,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/hagfish_1.mp4",
+   "weight": 250,
+   "start": 10.52,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/hagfish_2.mp4",
+   "weight": 250,
+   "start": 11.95,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/hagfish_0.mp4",
+   "weight": 261,
+   "start": 11.88,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/hagfish_1.mp4",
+   "weight": 261,
+   "start": 13.52,
+   "zoom": 1.14
+  }
+ ],
+ "s07_03": [
+  {
+   "path": "footage/hagfish_0.mp4",
+   "weight": 198,
+   "start": 14.98,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/hagfish_1.mp4",
+   "weight": 198,
+   "start": 16.63,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/hagfish_2.mp4",
+   "weight": 305,
+   "start": 14.96,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/hagfish_0.mp4",
+   "weight": 305,
+   "start": 17.46,
+   "zoom": 1.14
+  }
+ ],
+ "s07_04": [
+  {
+   "path": "footage/hagfish_0.mp4",
+   "weight": 354,
+   "start": 21.01,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/hagfish_1.mp4",
+   "weight": 235,
+   "start": 19.11,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/hagfish_2.mp4",
+   "weight": 235,
+   "start": 18.51,
+   "zoom": 1.14
+  }
+ ],
+ "s08_01": [
+  {
+   "path": "footage/siphon_1.mp4",
+   "weight": 243,
+   "start": 8.24,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/siphon_1.mp4",
+   "weight": 202,
+   "start": 11.17,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/siphon_1.mp4",
+   "weight": 73,
+   "start": 13.7,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/siphon_1.mp4",
+   "weight": 235,
+   "start": 14.93,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/siphon_1.mp4",
+   "weight": 235,
+   "start": 17.77,
+   "zoom": 1.14
+  }
+ ],
+ "s08_02": [
+  {
+   "path": "footage/siphon_0.mp4",
+   "weight": 273,
+   "start": 14.62,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/siphon_0.mp4",
+   "weight": 273,
+   "start": 17.85,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/siphon_0.mp4",
+   "weight": 211,
+   "start": 21.08,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/siphon_0.mp4",
+   "weight": 211,
+   "start": 23.69,
+   "zoom": 1.14
+  }
+ ],
+ "s08_03": [
+  {
+   "path": "footage/siphon_1.mp4",
+   "weight": 292,
+   "start": 5.09,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/siphon_1.mp4",
+   "weight": 327,
+   "start": 8.51,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/siphon_1.mp4",
+   "weight": 327,
+   "start": 12.28,
+   "zoom": 1.14
+  }
+ ],
+ "s09_01": [
+  {
+   "path": "footage/squid_2.mp4",
+   "weight": 212,
+   "start": 11.23,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/squid_2.mp4",
+   "weight": 191,
+   "start": 13.85,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/squid_2.mp4",
+   "weight": 191,
+   "start": 16.26,
+   "zoom": 1.14
+  }
+ ],
+ "s09_02": [
+  {
+   "path": "footage/squid_0.mp4",
+   "weight": 276,
+   "start": 3.6,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/squid_0.mp4",
+   "weight": 276,
+   "start": 6.86,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/squid_0.mp4",
+   "weight": 276,
+   "start": 10.12,
+   "zoom": 1.14
+  }
+ ],
+ "s09_03": [
+  {
+   "path": "footage/squid_2.mp4",
+   "weight": 153,
+   "start": 18.66,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/squid_2.mp4",
+   "weight": 230,
+   "start": 20.69,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/squid_2.mp4",
+   "weight": 338,
+   "start": 23.49,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/squid_2.mp4",
+   "weight": 338,
+   "start": 27.37,
+   "zoom": 1.14
+  }
+ ],
+ "s09_04": [
+  {
+   "path": "footage/squid_1.mp4",
+   "weight": 277,
+   "start": 10.06,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/squid_1.mp4",
+   "weight": 277,
+   "start": 13.33,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/squid_1.mp4",
+   "weight": 277,
+   "start": 16.6,
+   "zoom": 1.14
+  }
+ ],
+ "s10_01": [
+  {
+   "path": "footage/octopus_0.mp4",
+   "weight": 207,
+   "start": 14.41,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octopus_0.mp4",
+   "weight": 256,
+   "start": 16.98,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octopus_0.mp4",
+   "weight": 256,
+   "start": 20.04,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octopus_0.mp4",
+   "weight": 256,
+   "start": 23.1,
+   "zoom": 1.14
+  }
+ ],
+ "s10_02": [
+  {
+   "path": "footage/octopus_0.mp4",
+   "weight": 222,
+   "start": 26.16,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octopus_0.mp4",
+   "weight": 222,
+   "start": 28.88,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octopus_0.mp4",
+   "weight": 271,
+   "start": 31.59,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octopus_0.mp4",
+   "weight": 271,
+   "start": 34.8,
+   "zoom": 1.14
+  }
+ ],
+ "s10_03": [
+  {
+   "path": "footage/octopus_0.mp4",
+   "weight": 309,
+   "start": 38.01,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octopus_0.mp4",
+   "weight": 192,
+   "start": 41.59,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octopus_0.mp4",
+   "weight": 192,
+   "start": 44.01,
+   "zoom": 1.14
+  }
+ ],
+ "s10_04": [
+  {
+   "path": "footage/octopus_1.mp4",
+   "weight": 254,
+   "start": 8.07,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octopus_1.mp4",
+   "weight": 254,
+   "start": 11.11,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/octopus_1.mp4",
+   "weight": 310,
+   "start": 14.15,
+   "zoom": 1.14
+  }
+ ],
+ "s11_01": [
+  {
+   "path": "footage/chicken_1.mp4",
+   "weight": 316,
+   "start": 22.06,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chicken_1.mp4",
+   "weight": 274,
+   "start": 25.72,
+   "zoom": 1.14
+  }
+ ],
+ "s11_02": [
+  {
+   "path": "footage/chicken_0.mp4",
+   "weight": 242,
+   "start": 16.6,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chicken_0.mp4",
+   "weight": 325,
+   "start": 19.52,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chicken_0.mp4",
+   "weight": 325,
+   "start": 23.27,
+   "zoom": 1.14
+  }
+ ],
+ "s11_03": [
+  {
+   "path": "footage/chicken_1.mp4",
+   "weight": 290,
+   "start": 28.96,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chicken_1.mp4",
+   "weight": 290,
+   "start": 32.36,
+   "zoom": 1.14
+  }
+ ],
+ "s11_04": [
+  {
+   "path": "footage/chicken_0.mp4",
+   "weight": 287,
+   "start": 27.01,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chicken_0.mp4",
+   "weight": 287,
+   "start": 30.38,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chicken_0.mp4",
+   "weight": 193,
+   "start": 33.74,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chicken_0.mp4",
+   "weight": 193,
+   "start": 36.17,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chicken_0.mp4",
+   "weight": 143,
+   "start": 38.61,
+   "zoom": 1.14
+  }
+ ],
+ "s12_01": [
+  {
+   "path": "footage/seafloor_0.mp4",
+   "weight": 277,
+   "start": 42.79,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seafloor_1.mp4",
+   "weight": 277,
+   "start": 13.32,
+   "zoom": 1.14
+  }
+ ],
+ "s12_02": [
+  {
+   "path": "footage/squid_2.mp4",
+   "weight": 229,
+   "start": 40.92,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/hagfish_1.mp4",
+   "weight": 229,
+   "start": 24.92,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chimaera_1.mp4",
+   "weight": 260,
+   "start": 25.09,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/seaspider_0.mp4",
+   "weight": 251,
+   "start": 25.47,
+   "zoom": 1.14
+  },
+  {
+   "path": "footage/chicken_0.mp4",
+   "weight": 251,
+   "start": 40.9,
+   "zoom": 1.14
+  }
+ ]
+}

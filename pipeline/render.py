@@ -151,16 +151,19 @@ def render_beats(entry: dict, index: int, beats: list, topic_dir: Path, out: Pat
         acc += d
         segs.append((topic_dir / b["path"], d))
     inputs, chains, labels, idx = [], [], [], {}
-    for path, _ in segs:
-        if str(path) not in idx:
-            idx[str(path)] = len(idx)
-            inputs += ["-i", str(path)]
+    for (path, _), b in zip(segs, beats):
+        key = f"{path}@{b.get('start', 0)}"
+        if key not in idx:
+            idx[key] = len(idx)
+            inputs += (["-ss", f"{b['start']:.2f}"] if b.get("start") else []) + ["-i", str(path)]
     n = 0
-    for j, (path, d) in enumerate(segs):
-        src = idx[str(path)]
+    for j, ((path, d), b) in enumerate(zip(segs, beats)):
+        src = idx[f"{path}@{b.get('start', 0)}"]
         if _is_video(path):
-            speed = min(max(d / CLIP_SEC, 1.0), 1.6)
-            chains.append(f"[{src}:v]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},"
+            # footage plays at real speed; AI clips may stretch to fill a long line
+            speed = 1.0 if b.get("start") is not None else min(max(d / CLIP_SEC, 1.0), 1.6)
+            z = float(b.get("zoom", 1.0))  # a little zoom pushes corner logos out of frame
+            chains.append(f"[{src}:v]scale={int(W * z)}:{int(H * z)}:force_original_aspect_ratio=increase,crop={W}:{H},"
                           f"setpts={speed:.3f}*(PTS-STARTPTS),fps={FPS},tpad=stop_mode=clone:stop_duration={d:.2f},"
                           f"trim=duration={d:.3f},setpts=PTS-STARTPTS,setsar=1[q{n}]")
             labels.append(f"[q{n}]"); n += 1
@@ -176,7 +179,7 @@ def render_beats(entry: dict, index: int, beats: list, topic_dir: Path, out: Pat
     chains.append("".join(labels) + f"concat=n={len(labels)}:v=1:a=0,trim=duration={dur:.3f}"
                   f"{_overlay(entry.get('overlay_text', ''), dur)},format=yuv420p[v]")
     audio = topic_dir / entry["audio"]["path"] if entry.get("audio") and entry["audio"]["status"] == "ready" else None
-    a_idx = len(inputs) // 2
+    a_idx = len(idx)
     if audio:
         inputs += ["-i", str(audio)]
         chains.append(f"[{a_idx}:a]aresample=48000,apad,atrim=duration={dur:.3f}[a]")

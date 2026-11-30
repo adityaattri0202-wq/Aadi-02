@@ -1,0 +1,1472 @@
+{
+  "version": 1,
+  "topic": "octo_roommates",
+  "generated_at": "2026-11-30T17:36:37+00:00",
+  "dry_run": false,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "providers": {
+    "image": "openart",
+    "video": "openart",
+    "voice": "viewmax"
+  },
+  "total_duration_sec": 133.019,
+  "ready_for_edit": true,
+  "counts": {
+    "shots": 8,
+    "images_ready": 8,
+    "clips_planned": 0,
+    "clips_ready": 0,
+    "audio_segments": 8,
+    "audio_ready": 8
+  },
+  "shots": [
+    {
+      "shot_id": "s01_01",
+      "scene": 1,
+      "scene_title": "Cold Open",
+      "start_sec": 0.0,
+      "end_sec": 19.413,
+      "duration_sec": 19.413,
+      "image": {
+        "path": "images/s01_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s01_01.mp3",
+        "status": "ready",
+        "duration_sec": 18.913,
+        "words": [
+          {
+            "word": "Okay",
+            "start": 0.106,
+            "end": 0.426
+          },
+          {
+            "word": "imagine",
+            "start": 0.718,
+            "end": 1.144
+          },
+          {
+            "word": "your",
+            "start": 1.144,
+            "end": 1.263
+          },
+          {
+            "word": "roommate",
+            "start": 1.263,
+            "end": 1.662
+          },
+          {
+            "word": "has",
+            "start": 1.662,
+            "end": 1.902
+          },
+          {
+            "word": "three",
+            "start": 1.915,
+            "end": 2.287
+          },
+          {
+            "word": "hearts",
+            "start": 2.301,
+            "end": 2.926
+          },
+          {
+            "word": "blue",
+            "start": 3.178,
+            "end": 3.444
+          },
+          {
+            "word": "blood",
+            "start": 3.444,
+            "end": 3.843
+          },
+          {
+            "word": "and",
+            "start": 4.176,
+            "end": 4.308
+          },
+          {
+            "word": "nine",
+            "start": 4.309,
+            "end": 4.614
+          },
+          {
+            "word": "brains",
+            "start": 4.614,
+            "end": 5.226
+          },
+          {
+            "word": "And",
+            "start": 6.082,
+            "end": 6.184
+          },
+          {
+            "word": "one",
+            "start": 6.199,
+            "end": 6.3
+          },
+          {
+            "word": "of",
+            "start": 6.3,
+            "end": 6.373
+          },
+          {
+            "word": "those",
+            "start": 6.373,
+            "end": 6.678
+          },
+          {
+            "word": "brains",
+            "start": 6.693,
+            "end": 7.521
+          },
+          {
+            "word": "lives",
+            "start": 7.536,
+            "end": 8.044
+          },
+          {
+            "word": "in",
+            "start": 8.059,
+            "end": 8.204
+          },
+          {
+            "word": "each",
+            "start": 8.219,
+            "end": 8.451
+          },
+          {
+            "word": "arm",
+            "start": 8.451,
+            "end": 8.829
+          },
+          {
+            "word": "Now",
+            "start": 10.047,
+            "end": 10.247
+          },
+          {
+            "word": "imagine",
+            "start": 10.38,
+            "end": 10.765
+          },
+          {
+            "word": "they're",
+            "start": 10.765,
+            "end": 10.898
+          },
+          {
+            "word": "cooking",
+            "start": 10.898,
+            "end": 11.217
+          },
+          {
+            "word": "in",
+            "start": 11.217,
+            "end": 11.27
+          },
+          {
+            "word": "the",
+            "start": 11.27,
+            "end": 11.35
+          },
+          {
+            "word": "kitchen",
+            "start": 11.35,
+            "end": 11.829
+          },
+          {
+            "word": "while",
+            "start": 12.082,
+            "end": 12.294
+          },
+          {
+            "word": "all",
+            "start": 12.481,
+            "end": 12.786
+          },
+          {
+            "word": "eight",
+            "start": 12.906,
+            "end": 13.106
+          },
+          {
+            "word": "arms",
+            "start": 13.119,
+            "end": 13.451
+          },
+          {
+            "word": "are",
+            "start": 13.451,
+            "end": 13.505
+          },
+          {
+            "word": "doing",
+            "start": 13.505,
+            "end": 13.757
+          },
+          {
+            "word": "their",
+            "start": 13.77,
+            "end": 13.917
+          },
+          {
+            "word": "own",
+            "start": 13.917,
+            "end": 14.063
+          },
+          {
+            "word": "thing",
+            "start": 14.063,
+            "end": 14.435
+          },
+          {
+            "word": "Yeah",
+            "start": 15.292,
+            "end": 15.598
+          },
+          {
+            "word": "That's",
+            "start": 16.832,
+            "end": 16.978
+          },
+          {
+            "word": "an",
+            "start": 16.978,
+            "end": 17.065
+          },
+          {
+            "word": "octopus",
+            "start": 17.065,
+            "end": 17.966
+          }
+        ]
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Okay, imagine your roommate has three hearts, blue blood, and nine brains. And one of those brains lives in each arm. Now imagine they're cooking in the kitchen while all eight arms are doing their own thing. Yeah. That's an octopus."
+    },
+    {
+      "shot_id": "s02_01",
+      "scene": 2,
+      "scene_title": "Cold Open",
+      "start_sec": 19.413,
+      "end_sec": 31.485,
+      "duration_sec": 12.072,
+      "image": {
+        "path": "images/s02_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s02_01.mp3",
+        "status": "ready",
+        "duration_sec": 11.572,
+        "words": [
+          {
+            "word": "Quick",
+            "start": 0.116,
+            "end": 0.276
+          },
+          {
+            "word": "question",
+            "start": 0.276,
+            "end": 0.843
+          },
+          {
+            "word": "be",
+            "start": 0.945,
+            "end": 1.134
+          },
+          {
+            "word": "honest",
+            "start": 1.134,
+            "end": 1.759
+          },
+          {
+            "word": "Would",
+            "start": 3.0,
+            "end": 3.117
+          },
+          {
+            "word": "you",
+            "start": 3.117,
+            "end": 3.233
+          },
+          {
+            "word": "rather",
+            "start": 3.233,
+            "end": 3.538
+          },
+          {
+            "word": "share",
+            "start": 3.538,
+            "end": 3.858
+          },
+          {
+            "word": "a",
+            "start": 3.858,
+            "end": 3.901
+          },
+          {
+            "word": "flat",
+            "start": 3.901,
+            "end": 4.367
+          },
+          {
+            "word": "with",
+            "start": 4.367,
+            "end": 4.512
+          },
+          {
+            "word": "one",
+            "start": 4.526,
+            "end": 4.744
+          },
+          {
+            "word": "of",
+            "start": 4.744,
+            "end": 4.803
+          },
+          {
+            "word": "these",
+            "start": 4.803,
+            "end": 5.326
+          },
+          {
+            "word": "or",
+            "start": 5.82,
+            "end": 5.965
+          },
+          {
+            "word": "with",
+            "start": 5.98,
+            "end": 6.125
+          },
+          {
+            "word": "a",
+            "start": 6.125,
+            "end": 6.169
+          },
+          {
+            "word": "goat",
+            "start": 6.183,
+            "end": 6.634
+          },
+          {
+            "word": "Drop",
+            "start": 7.876,
+            "end": 8.065
+          },
+          {
+            "word": "your",
+            "start": 8.065,
+            "end": 8.211
+          },
+          {
+            "word": "answer",
+            "start": 8.211,
+            "end": 8.501
+          },
+          {
+            "word": "below",
+            "start": 8.501,
+            "end": 8.966
+          },
+          {
+            "word": "I'm",
+            "start": 9.243,
+            "end": 9.475
+          },
+          {
+            "word": "genuinely",
+            "start": 9.49,
+            "end": 9.998
+          },
+          {
+            "word": "curious",
+            "start": 10.013,
+            "end": 10.841
+          }
+        ]
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Quick question, be honest. Would you rather share a flat with one of these, or with a goat? Drop your answer below, I'm genuinely curious."
+    },
+    {
+      "shot_id": "s03_01",
+      "scene": 3,
+      "scene_title": "Eight Arms, Zero Meetings",
+      "start_sec": 31.485,
+      "end_sec": 47.293,
+      "duration_sec": 15.808,
+      "image": {
+        "path": "images/s03_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s03_01.mp3",
+        "status": "ready",
+        "duration_sec": 15.308,
+        "words": [
+          {
+            "word": "So",
+            "start": 0.116,
+            "end": 0.233
+          },
+          {
+            "word": "the",
+            "start": 0.233,
+            "end": 0.349
+          },
+          {
+            "word": "arms",
+            "start": 0.363,
+            "end": 0.814
+          },
+          {
+            "word": "basically",
+            "start": 0.988,
+            "end": 1.526
+          },
+          {
+            "word": "do",
+            "start": 1.541,
+            "end": 1.759
+          },
+          {
+            "word": "whatever",
+            "start": 1.759,
+            "end": 2.093
+          },
+          {
+            "word": "they",
+            "start": 2.108,
+            "end": 2.224
+          },
+          {
+            "word": "want",
+            "start": 2.224,
+            "end": 2.718
+          },
+          {
+            "word": "One",
+            "start": 3.926,
+            "end": 4.139
+          },
+          {
+            "word": "goes",
+            "start": 4.139,
+            "end": 4.378
+          },
+          {
+            "word": "exploring",
+            "start": 4.379,
+            "end": 5.15
+          },
+          {
+            "word": "one",
+            "start": 5.416,
+            "end": 5.668
+          },
+          {
+            "word": "grabs",
+            "start": 5.668,
+            "end": 6.001
+          },
+          {
+            "word": "a",
+            "start": 6.001,
+            "end": 6.041
+          },
+          {
+            "word": "snack",
+            "start": 6.041,
+            "end": 6.573
+          },
+          {
+            "word": "and",
+            "start": 6.839,
+            "end": 6.892
+          },
+          {
+            "word": "the",
+            "start": 6.892,
+            "end": 6.945
+          },
+          {
+            "word": "main",
+            "start": 6.958,
+            "end": 7.304
+          },
+          {
+            "word": "brain",
+            "start": 7.304,
+            "end": 7.716
+          },
+          {
+            "word": "is",
+            "start": 7.716,
+            "end": 7.809
+          },
+          {
+            "word": "just",
+            "start": 7.823,
+            "end": 7.996
+          },
+          {
+            "word": "sitting",
+            "start": 8.009,
+            "end": 8.381
+          },
+          {
+            "word": "there",
+            "start": 8.381,
+            "end": 8.514
+          },
+          {
+            "word": "like",
+            "start": 8.527,
+            "end": 8.727
+          },
+          {
+            "word": "cool",
+            "start": 8.74,
+            "end": 9.126
+          },
+          {
+            "word": "nobody",
+            "start": 9.578,
+            "end": 9.924
+          },
+          {
+            "word": "asked",
+            "start": 9.924,
+            "end": 10.23
+          },
+          {
+            "word": "me",
+            "start": 10.243,
+            "end": 10.456
+          },
+          {
+            "word": "Honestly",
+            "start": 11.28,
+            "end": 11.963
+          },
+          {
+            "word": "same",
+            "start": 12.443,
+            "end": 12.748
+          },
+          {
+            "word": "energy",
+            "start": 12.748,
+            "end": 13.271
+          },
+          {
+            "word": "as",
+            "start": 13.271,
+            "end": 13.445
+          },
+          {
+            "word": "a",
+            "start": 13.445,
+            "end": 13.504
+          },
+          {
+            "word": "group",
+            "start": 13.518,
+            "end": 13.823
+          },
+          {
+            "word": "project",
+            "start": 13.823,
+            "end": 14.536
+          }
+        ]
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "So the arms basically do whatever they want. One goes exploring, one grabs a snack, and the main brain is just sitting there like, cool, nobody asked me. Honestly, same energy as a group project."
+    },
+    {
+      "shot_id": "s04_01",
+      "scene": 4,
+      "scene_title": "Eight Arms, Zero Meetings",
+      "start_sec": 47.293,
+      "end_sec": 67.724,
+      "duration_sec": 20.431,
+      "image": {
+        "path": "images/s04_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s04_01.mp3",
+        "status": "ready",
+        "duration_sec": 19.931,
+        "words": [
+          {
+            "word": "Every",
+            "start": 0.116,
+            "end": 0.363
+          },
+          {
+            "word": "sucker",
+            "start": 0.378,
+            "end": 0.945
+          },
+          {
+            "word": "can",
+            "start": 0.945,
+            "end": 1.148
+          },
+          {
+            "word": "taste",
+            "start": 1.148,
+            "end": 1.613
+          },
+          {
+            "word": "what",
+            "start": 1.628,
+            "end": 1.715
+          },
+          {
+            "word": "it",
+            "start": 1.73,
+            "end": 1.831
+          },
+          {
+            "word": "touches",
+            "start": 1.846,
+            "end": 2.616
+          },
+          {
+            "word": "So",
+            "start": 3.855,
+            "end": 4.058
+          },
+          {
+            "word": "an",
+            "start": 4.073,
+            "end": 4.16
+          },
+          {
+            "word": "octopus",
+            "start": 4.16,
+            "end": 4.989
+          },
+          {
+            "word": "doesn't",
+            "start": 5.134,
+            "end": 5.497
+          },
+          {
+            "word": "check",
+            "start": 5.497,
+            "end": 5.904
+          },
+          {
+            "word": "the",
+            "start": 5.904,
+            "end": 5.991
+          },
+          {
+            "word": "food",
+            "start": 5.991,
+            "end": 6.34
+          },
+          {
+            "word": "first",
+            "start": 6.34,
+            "end": 6.965
+          },
+          {
+            "word": "It",
+            "start": 8.212,
+            "end": 8.285
+          },
+          {
+            "word": "just",
+            "start": 8.285,
+            "end": 8.459
+          },
+          {
+            "word": "grabs",
+            "start": 8.459,
+            "end": 8.866
+          },
+          {
+            "word": "stuff",
+            "start": 8.866,
+            "end": 9.23
+          },
+          {
+            "word": "and",
+            "start": 9.244,
+            "end": 9.317
+          },
+          {
+            "word": "goes",
+            "start": 9.331,
+            "end": 9.68
+          },
+          {
+            "word": "wait",
+            "start": 9.68,
+            "end": 9.942
+          },
+          {
+            "word": "is",
+            "start": 9.942,
+            "end": 10.029
+          },
+          {
+            "word": "this",
+            "start": 10.044,
+            "end": 10.204
+          },
+          {
+            "word": "lunch",
+            "start": 10.218,
+            "end": 10.843
+          },
+          {
+            "word": "Nope",
+            "start": 12.056,
+            "end": 12.289
+          },
+          {
+            "word": "a",
+            "start": 12.318,
+            "end": 12.391
+          },
+          {
+            "word": "rock",
+            "start": 12.405,
+            "end": 12.914
+          },
+          {
+            "word": "Next",
+            "start": 14.628,
+            "end": 15.152
+          },
+          {
+            "word": "VERIFY",
+            "start": 17.258,
+            "end": 17.898
+          },
+          {
+            "word": "sucker",
+            "start": 18.276,
+            "end": 18.625
+          },
+          {
+            "word": "taste",
+            "start": 18.625,
+            "end": 19.192
+          }
+        ]
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Every sucker can taste what it touches. So an octopus doesn't check the food first. It just grabs stuff and goes, wait, is this lunch? Nope, a rock. Next. [VERIFY: sucker taste]"
+    },
+    {
+      "shot_id": "s05_01",
+      "scene": 5,
+      "scene_title": "Blue Blood Energy",
+      "start_sec": 67.724,
+      "end_sec": 87.79,
+      "duration_sec": 20.066,
+      "image": {
+        "path": "images/s05_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s05_01.mp3",
+        "status": "ready",
+        "duration_sec": 19.566,
+        "words": [
+          {
+            "word": "And",
+            "start": 0.102,
+            "end": 0.174
+          },
+          {
+            "word": "the",
+            "start": 0.174,
+            "end": 0.262
+          },
+          {
+            "word": "blood",
+            "start": 0.262,
+            "end": 0.727
+          },
+          {
+            "word": "is",
+            "start": 0.727,
+            "end": 0.858
+          },
+          {
+            "word": "blue",
+            "start": 0.872,
+            "end": 1.337
+          },
+          {
+            "word": "Not",
+            "start": 2.659,
+            "end": 2.834
+          },
+          {
+            "word": "a",
+            "start": 2.848,
+            "end": 2.877
+          },
+          {
+            "word": "vibe",
+            "start": 2.877,
+            "end": 3.488
+          },
+          {
+            "word": "an",
+            "start": 4.055,
+            "end": 4.113
+          },
+          {
+            "word": "actual",
+            "start": 4.113,
+            "end": 4.52
+          },
+          {
+            "word": "chemistry",
+            "start": 4.534,
+            "end": 5.101
+          },
+          {
+            "word": "thing",
+            "start": 5.101,
+            "end": 5.566
+          },
+          {
+            "word": "It",
+            "start": 6.786,
+            "end": 6.866
+          },
+          {
+            "word": "uses",
+            "start": 6.866,
+            "end": 7.212
+          },
+          {
+            "word": "copper",
+            "start": 7.212,
+            "end": 7.651
+          },
+          {
+            "word": "instead",
+            "start": 7.664,
+            "end": 8.09
+          },
+          {
+            "word": "of",
+            "start": 8.09,
+            "end": 8.183
+          },
+          {
+            "word": "iron",
+            "start": 8.196,
+            "end": 8.582
+          },
+          {
+            "word": "to",
+            "start": 8.582,
+            "end": 8.715
+          },
+          {
+            "word": "carry",
+            "start": 8.715,
+            "end": 9.113
+          },
+          {
+            "word": "oxygen",
+            "start": 9.114,
+            "end": 9.632
+          },
+          {
+            "word": "which",
+            "start": 10.071,
+            "end": 10.204
+          },
+          {
+            "word": "is",
+            "start": 10.204,
+            "end": 10.284
+          },
+          {
+            "word": "why",
+            "start": 10.284,
+            "end": 10.47
+          },
+          {
+            "word": "it",
+            "start": 10.483,
+            "end": 10.55
+          },
+          {
+            "word": "still",
+            "start": 10.55,
+            "end": 10.922
+          },
+          {
+            "word": "works",
+            "start": 10.922,
+            "end": 11.268
+          },
+          {
+            "word": "in",
+            "start": 11.268,
+            "end": 11.414
+          },
+          {
+            "word": "cold",
+            "start": 11.414,
+            "end": 11.946
+          },
+          {
+            "word": "low-oxygen",
+            "start": 12.239,
+            "end": 12.85
+          },
+          {
+            "word": "water",
+            "start": 12.85,
+            "end": 13.276
+          },
+          {
+            "word": "Chill",
+            "start": 14.13,
+            "end": 14.421
+          },
+          {
+            "word": "literally",
+            "start": 14.435,
+            "end": 15.031
+          },
+          {
+            "word": "VERIFY",
+            "start": 16.76,
+            "end": 17.429
+          },
+          {
+            "word": "hemocyanin",
+            "start": 17.967,
+            "end": 18.81
+          }
+        ]
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "And the blood is blue. Not a vibe, an actual chemistry thing. It uses copper instead of iron to carry oxygen, which is why it still works in cold, low-oxygen water. Chill, literally. [VERIFY: hemocyanin]"
+    },
+    {
+      "shot_id": "s06_01",
+      "scene": 6,
+      "scene_title": "The Short Life Problem",
+      "start_sec": 87.79,
+      "end_sec": 103.65,
+      "duration_sec": 15.86,
+      "image": {
+        "path": "images/s06_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s06_01.mp3",
+        "status": "ready",
+        "duration_sec": 15.36,
+        "words": [
+          {
+            "word": "Now",
+            "start": 0.116,
+            "end": 0.247
+          },
+          {
+            "word": "the",
+            "start": 0.247,
+            "end": 0.32
+          },
+          {
+            "word": "bad",
+            "start": 0.32,
+            "end": 0.596
+          },
+          {
+            "word": "news",
+            "start": 0.596,
+            "end": 1.148
+          },
+          {
+            "word": "Most",
+            "start": 2.674,
+            "end": 2.964
+          },
+          {
+            "word": "octopuses",
+            "start": 2.979,
+            "end": 3.793
+          },
+          {
+            "word": "only",
+            "start": 3.807,
+            "end": 4.214
+          },
+          {
+            "word": "live",
+            "start": 4.214,
+            "end": 4.505
+          },
+          {
+            "word": "about",
+            "start": 4.505,
+            "end": 4.796
+          },
+          {
+            "word": "a",
+            "start": 4.796,
+            "end": 4.81
+          },
+          {
+            "word": "year",
+            "start": 4.81,
+            "end": 5.188
+          },
+          {
+            "word": "or",
+            "start": 5.188,
+            "end": 5.29
+          },
+          {
+            "word": "two",
+            "start": 5.305,
+            "end": 5.77
+          },
+          {
+            "word": "So",
+            "start": 6.978,
+            "end": 7.098
+          },
+          {
+            "word": "they",
+            "start": 7.111,
+            "end": 7.204
+          },
+          {
+            "word": "spend",
+            "start": 7.204,
+            "end": 7.457
+          },
+          {
+            "word": "their",
+            "start": 7.457,
+            "end": 7.563
+          },
+          {
+            "word": "whole",
+            "start": 7.563,
+            "end": 7.829
+          },
+          {
+            "word": "life",
+            "start": 7.829,
+            "end": 8.149
+          },
+          {
+            "word": "being",
+            "start": 8.149,
+            "end": 8.415
+          },
+          {
+            "word": "a",
+            "start": 8.428,
+            "end": 8.468
+          },
+          {
+            "word": "legend",
+            "start": 8.468,
+            "end": 8.946
+          },
+          {
+            "word": "and",
+            "start": 9.438,
+            "end": 9.545
+          },
+          {
+            "word": "then",
+            "start": 9.545,
+            "end": 9.811
+          },
+          {
+            "word": "just",
+            "start": 9.824,
+            "end": 10.29
+          },
+          {
+            "word": "dip",
+            "start": 11.154,
+            "end": 11.43
+          },
+          {
+            "word": "VERIFY",
+            "start": 12.728,
+            "end": 13.382
+          },
+          {
+            "word": "lifespan",
+            "start": 13.746,
+            "end": 14.603
+          }
+        ]
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Now the bad news. Most octopuses only live about a year or two. So they spend their whole life being a legend, and then just... dip. [VERIFY: lifespan]"
+    },
+    {
+      "shot_id": "s07_01",
+      "scene": 7,
+      "scene_title": "The Short Life Problem",
+      "start_sec": 103.65,
+      "end_sec": 119.301,
+      "duration_sec": 15.651,
+      "image": {
+        "path": "images/s07_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s07_01.mp3",
+        "status": "ready",
+        "duration_sec": 15.151,
+        "words": [
+          {
+            "word": "Real",
+            "start": 0.102,
+            "end": 0.305
+          },
+          {
+            "word": "question",
+            "start": 0.305,
+            "end": 0.872
+          },
+          {
+            "word": "If",
+            "start": 2.674,
+            "end": 2.776
+          },
+          {
+            "word": "you",
+            "start": 2.776,
+            "end": 2.848
+          },
+          {
+            "word": "had",
+            "start": 2.863,
+            "end": 3.008
+          },
+          {
+            "word": "nine",
+            "start": 3.008,
+            "end": 3.357
+          },
+          {
+            "word": "brains",
+            "start": 3.357,
+            "end": 3.953
+          },
+          {
+            "word": "and",
+            "start": 3.953,
+            "end": 4.113
+          },
+          {
+            "word": "a",
+            "start": 4.113,
+            "end": 4.142
+          },
+          {
+            "word": "short",
+            "start": 4.142,
+            "end": 4.578
+          },
+          {
+            "word": "life",
+            "start": 4.578,
+            "end": 5.072
+          },
+          {
+            "word": "what",
+            "start": 5.377,
+            "end": 5.494
+          },
+          {
+            "word": "would",
+            "start": 5.494,
+            "end": 5.624
+          },
+          {
+            "word": "you",
+            "start": 5.639,
+            "end": 5.712
+          },
+          {
+            "word": "do",
+            "start": 5.712,
+            "end": 5.944
+          },
+          {
+            "word": "first",
+            "start": 5.944,
+            "end": 6.7
+          },
+          {
+            "word": "Drop",
+            "start": 7.924,
+            "end": 8.128
+          },
+          {
+            "word": "it",
+            "start": 8.128,
+            "end": 8.215
+          },
+          {
+            "word": "below",
+            "start": 8.215,
+            "end": 8.651
+          },
+          {
+            "word": "I'm",
+            "start": 10.496,
+            "end": 10.598
+          },
+          {
+            "word": "not",
+            "start": 10.598,
+            "end": 10.801
+          },
+          {
+            "word": "judging",
+            "start": 10.801,
+            "end": 11.325
+          },
+          {
+            "word": "My",
+            "start": 13.054,
+            "end": 13.214
+          },
+          {
+            "word": "answer",
+            "start": 13.214,
+            "end": 13.504
+          },
+          {
+            "word": "is",
+            "start": 13.504,
+            "end": 13.635
+          },
+          {
+            "word": "snacks",
+            "start": 13.635,
+            "end": 14.362
+          }
+        ]
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Real question. If you had nine brains and a short life, what would you do first? Drop it below. I'm not judging. My answer is snacks."
+    },
+    {
+      "shot_id": "s08_01",
+      "scene": 8,
+      "scene_title": "Outro",
+      "start_sec": 119.301,
+      "end_sec": 133.019,
+      "duration_sec": 13.718,
+      "image": {
+        "path": "images/s08_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s08_01.mp3",
+        "status": "ready",
+        "duration_sec": 13.218,
+        "words": [
+          {
+            "word": "So",
+            "start": 0.116,
+            "end": 0.233
+          },
+          {
+            "word": "that's",
+            "start": 0.233,
+            "end": 0.451
+          },
+          {
+            "word": "the",
+            "start": 0.451,
+            "end": 0.61
+          },
+          {
+            "word": "octopus",
+            "start": 0.727,
+            "end": 1.701
+          },
+          {
+            "word": "A",
+            "start": 2.914,
+            "end": 2.972
+          },
+          {
+            "word": "chill",
+            "start": 2.986,
+            "end": 3.422
+          },
+          {
+            "word": "roommate",
+            "start": 3.422,
+            "end": 4.062
+          },
+          {
+            "word": "with",
+            "start": 4.077,
+            "end": 4.28
+          },
+          {
+            "word": "way",
+            "start": 4.28,
+            "end": 4.585
+          },
+          {
+            "word": "too",
+            "start": 4.789,
+            "end": 5.021
+          },
+          {
+            "word": "much",
+            "start": 5.021,
+            "end": 5.283
+          },
+          {
+            "word": "drama",
+            "start": 5.283,
+            "end": 5.879
+          },
+          {
+            "word": "Subscribe",
+            "start": 7.098,
+            "end": 7.79
+          },
+          {
+            "word": "if",
+            "start": 7.79,
+            "end": 7.87
+          },
+          {
+            "word": "you",
+            "start": 7.883,
+            "end": 7.963
+          },
+          {
+            "word": "want",
+            "start": 7.963,
+            "end": 8.122
+          },
+          {
+            "word": "more",
+            "start": 8.122,
+            "end": 8.362
+          },
+          {
+            "word": "nature",
+            "start": 8.362,
+            "end": 8.933
+          },
+          {
+            "word": "that",
+            "start": 8.947,
+            "end": 9.106
+          },
+          {
+            "word": "gives",
+            "start": 9.106,
+            "end": 9.306
+          },
+          {
+            "word": "you",
+            "start": 9.319,
+            "end": 9.425
+          },
+          {
+            "word": "a",
+            "start": 9.425,
+            "end": 9.465
+          },
+          {
+            "word": "little",
+            "start": 9.465,
+            "end": 9.731
+          },
+          {
+            "word": "headache",
+            "start": 9.731,
+            "end": 10.277
+          },
+          {
+            "word": "See",
+            "start": 11.145,
+            "end": 11.348
+          },
+          {
+            "word": "you",
+            "start": 11.363,
+            "end": 11.508
+          },
+          {
+            "word": "in",
+            "start": 11.508,
+            "end": 11.552
+          },
+          {
+            "word": "the",
+            "start": 11.552,
+            "end": 11.61
+          },
+          {
+            "word": "next",
+            "start": 11.61,
+            "end": 11.872
+          },
+          {
+            "word": "one",
+            "start": 11.872,
+            "end": 12.148
+          }
+        ]
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "So that's the octopus. A chill roommate with way too much drama. Subscribe if you want more nature that gives you a little headache. See you in the next one."
+    }
+  ]
+}

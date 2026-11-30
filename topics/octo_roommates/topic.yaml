@@ -1,0 +1,13 @@
+name: "Octopuses Are the Worst Roommates in Nature"
+slug: octo_roommates
+style: config/style_cinematic_real.yaml
+target_minutes: 2
+required_sections: ["Cold Open", "Eight Arms, Zero Meetings", "Blue Blood Energy", "The Short Life Problem", "Outro"]
+# Footage: NOAA Ocean Exploration (public domain), shared with topics/alien_ocean/footage.
+facts:
+  - claim: "Octopuses have three hearts and blue copper-based blood (hemocyanin)."
+    source: "TODO"
+    verified: false
+  - claim: "Most octopus species live only about one to two years."
+    source: "TODO"
+    verified: false

@@ -1,0 +1,239 @@
+{
+  "word_count": 1151,
+  "runtime_minutes_fast": 7.67,
+  "runtime_minutes_slow": 8.85,
+  "target_minutes": 8.0,
+  "sections": [
+    {
+      "title": "Cold Open",
+      "line": 6,
+      "words": 80,
+      "shots": 3
+    },
+    {
+      "title": "Alien Biology",
+      "line": 16,
+      "words": 123,
+      "shots": 4
+    },
+    {
+      "title": "Squid Swarm",
+      "line": 29,
+      "words": 89,
+      "shots": 4
+    },
+    {
+      "title": "Cockatoo Squid",
+      "line": 42,
+      "words": 111,
+      "shots": 4
+    },
+    {
+      "title": "Whiplash Squid",
+      "line": 55,
+      "words": 106,
+      "shots": 4
+    },
+    {
+      "title": "Super Mom",
+      "line": 68,
+      "words": 121,
+      "shots": 4
+    },
+    {
+      "title": "Dumbo Octopus",
+      "line": 81,
+      "words": 100,
+      "shots": 4
+    },
+    {
+      "title": "Casper",
+      "line": 94,
+      "words": 121,
+      "shots": 4
+    },
+    {
+      "title": "Octopus Genius",
+      "line": 107,
+      "words": 101,
+      "shots": 4
+    },
+    {
+      "title": "The Hunter",
+      "line": 120,
+      "words": 49,
+      "shots": 2
+    },
+    {
+      "title": "Bigfin Squid",
+      "line": 127,
+      "words": 102,
+      "shots": 4
+    },
+    {
+      "title": "Outro",
+      "line": 140,
+      "words": 48,
+      "shots": 2
+    }
+  ],
+  "shot_count": 43,
+  "verify_tags": [
+    {
+      "line": 4,
+      "note": ""
+    },
+    {
+      "line": 11,
+      "note": ""
+    },
+    {
+      "line": 14,
+      "note": "rarity"
+    },
+    {
+      "line": 18,
+      "note": "three hearts"
+    },
+    {
+      "line": 21,
+      "note": "hemocyanin"
+    },
+    {
+      "line": 24,
+      "note": "neuron distribution"
+    },
+    {
+      "line": 27,
+      "note": "ink decoy"
+    },
+    {
+      "line": 34,
+      "note": "describe footage only"
+    },
+    {
+      "line": 37,
+      "note": "jet propulsion"
+    },
+    {
+      "line": 40,
+      "note": "bioluminescent signaling"
+    },
+    {
+      "line": 44,
+      "note": "Cranchiidae nickname"
+    },
+    {
+      "line": 47,
+      "note": "counter-illumination"
+    },
+    {
+      "line": 50,
+      "note": "defensive balloon posture"
+    },
+    {
+      "line": 53,
+      "note": "ammonium buoyancy"
+    },
+    {
+      "line": 60,
+      "note": "feeding hypothesis"
+    },
+    {
+      "line": 63,
+      "note": "red invisibility"
+    },
+    {
+      "line": 66,
+      "note": ""
+    },
+    {
+      "line": 73,
+      "note": "Graneledone 53 months, MBARI 2014"
+    },
+    {
+      "line": 76,
+      "note": ""
+    },
+    {
+      "line": 79,
+      "note": "cold slows development, large hatchlings"
+    },
+    {
+      "line": 83,
+      "note": ""
+    },
+    {
+      "line": 86,
+      "note": "depth record"
+    },
+    {
+      "line": 89,
+      "note": "cirri"
+    },
+    {
+      "line": 92,
+      "note": "no ink sac"
+    },
+    {
+      "line": 96,
+      "note": "2016, Necker Ridge, depth"
+    },
+    {
+      "line": 99,
+      "note": ""
+    },
+    {
+      "line": 102,
+      "note": ""
+    },
+    {
+      "line": 105,
+      "note": "Purcell et al. 2016 sponge stalk eggs, manganese crusts"
+    },
+    {
+      "line": 109,
+      "note": ""
+    },
+    {
+      "line": 112,
+      "note": "anecdotes"
+    },
+    {
+      "line": 115,
+      "note": "colorblind camouflage"
+    },
+    {
+      "line": 118,
+      "note": "chemotactile suckers"
+    },
+    {
+      "line": 125,
+      "note": "food falls"
+    },
+    {
+      "line": 132,
+      "note": "elbow arms, length"
+    },
+    {
+      "line": 135,
+      "note": "sightings"
+    },
+    {
+      "line": 142,
+      "note": "common comparison, phrased loosely"
+    }
+  ],
+  "unverified_facts": [
+    "A Graneledone boreopacifica brooded eggs for about 53 months (Robison et al. 2014).",
+    "NOAA's Okeanos Explorer filmed the 'Casper' octopod near Necker Island, Hawaii in 2016 at about 4,290 m."
+  ],
+  "missing_sections": [],
+  "errors": [],
+  "warnings": [
+    "36 [VERIFY] tag(s) unresolved (allowed in draft mode)",
+    "2 unverified fact(s) in topic.yaml"
+  ],
+  "passed": true,
+  "publish": false
+}

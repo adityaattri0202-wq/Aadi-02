@@ -1,0 +1,974 @@
+{
+  "version": 1,
+  "topic": "alien_ocean",
+  "generated_at": "2026-11-30T12:02:16+00:00",
+  "dry_run": false,
+  "fps": 30,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "providers": {
+    "image": "openart",
+    "video": "openart",
+    "voice": "viewmax"
+  },
+  "total_duration_sec": 399.232,
+  "ready_for_edit": true,
+  "counts": {
+    "shots": 43,
+    "images_ready": 43,
+    "clips_planned": 0,
+    "clips_ready": 0,
+    "audio_segments": 43,
+    "audio_ready": 43
+  },
+  "shots": [
+    {
+      "shot_id": "s01_01",
+      "scene": 1,
+      "scene_title": "Cold Open",
+      "start_sec": 0.0,
+      "end_sec": 10.087,
+      "duration_sec": 10.087,
+      "image": {
+        "path": "images/s01_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s01_01.mp3",
+        "status": "ready",
+        "duration_sec": 9.587,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "REAL FOOTAGE",
+      "narration": "Three hearts. Blue blood. Arms that can think for themselves. And some of them live miles below the surface, in total darkness."
+    },
+    {
+      "shot_id": "s01_02",
+      "scene": 1,
+      "scene_title": "Cold Open",
+      "start_sec": 10.087,
+      "end_sec": 19.26,
+      "duration_sec": 9.173,
+      "image": {
+        "path": "images/s01_02.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s01_02.mp3",
+        "status": "ready",
+        "duration_sec": 8.673,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "If aliens ever visited Earth, they might look a lot like the creatures in this video. Except these aren't from another planet. They're from ours."
+    },
+    {
+      "shot_id": "s01_03",
+      "scene": 1,
+      "scene_title": "Cold Open",
+      "start_sec": 19.26,
+      "end_sec": 30.444,
+      "duration_sec": 11.184,
+      "image": {
+        "path": "images/s01_03.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s01_03.mp3",
+        "status": "ready",
+        "duration_sec": 10.684,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Every clip you're about to see is real footage, filmed by deep-sea robots. And stay until number one, because it's so rare that scientists have seen it alive only a handful of times."
+    },
+    {
+      "shot_id": "s02_01",
+      "scene": 2,
+      "scene_title": "Alien Biology",
+      "start_sec": 30.444,
+      "end_sec": 42.934,
+      "duration_sec": 12.49,
+      "image": {
+        "path": "images/s02_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s02_01.mp3",
+        "status": "ready",
+        "duration_sec": 11.99,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "ALIEN BIOLOGY",
+      "narration": "First, why do octopuses and squid feel so alien? Start with the heart. Octopuses have three of them. Two pump blood through the gills, and one pumps it to the rest of the body."
+    },
+    {
+      "shot_id": "s02_02",
+      "scene": 2,
+      "scene_title": "Alien Biology",
+      "start_sec": 42.934,
+      "end_sec": 51.192,
+      "duration_sec": 8.258,
+      "image": {
+        "path": "images/s02_02.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s02_02.mp3",
+        "status": "ready",
+        "duration_sec": 7.758,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "And their blood is blue. Instead of iron, it uses copper to carry oxygen, which works better in cold water with little oxygen."
+    },
+    {
+      "shot_id": "s02_03",
+      "scene": 2,
+      "scene_title": "Alien Biology",
+      "start_sec": 51.192,
+      "end_sec": 63.787,
+      "duration_sec": 12.595,
+      "image": {
+        "path": "images/s02_03.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s02_03.mp3",
+        "status": "ready",
+        "duration_sec": 12.095,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Then there's the brain. Most of an octopus's neurons aren't in its head. They're in its arms. Each arm can taste, touch, and react on its own, almost like eight extra brains."
+    },
+    {
+      "shot_id": "s02_04",
+      "scene": 2,
+      "scene_title": "Alien Biology",
+      "start_sec": 63.787,
+      "end_sec": 73.404,
+      "duration_sec": 9.617,
+      "image": {
+        "path": "images/s02_04.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s02_04.mp3",
+        "status": "ready",
+        "duration_sec": 9.117,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "And when they need to escape, many of them can do something no fish can do: squirt a cloud of ink, a dark decoy that confuses whatever is chasing them, while they jet away."
+    },
+    {
+      "shot_id": "s03_01",
+      "scene": 3,
+      "scene_title": "Squid Swarm",
+      "start_sec": 73.404,
+      "end_sec": 79.024,
+      "duration_sec": 5.62,
+      "image": {
+        "path": "images/s03_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s03_01.mp3",
+        "status": "ready",
+        "duration_sec": 5.12,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "8. THE SQUID SWARM",
+      "narration": "Number eight: the squid swarm. Down here, squid don't always hunt alone."
+    },
+    {
+      "shot_id": "s03_02",
+      "scene": 3,
+      "scene_title": "Squid Swarm",
+      "start_sec": 79.024,
+      "end_sec": 86.107,
+      "duration_sec": 7.083,
+      "image": {
+        "path": "images/s03_02.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s03_02.mp3",
+        "status": "ready",
+        "duration_sec": 6.583,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "This is a real feeding frenzy filmed in the deep, with squid darting in from the darkness, drawn by the lights and the food around them."
+    },
+    {
+      "shot_id": "s03_03",
+      "scene": 3,
+      "scene_title": "Squid Swarm",
+      "start_sec": 86.107,
+      "end_sec": 93.738,
+      "duration_sec": 7.631,
+      "image": {
+        "path": "images/s03_03.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s03_03.mp3",
+        "status": "ready",
+        "duration_sec": 7.131,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Squid are some of the fastest animals in the sea. They shoot water out of a funnel to blast forward, like a living jet engine."
+    },
+    {
+      "shot_id": "s03_04",
+      "scene": 3,
+      "scene_title": "Squid Swarm",
+      "start_sec": 93.738,
+      "end_sec": 101.709,
+      "duration_sec": 7.971,
+      "image": {
+        "path": "images/s03_04.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s03_04.mp3",
+        "status": "ready",
+        "duration_sec": 7.471,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Some deep-sea squid can even flash light across their bodies, sending signals in a world where the only light is the light that animals make themselves."
+    },
+    {
+      "shot_id": "s04_01",
+      "scene": 4,
+      "scene_title": "Cockatoo Squid",
+      "start_sec": 101.709,
+      "end_sec": 111.535,
+      "duration_sec": 9.826,
+      "image": {
+        "path": "images/s04_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s04_01.mp3",
+        "status": "ready",
+        "duration_sec": 9.326,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "7. COCKATOO SQUID",
+      "narration": "Number seven: the cockatoo squid. It's part of a family of glass squids, and you can see why. Its body is almost completely transparent."
+    },
+    {
+      "shot_id": "s04_02",
+      "scene": 4,
+      "scene_title": "Cockatoo Squid",
+      "start_sec": 111.535,
+      "end_sec": 120.682,
+      "duration_sec": 9.147,
+      "image": {
+        "path": "images/s04_02.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s04_02.mp3",
+        "status": "ready",
+        "duration_sec": 8.647,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Look at those eyes. They sit on top of the body like a pair of headlights, and under them are little lights that glow downward to hide its shadow from hunters below."
+    },
+    {
+      "shot_id": "s04_03",
+      "scene": 4,
+      "scene_title": "Cockatoo Squid",
+      "start_sec": 120.682,
+      "end_sec": 126.328,
+      "duration_sec": 5.646,
+      "image": {
+        "path": "images/s04_03.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s04_03.mp3",
+        "status": "ready",
+        "duration_sec": 5.146,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Some glass squid can even pull their heads into their bodies and puff up like a balloon when they feel threatened."
+    },
+    {
+      "shot_id": "s04_04",
+      "scene": 4,
+      "scene_title": "Cockatoo Squid",
+      "start_sec": 126.328,
+      "end_sec": 135.919,
+      "duration_sec": 9.591,
+      "image": {
+        "path": "images/s04_04.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s04_04.mp3",
+        "status": "ready",
+        "duration_sec": 9.091,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Many glass squid fill a big chamber in their bodies with a lighter liquid rich in ammonia. It works like a built-in float, so they can hang in the water without swimming at all."
+    },
+    {
+      "shot_id": "s05_01",
+      "scene": 5,
+      "scene_title": "Whiplash Squid",
+      "start_sec": 135.919,
+      "end_sec": 145.483,
+      "duration_sec": 9.564,
+      "image": {
+        "path": "images/s05_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s05_01.mp3",
+        "status": "ready",
+        "duration_sec": 9.064,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "6. WHIPLASH SQUID",
+      "narration": "Number six: the whiplash squid. Watch those arms. Two of them are incredibly long, trailing behind it like strands of red spaghetti."
+    },
+    {
+      "shot_id": "s05_02",
+      "scene": 5,
+      "scene_title": "Whiplash Squid",
+      "start_sec": 145.483,
+      "end_sec": 153.637,
+      "duration_sec": 8.154,
+      "image": {
+        "path": "images/s05_02.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s05_02.mp3",
+        "status": "ready",
+        "duration_sec": 7.654,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Scientists think it hangs in the water and lets those sticky tentacles dangle below, like fishing lines, waiting for something small to bump into them."
+    },
+    {
+      "shot_id": "s05_03",
+      "scene": 5,
+      "scene_title": "Whiplash Squid",
+      "start_sec": 153.637,
+      "end_sec": 164.717,
+      "duration_sec": 11.08,
+      "image": {
+        "path": "images/s05_03.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s05_03.mp3",
+        "status": "ready",
+        "duration_sec": 10.58,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "And notice the color. Deep red is almost invisible down here, because red light from the surface never reaches this deep. To a predator, a red squid is basically a shadow."
+    },
+    {
+      "shot_id": "s05_04",
+      "scene": 5,
+      "scene_title": "Whiplash Squid",
+      "start_sec": 164.717,
+      "end_sec": 172.975,
+      "duration_sec": 8.258,
+      "image": {
+        "path": "images/s05_04.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s05_04.mp3",
+        "status": "ready",
+        "duration_sec": 7.758,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "They're rarely seen alive, and most of what scientists know about them comes from just a handful of encounters with deep-sea robots like the one that filmed this."
+    },
+    {
+      "shot_id": "s06_01",
+      "scene": 6,
+      "scene_title": "Super Mom",
+      "start_sec": 172.975,
+      "end_sec": 179.927,
+      "duration_sec": 6.952,
+      "image": {
+        "path": "images/s06_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s06_01.mp3",
+        "status": "ready",
+        "duration_sec": 6.452,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "5. THE SUPER MOM",
+      "narration": "Number five: the deep-sea octopus mom. And her story might be the most extreme in the animal kingdom."
+    },
+    {
+      "shot_id": "s06_02",
+      "scene": 6,
+      "scene_title": "Super Mom",
+      "start_sec": 179.927,
+      "end_sec": 189.988,
+      "duration_sec": 10.061,
+      "image": {
+        "path": "images/s06_02.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s06_02.mp3",
+        "status": "ready",
+        "duration_sec": 9.561,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Scientists once watched a deep-sea octopus guard her eggs on a rocky ledge for four and a half years. That's the longest brooding period ever recorded for any animal."
+    },
+    {
+      "shot_id": "s06_03",
+      "scene": 6,
+      "scene_title": "Super Mom",
+      "start_sec": 189.988,
+      "end_sec": 203.001,
+      "duration_sec": 13.013,
+      "image": {
+        "path": "images/s06_03.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s06_03.mp3",
+        "status": "ready",
+        "duration_sec": 12.513,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "During all that time, she never left, and she was never seen eating. She just cleaned and protected her eggs, until they finally hatched. Then, like most octopus mothers, her life came to an end."
+    },
+    {
+      "shot_id": "s06_04",
+      "scene": 6,
+      "scene_title": "Super Mom",
+      "start_sec": 203.001,
+      "end_sec": 215.961,
+      "duration_sec": 12.96,
+      "image": {
+        "path": "images/s06_04.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s06_04.mp3",
+        "status": "ready",
+        "duration_sec": 12.46,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Scientists think the cold slows everything down, from the mother's body to the growth of her babies. And that long wait pays off. When the young finally hatch, they come out big and ready to survive on their own."
+    },
+    {
+      "shot_id": "s07_01",
+      "scene": 7,
+      "scene_title": "Dumbo Octopus",
+      "start_sec": 215.961,
+      "end_sec": 225.108,
+      "duration_sec": 9.147,
+      "image": {
+        "path": "images/s07_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s07_01.mp3",
+        "status": "ready",
+        "duration_sec": 8.647,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "4. DUMBO OCTOPUS",
+      "narration": "Number four: the dumbo octopus. Those flapping ear-like fins are how it swims, gently rowing through the water like a tiny ghost with wings."
+    },
+    {
+      "shot_id": "s07_02",
+      "scene": 7,
+      "scene_title": "Dumbo Octopus",
+      "start_sec": 225.108,
+      "end_sec": 231.303,
+      "duration_sec": 6.195,
+      "image": {
+        "path": "images/s07_02.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s07_02.mp3",
+        "status": "ready",
+        "duration_sec": 5.695,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Dumbos live deeper than almost any other octopus, and some have been spotted nearly seven thousand meters down."
+    },
+    {
+      "shot_id": "s07_03",
+      "scene": 7,
+      "scene_title": "Dumbo Octopus",
+      "start_sec": 231.303,
+      "end_sec": 242.33,
+      "duration_sec": 11.027,
+      "image": {
+        "path": "images/s07_03.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s07_03.mp3",
+        "status": "ready",
+        "duration_sec": 10.527,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Their arms are lined with tiny finger-like hairs called cirri, and webbing between the arms turns their body into an umbrella. Some of their relatives look so strange, they barely seem real."
+    },
+    {
+      "shot_id": "s07_04",
+      "scene": 7,
+      "scene_title": "Dumbo Octopus",
+      "start_sec": 242.33,
+      "end_sec": 251.999,
+      "duration_sec": 9.669,
+      "image": {
+        "path": "images/s07_04.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s07_04.mp3",
+        "status": "ready",
+        "duration_sec": 9.169,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Unlike most octopuses, dumbos don't have ink sacs. Down where they live, there's almost nothing to hide from, and nothing to see an ink cloud anyway."
+    },
+    {
+      "shot_id": "s08_01",
+      "scene": 8,
+      "scene_title": "Casper",
+      "start_sec": 251.999,
+      "end_sec": 263.862,
+      "duration_sec": 11.863,
+      "image": {
+        "path": "images/s08_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s08_01.mp3",
+        "status": "ready",
+        "duration_sec": 11.363,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "3. CASPER THE GHOST OCTOPUS",
+      "narration": "Number three: Casper, the ghost octopus. In 2016, a NOAA robot exploring the deep sea near Hawaii spotted this little guy sitting on a rock more than four thousand meters down."
+    },
+    {
+      "shot_id": "s08_02",
+      "scene": 8,
+      "scene_title": "Casper",
+      "start_sec": 263.862,
+      "end_sec": 275.438,
+      "duration_sec": 11.576,
+      "image": {
+        "path": "images/s08_02.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s08_02.mp3",
+        "status": "ready",
+        "duration_sec": 11.076,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Scientists had never seen anything like it. It was pale, almost see-through, with no fins on its body and a soft, ghostly look. The internet instantly named it Casper."
+    },
+    {
+      "shot_id": "s08_03",
+      "scene": 8,
+      "scene_title": "Casper",
+      "start_sec": 275.438,
+      "end_sec": 281.45,
+      "duration_sec": 6.012,
+      "image": {
+        "path": "images/s08_03.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s08_03.mp3",
+        "status": "ready",
+        "duration_sec": 5.512,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "It may even be a species unknown to science, which shows how much is still waiting to be discovered down there."
+    },
+    {
+      "shot_id": "s08_04",
+      "scene": 8,
+      "scene_title": "Casper",
+      "start_sec": 281.45,
+      "end_sec": 294.672,
+      "duration_sec": 13.222,
+      "image": {
+        "path": "images/s08_04.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s08_04.mp3",
+        "status": "ready",
+        "duration_sec": 12.722,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "And here's the sad twist. Octopuses like this one may lay their eggs on dead sponge stalks that grow on rare deep-sea rocks. Those same rocks hold metals that companies want to mine, so its home could be at risk."
+    },
+    {
+      "shot_id": "s09_01",
+      "scene": 9,
+      "scene_title": "Octopus Genius",
+      "start_sec": 294.672,
+      "end_sec": 303.662,
+      "duration_sec": 8.99,
+      "image": {
+        "path": "images/s09_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s09_01.mp3",
+        "status": "ready",
+        "duration_sec": 8.49,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "2. THE GENIUS",
+      "narration": "Number two isn't one creature. It's the octopus brain itself. Octopuses are considered the most intelligent invertebrates on the planet."
+    },
+    {
+      "shot_id": "s09_02",
+      "scene": 9,
+      "scene_title": "Octopus Genius",
+      "start_sec": 303.662,
+      "end_sec": 312.861,
+      "duration_sec": 9.199,
+      "image": {
+        "path": "images/s09_02.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s09_02.mp3",
+        "status": "ready",
+        "duration_sec": 8.699,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "They can solve puzzles, open jars, and recognize individual people. Some escape from aquarium tanks at night and sneak back before morning."
+    },
+    {
+      "shot_id": "s09_03",
+      "scene": 9,
+      "scene_title": "Octopus Genius",
+      "start_sec": 312.861,
+      "end_sec": 323.914,
+      "duration_sec": 11.053,
+      "image": {
+        "path": "images/s09_03.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s09_03.mp3",
+        "status": "ready",
+        "duration_sec": 10.553,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "And they can change the color and texture of their skin in a fraction of a second, even though scientists believe most octopuses are colorblind. How they match colors they can't see is still a mystery."
+    },
+    {
+      "shot_id": "s09_04",
+      "scene": 9,
+      "scene_title": "Octopus Genius",
+      "start_sec": 323.914,
+      "end_sec": 331.65,
+      "duration_sec": 7.736,
+      "image": {
+        "path": "images/s09_04.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s09_04.mp3",
+        "status": "ready",
+        "duration_sec": 7.236,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Each of their suckers can grab, taste, and feel at the same time. An octopus can taste its food just by touching it."
+    },
+    {
+      "shot_id": "s10_01",
+      "scene": 10,
+      "scene_title": "The Hunter",
+      "start_sec": 331.65,
+      "end_sec": 338.785,
+      "duration_sec": 7.135,
+      "image": {
+        "path": "images/s10_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s10_01.mp3",
+        "status": "ready",
+        "duration_sec": 6.635,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "BONUS: THE HUNTER",
+      "narration": "Before we get to number one, check this out. Deep down, every meal matters, and nothing goes to waste."
+    },
+    {
+      "shot_id": "s10_02",
+      "scene": 10,
+      "scene_title": "The Hunter",
+      "start_sec": 338.785,
+      "end_sec": 349.29,
+      "duration_sec": 10.505,
+      "image": {
+        "path": "images/s10_02.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s10_02.mp3",
+        "status": "ready",
+        "duration_sec": 10.005,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "When food appears, from crabs to fish to squid, the whole neighborhood shows up. A dead fish or a fallen whale can feed deep-sea animals for months, or even years."
+    },
+    {
+      "shot_id": "s11_01",
+      "scene": 11,
+      "scene_title": "Bigfin Squid",
+      "start_sec": 349.29,
+      "end_sec": 355.511,
+      "duration_sec": 6.221,
+      "image": {
+        "path": "images/s11_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s11_01.mp3",
+        "status": "ready",
+        "duration_sec": 5.721,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "1. BIGFIN SQUID",
+      "narration": "And number one: the bigfin squid. This might be the strangest animal ever caught on camera."
+    },
+    {
+      "shot_id": "s11_02",
+      "scene": 11,
+      "scene_title": "Bigfin Squid",
+      "start_sec": 355.511,
+      "end_sec": 363.325,
+      "duration_sec": 7.814,
+      "image": {
+        "path": "images/s11_02.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s11_02.mp3",
+        "status": "ready",
+        "duration_sec": 7.314,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Its arms bend sharply outward, like elbows, and then hang straight down in long thin threads that can stretch several meters below its body."
+    },
+    {
+      "shot_id": "s11_03",
+      "scene": 11,
+      "scene_title": "Bigfin Squid",
+      "start_sec": 363.325,
+      "end_sec": 375.502,
+      "duration_sec": 12.177,
+      "image": {
+        "path": "images/s11_03.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s11_03.mp3",
+        "status": "ready",
+        "duration_sec": 11.677,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "It has only been seen alive a few dozen times, and almost every sighting came from deep-sea robots. Scientists still don't know exactly how it hunts, how big it really gets, or how it reproduces."
+    },
+    {
+      "shot_id": "s11_04",
+      "scene": 11,
+      "scene_title": "Bigfin Squid",
+      "start_sec": 375.502,
+      "end_sec": 384.962,
+      "duration_sec": 9.46,
+      "image": {
+        "path": "images/s11_04.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s11_04.mp3",
+        "status": "ready",
+        "duration_sec": 8.96,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "It drifts in the dark, motionless, like something out of a science-fiction movie. And it has been living down there, completely hidden, for who knows how long."
+    },
+    {
+      "shot_id": "s12_01",
+      "scene": 12,
+      "scene_title": "Outro",
+      "start_sec": 384.962,
+      "end_sec": 392.75,
+      "duration_sec": 7.788,
+      "image": {
+        "path": "images/s12_01.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s12_01.mp3",
+        "status": "ready",
+        "duration_sec": 7.288,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "We've explored more of the surface of the Moon than the deep sea beneath our own oceans. Who knows what else is still hiding down there."
+    },
+    {
+      "shot_id": "s12_02",
+      "scene": 12,
+      "scene_title": "Outro",
+      "start_sec": 392.75,
+      "end_sec": 399.232,
+      "duration_sec": 6.482,
+      "image": {
+        "path": "images/s12_02.png",
+        "status": "ready"
+      },
+      "clip": null,
+      "audio": {
+        "path": "voiceover/s12_02.mp3",
+        "status": "ready",
+        "duration_sec": 5.982,
+        "words": []
+      },
+      "motion": "none",
+      "overlay_text": "",
+      "narration": "Which one looked the most alien to you? Tell us in the comments, and subscribe so you don't miss the next dive."
+    }
+  ]
+}

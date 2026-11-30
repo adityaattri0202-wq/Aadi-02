@@ -1,0 +1,13 @@
+name: "Scientists Filmed These Deep-Sea Creatures... They Look Like ALIENS"
+slug: alien_ocean
+style: config/style_cinematic_real.yaml
+target_minutes: 8
+required_sections: ["Cold Open", "Alien Biology", "Squid Swarm", "Cockatoo Squid", "Whiplash Squid", "Super Mom", "Dumbo Octopus", "Casper", "Octopus Genius", "The Hunter", "Bigfin Squid", "Outro"]
+# Footage: NOAA Ocean Exploration (public domain), see footage/sources.json.
+facts:
+  - claim: "A Graneledone boreopacifica brooded eggs for about 53 months (Robison et al. 2014)."
+    source: "TODO"
+    verified: false
+  - claim: "NOAA's Okeanos Explorer filmed the 'Casper' octopod near Necker Island, Hawaii in 2016 at about 4,290 m."
+    source: "TODO"
+    verified: false

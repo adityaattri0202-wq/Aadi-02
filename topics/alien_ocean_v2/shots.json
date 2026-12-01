@@ -25,7 +25,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "Real talk, if an alien showed up on Earth today, it would probably look a lot like the stuff in this video. The only difference is these came from our own planet. [VERIFY]",
+  "narration": "Real talk, if an alien showed up on Earth today, it would probably look a lot like the stuff in this video. The only difference is these came from our own planet.",
   "needs_verify": true,
   "script_line": 2
  },
@@ -70,7 +70,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "ALIEN BIOLOGY",
-  "narration": "Okay, let's start with the heart. Octopuses have three of them. Two pump blood through the gills, and one pumps it to the rest of the body. [VERIFY: three hearts]",
+  "narration": "Okay, let's start with the heart. Octopuses have three of them. Two pump blood through the gills, and one pumps it to the rest of the body.",
   "needs_verify": true,
   "script_line": 5
  },
@@ -85,7 +85,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "And the blood is blue. Not a vibe, an actual chemistry thing. It uses copper instead of iron to carry oxygen, which works better in cold water with very little oxygen. Chill, literally. [VERIFY: hemocyanin]",
+  "narration": "And the blood is blue. Not a vibe, an actual chemistry thing. It uses copper instead of iron to carry oxygen, which works better in cold water with very little oxygen. Chill, literally.",
   "needs_verify": true,
   "script_line": 6
  },
@@ -100,7 +100,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "Now the brain. Most of an octopus's neurons aren't in its head. They're in its arms. Each arm can taste, touch, and react on its own, so honestly, it's basically eight extra brains doing their own thing. [VERIFY: neuron distribution]",
+  "narration": "Now the brain. Most of an octopus's neurons aren't in its head. They're in its arms. Each arm can taste, touch, and react on its own, so honestly, it's basically eight extra brains doing their own thing.",
   "needs_verify": true,
   "script_line": 7
  },
@@ -115,7 +115,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "And when things go bad, many of them can do something most fish can't. They squirt a cloud of ink, a dark decoy, and then they jet away while the predator is still confused. Smooth. Very smooth. [VERIFY: ink decoy]",
+  "narration": "And when things go bad, many of them can do something most fish can't. They squirt a cloud of ink, a dark decoy, and then they jet away while the predator is still confused. Smooth. Very smooth.",
   "needs_verify": true,
   "script_line": 8
  },
@@ -160,7 +160,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "Squid are some of the fastest animals in the sea. They shoot water out of a funnel and blast forward, basically a living jet engine. [VERIFY: jet propulsion]",
+  "narration": "Squid are some of the fastest animals in the sea. They shoot water out of a funnel and blast forward, basically a living jet engine.",
   "needs_verify": true,
   "script_line": 11
  },
@@ -175,7 +175,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "Some deep-sea squid can even flash light across their bodies, sending signals in a place where the only light comes from animals themselves. Honestly, that's the most alien thing so far. [VERIFY: bioluminescent signaling]",
+  "narration": "Some deep-sea squid can even flash light across their bodies, sending signals in a place where the only light comes from animals themselves. Honestly, that's the most alien thing so far.",
   "needs_verify": true,
   "script_line": 12
  },
@@ -190,7 +190,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "7. COCKATOO SQUID",
-  "narration": "Number seven. The cockatoo squid. It's part of a family of glass squids, and you can kind of see why. The body is almost completely see-through. [VERIFY: Cranchiidae nickname]",
+  "narration": "Number seven. The cockatoo squid. It's part of a family of glass squids, and you can kind of see why. The body is almost completely see-through.",
   "needs_verify": true,
   "script_line": 13
  },
@@ -205,7 +205,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "Now look at those eyes. They sit on top like a pair of headlights. Under them are little lights that glow downward, which hides the squid's shadow from anything hunting below. [VERIFY: counter-illumination]",
+  "narration": "Now look at those eyes. They sit on top like a pair of headlights. Under them are little lights that glow downward, which hides the squid's shadow from anything hunting below.",
   "needs_verify": true,
   "script_line": 14
  },
@@ -235,7 +235,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "Many glass squid also fill a big chamber in their bodies with a lighter liquid, rich in ammonia. It works like a built-in float, so they can hang in the water without swimming at all. Lazy, but smart. [VERIFY: ammonium buoyancy]",
+  "narration": "Many glass squid also fill a big chamber in their bodies with a lighter liquid, rich in ammonia. It works like a built-in float, so they can hang in the water without swimming at all. Lazy, but smart.",
   "needs_verify": true,
   "script_line": 16
  },
@@ -265,7 +265,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "Scientists think it hangs in the water and lets those sticky tentacles dangle below, like fishing lines. Then it just waits for something small to bump into them. Patience, the squid version. [VERIFY: feeding hypothesis]",
+  "narration": "Scientists think it hangs in the water and lets those sticky tentacles dangle below, like fishing lines. Then it just waits for something small to bump into them. Patience, the squid version.",
   "needs_verify": true,
   "script_line": 18
  },
@@ -280,7 +280,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "And notice the color. Deep red is almost invisible down here, because red light from the surface never reaches this deep. To a predator, a red squid is basically a shadow. [VERIFY: red invisibility]",
+  "narration": "And notice the color. Deep red is almost invisible down here, because red light from the surface never reaches this deep. To a predator, a red squid is basically a shadow.",
   "needs_verify": true,
   "script_line": 19
  },
@@ -295,7 +295,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "Most of what we know about these guys comes from just a handful of encounters with deep-sea robots. So yeah, they're rarely seen alive. [VERIFY]",
+  "narration": "Most of what we know about these guys comes from just a handful of encounters with deep-sea robots. So yeah, they're rarely seen alive.",
   "needs_verify": true,
   "script_line": 20
  },
@@ -325,7 +325,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "Scientists once watched a deep-sea octopus guard her eggs on a rocky ledge for four and a half years. That's the longest brooding period ever recorded for any animal. Four and a half years. I can't even commit to a gym membership. [VERIFY: Graneledone 53 months, MBARI 2014]",
+  "narration": "Scientists once watched a deep-sea octopus guard her eggs on a rocky ledge for four and a half years. That's the longest brooding period ever recorded for any animal. Four and a half years. I can't even commit to a gym membership.",
   "needs_verify": true,
   "script_line": 22
  },
@@ -340,7 +340,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "The whole time, she never left, and she was never seen eating. She just cleaned and protected the eggs until they hatched. Then, like most octopus moms, her story came to an end. [VERIFY]",
+  "narration": "The whole time, she never left, and she was never seen eating. She just cleaned and protected the eggs until they hatched. Then, like most octopus moms, her story came to an end.",
   "needs_verify": true,
   "script_line": 23
  },
@@ -355,7 +355,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "Scientists think the cold slows everything down, including the babies' growth. And that long wait pays off, because the young come out big and ready to survive on their own. [VERIFY: cold slows development, large hatchlings]",
+  "narration": "Scientists think the cold slows everything down, including the babies' growth. And that long wait pays off, because the young come out big and ready to survive on their own.",
   "needs_verify": true,
   "script_line": 24
  },
@@ -370,7 +370,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "4. DUMBO OCTOPUS",
-  "narration": "Number four. The dumbo octopus. Those flapping ear-like fins are how it swims. It gently rows through the water like a tiny ghost with wings. Honestly, it's adorable. [VERIFY]",
+  "narration": "Number four. The dumbo octopus. Those flapping ear-like fins are how it swims. It gently rows through the water like a tiny ghost with wings. Honestly, it's adorable.",
   "needs_verify": true,
   "script_line": 25
  },
@@ -385,7 +385,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "Dumbos live deeper than almost any other octopus, and some have been spotted nearly seven thousand meters down. That's almost four and a half miles under the surface. [VERIFY: depth record]",
+  "narration": "Dumbos live deeper than almost any other octopus, and some have been spotted nearly seven thousand meters down. That's almost four and a half miles under the surface.",
   "needs_verify": true,
   "script_line": 26
  },
@@ -400,7 +400,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "Their arms are lined with tiny finger-like hairs called cirri, and webbing between the arms turns the body into an umbrella. Some of their relatives look so strange, they barely seem real. [VERIFY: cirri]",
+  "narration": "Their arms are lined with tiny finger-like hairs called cirri, and webbing between the arms turns the body into an umbrella. Some of their relatives look so strange, they barely seem real.",
   "needs_verify": true,
   "script_line": 27
  },
@@ -415,7 +415,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "And here's the weird part. Unlike most octopuses, dumbos don't have ink sacs. Down where they live, there's almost nothing to hide from, so there's no point in an ink cloud. [VERIFY: no ink sac]",
+  "narration": "And here's the weird part. Unlike most octopuses, dumbos don't have ink sacs. Down where they live, there's almost nothing to hide from, so there's no point in an ink cloud.",
   "needs_verify": true,
   "script_line": 28
  },
@@ -430,7 +430,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "3. CASPER THE GHOST OCTOPUS",
-  "narration": "Number three. Casper, the ghost octopus. In 2016, a NOAA robot exploring the deep sea near Hawaii spotted this little guy sitting on a rock more than four thousand meters down. [VERIFY: 2016, Necker Ridge, depth]",
+  "narration": "Number three. Casper, the ghost octopus. In 2016, a NOAA robot exploring the deep sea near Hawaii spotted this little guy sitting on a rock more than four thousand meters down.",
   "needs_verify": true,
   "script_line": 29
  },
@@ -445,7 +445,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "Scientists had never seen anything like it. It was pale, almost see-through, with no fins on its body, and it looked like a soft little ghost. The internet instantly named it Casper, and honestly, the name fits. [VERIFY]",
+  "narration": "Scientists had never seen anything like it. It was pale, almost see-through, with no fins on its body, and it looked like a soft little ghost. The internet instantly named it Casper, and honestly, the name fits.",
   "needs_verify": true,
   "script_line": 30
  },
@@ -460,7 +460,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "It might even be a species nobody knows about yet, which shows how much is still waiting down there. [VERIFY]",
+  "narration": "It might even be a species nobody knows about yet, which shows how much is still waiting down there.",
   "needs_verify": true,
   "script_line": 31
  },
@@ -475,7 +475,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "And here's the sad twist. Octopuses like this one may lay their eggs on dead sponge stalks that grow on rare deep-sea rocks. Those same rocks hold metals that companies want to mine, so this little guy's home could be at risk. [VERIFY: Purcell et al. 2016, manganese crusts]",
+  "narration": "And here's the sad twist. Octopuses like this one may lay their eggs on dead sponge stalks that grow on rare deep-sea rocks. Those same rocks hold metals that companies want to mine, so this little guy's home could be at risk.",
   "needs_verify": true,
   "script_line": 32
  },
@@ -490,7 +490,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "2. THE GENIUS",
-  "narration": "Number two isn't one creature. It's the octopus brain itself. Octopuses are considered among the most intelligent invertebrates on the planet. [VERIFY]",
+  "narration": "Number two isn't one creature. It's the octopus brain itself. Octopuses are considered among the most intelligent invertebrates on the planet.",
   "needs_verify": true,
   "script_line": 33
  },
@@ -505,7 +505,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "They can solve puzzles, open jars, and recognize individual people. Some escape from aquarium tanks at night and sneak back before morning. Meanwhile, my roommate can't find his keys. [VERIFY: anecdotes]",
+  "narration": "They can solve puzzles, open jars, and recognize individual people. Some escape from aquarium tanks at night and sneak back before morning. Meanwhile, my roommate can't find his keys.",
   "needs_verify": true,
   "script_line": 34
  },
@@ -520,7 +520,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "And they can change the color and texture of their skin in a fraction of a second, even though most octopuses are believed to be colorblind. How they match colors they can't see is still a mystery. [VERIFY: colorblind camouflage]",
+  "narration": "And they can change the color and texture of their skin in a fraction of a second, even though most octopuses are believed to be colorblind. How they match colors they can't see is still a mystery.",
   "needs_verify": true,
   "script_line": 35
  },
@@ -535,7 +535,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "Each sucker can grab, taste, and feel at the same time. An octopus can taste its food just by touching it. Which is why it doesn't need to check the menu. [VERIFY: chemotactile suckers]",
+  "narration": "Each sucker can grab, taste, and feel at the same time. An octopus can taste its food just by touching it. Which is why it doesn't need to check the menu.",
   "needs_verify": true,
   "script_line": 36
  },
@@ -565,7 +565,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "When food shows up, from crabs to fish to squid, the whole neighborhood comes running. A dead fish or a fallen whale can feed deep-sea animals for months, or even years. [VERIFY: food falls]",
+  "narration": "When food shows up, from crabs to fish to squid, the whole neighborhood comes running. A dead fish or a fallen whale can feed deep-sea animals for months, or even years.",
   "needs_verify": true,
   "script_line": 38
  },
@@ -595,7 +595,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "Its arms bend sharply outward, like elbows, and then hang straight down in long, thin threads that can stretch several meters below the body. [VERIFY: elbow arms, length]",
+  "narration": "Its arms bend sharply outward, like elbows, and then hang straight down in long, thin threads that can stretch several meters below the body.",
   "needs_verify": true,
   "script_line": 40
  },
@@ -610,7 +610,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "It has only been seen alive a few dozen times, and almost every sighting came from deep-sea robots. Scientists still don't know exactly how it hunts, how big it really gets, or how it reproduces. [VERIFY: sightings]",
+  "narration": "It has only been seen alive a few dozen times, and almost every sighting came from deep-sea robots. Scientists still don't know exactly how it hunts, how big it really gets, or how it reproduces.",
   "needs_verify": true,
   "script_line": 41
  },
@@ -640,7 +640,7 @@
   "motion": "none",
   "hero": false,
   "overlay_text": "",
-  "narration": "We've mapped more of the surface of the Moon than the deep sea beneath our own oceans. Who knows what else is down there. [VERIFY: common comparison, phrased loosely]",
+  "narration": "We've mapped more of the surface of the Moon than the deep sea beneath our own oceans. Who knows what else is down there.",
   "needs_verify": true,
   "script_line": 43
  },

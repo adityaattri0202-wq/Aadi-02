@@ -1,7 +1,7 @@
 {
   "version": 1,
   "topic": "alien_ocean_v2",
-  "generated_at": "2026-12-01T08:52:39+00:00",
+  "generated_at": "2026-12-01T10:14:00+00:00",
   "dry_run": false,
   "fps": 30,
   "resolution": [
@@ -13,7 +13,7 @@
     "video": "openart",
     "voice": "viewmax"
   },
-  "total_duration_sec": 717.407,
+  "total_duration_sec": 601.602,
   "ready_for_edit": true,
   "counts": {
     "shots": 44,
@@ -167,8 +167,8 @@
       "scene": 2,
       "scene_title": "Cold Open",
       "start_sec": 14.319,
-      "end_sec": 27.097,
-      "duration_sec": 12.778,
+      "end_sec": 24.876,
+      "duration_sec": 10.557,
       "image": {
         "path": "images/s02_01.png",
         "status": "ready"
@@ -177,7 +177,7 @@
       "audio": {
         "path": "voiceover/s02_01.mp3",
         "status": "ready",
-        "duration_sec": 12.278,
+        "duration_sec": 10.057,
         "words": [
           {
             "word": "Real",
@@ -338,24 +338,19 @@
             "word": "planet",
             "start": 8.768,
             "end": 9.353
-          },
-          {
-            "word": "VERIFY",
-            "start": 10.287,
-            "end": 10.84
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "Real talk, if an alien showed up on Earth today, it would probably look a lot like the stuff in this video. The only difference is these came from our own planet. [VERIFY]"
+      "narration": "Real talk, if an alien showed up on Earth today, it would probably look a lot like the stuff in this video. The only difference is these came from our own planet."
     },
     {
       "shot_id": "s03_01",
       "scene": 3,
       "scene_title": "Cold Open",
-      "start_sec": 27.097,
-      "end_sec": 40.815,
+      "start_sec": 24.876,
+      "end_sec": 38.594,
       "duration_sec": 13.718,
       "image": {
         "path": "images/s03_01.png",
@@ -592,8 +587,8 @@
       "shot_id": "s04_01",
       "scene": 4,
       "scene_title": "Cold Open",
-      "start_sec": 40.815,
-      "end_sec": 55.839,
+      "start_sec": 38.594,
+      "end_sec": 53.618,
       "duration_sec": 15.024,
       "image": {
         "path": "images/s04_01.png",
@@ -770,9 +765,9 @@
       "shot_id": "s05_01",
       "scene": 5,
       "scene_title": "Alien Biology",
-      "start_sec": 55.839,
-      "end_sec": 70.994,
-      "duration_sec": 15.155,
+      "start_sec": 53.618,
+      "end_sec": 65.742,
+      "duration_sec": 12.124,
       "image": {
         "path": "images/s05_01.png",
         "status": "ready"
@@ -781,7 +776,7 @@
       "audio": {
         "path": "voiceover/s05_01.mp3",
         "status": "ready",
-        "duration_sec": 14.655,
+        "duration_sec": 11.624,
         "words": [
           {
             "word": "Okay",
@@ -917,35 +912,20 @@
             "word": "body",
             "start": 10.439,
             "end": 10.891
-          },
-          {
-            "word": "VERIFY",
-            "start": 11.812,
-            "end": 12.51
-          },
-          {
-            "word": "three",
-            "start": 12.859,
-            "end": 13.222
-          },
-          {
-            "word": "hearts",
-            "start": 13.222,
-            "end": 13.905
           }
         ]
       },
       "motion": "none",
       "overlay_text": "ALIEN BIOLOGY",
-      "narration": "Okay, let's start with the heart. Octopuses have three of them. Two pump blood through the gills, and one pumps it to the rest of the body. [VERIFY: three hearts]"
+      "narration": "Okay, let's start with the heart. Octopuses have three of them. Two pump blood through the gills, and one pumps it to the rest of the body."
     },
     {
       "shot_id": "s06_01",
       "scene": 6,
       "scene_title": "Alien Biology",
-      "start_sec": 70.994,
-      "end_sec": 90.929,
-      "duration_sec": 19.935,
+      "start_sec": 65.742,
+      "end_sec": 82.333,
+      "duration_sec": 16.591,
       "image": {
         "path": "images/s06_01.png",
         "status": "ready"
@@ -954,7 +934,7 @@
       "audio": {
         "path": "voiceover/s06_01.mp3",
         "status": "ready",
-        "duration_sec": 19.435,
+        "duration_sec": 16.091,
         "words": [
           {
             "word": "And",
@@ -1120,30 +1100,20 @@
             "word": "literally",
             "start": 14.315,
             "end": 14.911
-          },
-          {
-            "word": "VERIFY",
-            "start": 16.64,
-            "end": 17.309
-          },
-          {
-            "word": "hemocyanin",
-            "start": 17.847,
-            "end": 18.69
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "And the blood is blue. Not a vibe, an actual chemistry thing. It uses copper instead of iron to carry oxygen, which works better in cold water with very little oxygen. Chill, literally. [VERIFY: hemocyanin]"
+      "narration": "And the blood is blue. Not a vibe, an actual chemistry thing. It uses copper instead of iron to carry oxygen, which works better in cold water with very little oxygen. Chill, literally."
     },
     {
       "shot_id": "s07_01",
       "scene": 7,
       "scene_title": "Alien Biology",
-      "start_sec": 90.929,
-      "end_sec": 111.491,
-      "duration_sec": 20.562,
+      "start_sec": 82.333,
+      "end_sec": 99.316,
+      "duration_sec": 16.983,
       "image": {
         "path": "images/s07_01.png",
         "status": "ready"
@@ -1152,7 +1122,7 @@
       "audio": {
         "path": "voiceover/s07_01.mp3",
         "status": "ready",
-        "duration_sec": 20.062,
+        "duration_sec": 16.483,
         "words": [
           {
             "word": "Now",
@@ -1338,35 +1308,20 @@
             "word": "thing",
             "start": 15.364,
             "end": 15.763
-          },
-          {
-            "word": "VERIFY",
-            "start": 16.703,
-            "end": 17.285
-          },
-          {
-            "word": "neuron",
-            "start": 17.983,
-            "end": 18.433
-          },
-          {
-            "word": "distribution",
-            "start": 18.433,
-            "end": 19.32
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "Now the brain. Most of an octopus's neurons aren't in its head. They're in its arms. Each arm can taste, touch, and react on its own, so honestly, it's basically eight extra brains doing their own thing. [VERIFY: neuron distribution]"
+      "narration": "Now the brain. Most of an octopus's neurons aren't in its head. They're in its arms. Each arm can taste, touch, and react on its own, so honestly, it's basically eight extra brains doing their own thing."
     },
     {
       "shot_id": "s08_01",
       "scene": 8,
       "scene_title": "Alien Biology",
-      "start_sec": 111.491,
-      "end_sec": 133.255,
-      "duration_sec": 21.764,
+      "start_sec": 99.316,
+      "end_sec": 117.632,
+      "duration_sec": 18.316,
       "image": {
         "path": "images/s08_01.png",
         "status": "ready"
@@ -1375,7 +1330,7 @@
       "audio": {
         "path": "voiceover/s08_01.mp3",
         "status": "ready",
-        "duration_sec": 21.264,
+        "duration_sec": 17.816,
         "words": [
           {
             "word": "And",
@@ -1561,34 +1516,19 @@
             "word": "smooth",
             "start": 16.015,
             "end": 16.582
-          },
-          {
-            "word": "VERIFY",
-            "start": 18.354,
-            "end": 18.994
-          },
-          {
-            "word": "ink",
-            "start": 19.575,
-            "end": 19.822
-          },
-          {
-            "word": "decoy",
-            "start": 19.837,
-            "end": 20.52
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "And when things go bad, many of them can do something most fish can't. They squirt a cloud of ink, a dark decoy, and then they jet away while the predator is still confused. Smooth. Very smooth. [VERIFY: ink decoy]"
+      "narration": "And when things go bad, many of them can do something most fish can't. They squirt a cloud of ink, a dark decoy, and then they jet away while the predator is still confused. Smooth. Very smooth."
     },
     {
       "shot_id": "s09_01",
       "scene": 9,
       "scene_title": "Squid Swarm",
-      "start_sec": 133.255,
-      "end_sec": 144.674,
+      "start_sec": 117.632,
+      "end_sec": 129.051,
       "duration_sec": 11.419,
       "image": {
         "path": "images/s09_01.png",
@@ -1710,8 +1650,8 @@
       "shot_id": "s10_01",
       "scene": 10,
       "scene_title": "Squid Swarm",
-      "start_sec": 144.674,
-      "end_sec": 160.534,
+      "start_sec": 129.051,
+      "end_sec": 144.911,
       "duration_sec": 15.86,
       "image": {
         "path": "images/s10_01.png",
@@ -1903,9 +1843,9 @@
       "shot_id": "s11_01",
       "scene": 11,
       "scene_title": "Squid Swarm",
-      "start_sec": 160.534,
-      "end_sec": 173.338,
-      "duration_sec": 12.804,
+      "start_sec": 144.911,
+      "end_sec": 154.711,
+      "duration_sec": 9.8,
       "image": {
         "path": "images/s11_01.png",
         "status": "ready"
@@ -1914,7 +1854,7 @@
       "audio": {
         "path": "voiceover/s11_01.mp3",
         "status": "ready",
-        "duration_sec": 12.304,
+        "duration_sec": 9.3,
         "words": [
           {
             "word": "Squid",
@@ -2040,35 +1980,20 @@
             "word": "engine",
             "start": 8.18,
             "end": 8.579
-          },
-          {
-            "word": "VERIFY",
-            "start": 9.49,
-            "end": 10.159
-          },
-          {
-            "word": "jet",
-            "start": 10.551,
-            "end": 10.799
-          },
-          {
-            "word": "propulsion",
-            "start": 10.813,
-            "end": 11.569
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "Squid are some of the fastest animals in the sea. They shoot water out of a funnel and blast forward, basically a living jet engine. [VERIFY: jet propulsion]"
+      "narration": "Squid are some of the fastest animals in the sea. They shoot water out of a funnel and blast forward, basically a living jet engine."
     },
     {
       "shot_id": "s12_01",
       "scene": 12,
       "scene_title": "Squid Swarm",
-      "start_sec": 173.338,
-      "end_sec": 192.986,
-      "duration_sec": 19.648,
+      "start_sec": 154.711,
+      "end_sec": 170.022,
+      "duration_sec": 15.311,
       "image": {
         "path": "images/s12_01.png",
         "status": "ready"
@@ -2077,7 +2002,7 @@
       "audio": {
         "path": "voiceover/s12_01.mp3",
         "status": "ready",
-        "duration_sec": 19.148,
+        "duration_sec": 14.811,
         "words": [
           {
             "word": "Some",
@@ -2233,35 +2158,20 @@
             "word": "far",
             "start": 13.503,
             "end": 14.069
-          },
-          {
-            "word": "VERIFY",
-            "start": 15.36,
-            "end": 16.087
-          },
-          {
-            "word": "bioluminescent",
-            "start": 16.669,
-            "end": 17.657
-          },
-          {
-            "word": "signaling",
-            "start": 17.657,
-            "end": 18.398
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "Some deep-sea squid can even flash light across their bodies, sending signals in a place where the only light comes from animals themselves. Honestly, that's the most alien thing so far. [VERIFY: bioluminescent signaling]"
+      "narration": "Some deep-sea squid can even flash light across their bodies, sending signals in a place where the only light comes from animals themselves. Honestly, that's the most alien thing so far."
     },
     {
       "shot_id": "s13_01",
       "scene": 13,
       "scene_title": "Cockatoo Squid",
-      "start_sec": 192.986,
-      "end_sec": 210.91,
-      "duration_sec": 17.924,
+      "start_sec": 170.022,
+      "end_sec": 184.001,
+      "duration_sec": 13.979,
       "image": {
         "path": "images/s13_01.png",
         "status": "ready"
@@ -2270,7 +2180,7 @@
       "audio": {
         "path": "voiceover/s13_01.mp3",
         "status": "ready",
-        "duration_sec": 17.424,
+        "duration_sec": 13.479,
         "words": [
           {
             "word": "Number",
@@ -2401,35 +2311,20 @@
             "word": "see-through",
             "start": 11.835,
             "end": 12.736
-          },
-          {
-            "word": "VERIFY",
-            "start": 14.054,
-            "end": 14.708
-          },
-          {
-            "word": "Cranchiidae",
-            "start": 15.26,
-            "end": 16.001
-          },
-          {
-            "word": "nickname",
-            "start": 16.016,
-            "end": 16.655
           }
         ]
       },
       "motion": "none",
       "overlay_text": "7. COCKATOO SQUID",
-      "narration": "Number seven. The cockatoo squid. It's part of a family of glass squids, and you can kind of see why. The body is almost completely see-through. [VERIFY: Cranchiidae nickname]"
+      "narration": "Number seven. The cockatoo squid. It's part of a family of glass squids, and you can kind of see why. The body is almost completely see-through."
     },
     {
       "shot_id": "s14_01",
       "scene": 14,
       "scene_title": "Cockatoo Squid",
-      "start_sec": 210.91,
-      "end_sec": 228.416,
-      "duration_sec": 17.506,
+      "start_sec": 184.001,
+      "end_sec": 198.085,
+      "duration_sec": 14.084,
       "image": {
         "path": "images/s14_01.png",
         "status": "ready"
@@ -2438,7 +2333,7 @@
       "audio": {
         "path": "voiceover/s14_01.mp3",
         "status": "ready",
-        "duration_sec": 17.006,
+        "duration_sec": 13.584,
         "words": [
           {
             "word": "Now",
@@ -2594,29 +2489,19 @@
             "word": "below",
             "start": 12.373,
             "end": 12.865
-          },
-          {
-            "word": "VERIFY",
-            "start": 13.78,
-            "end": 14.551
-          },
-          {
-            "word": "counter-illumination",
-            "start": 15.074,
-            "end": 16.28
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "Now look at those eyes. They sit on top like a pair of headlights. Under them are little lights that glow downward, which hides the squid's shadow from anything hunting below. [VERIFY: counter-illumination]"
+      "narration": "Now look at those eyes. They sit on top like a pair of headlights. Under them are little lights that glow downward, which hides the squid's shadow from anything hunting below."
     },
     {
       "shot_id": "s15_01",
       "scene": 15,
       "scene_title": "Cockatoo Squid",
-      "start_sec": 228.416,
-      "end_sec": 240.227,
+      "start_sec": 198.085,
+      "end_sec": 209.896,
       "duration_sec": 11.811,
       "image": {
         "path": "images/s15_01.png",
@@ -2803,9 +2688,9 @@
       "shot_id": "s16_01",
       "scene": 16,
       "scene_title": "Cockatoo Squid",
-      "start_sec": 240.227,
-      "end_sec": 259.796,
-      "duration_sec": 19.569,
+      "start_sec": 209.896,
+      "end_sec": 225.86,
+      "duration_sec": 15.964,
       "image": {
         "path": "images/s16_01.png",
         "status": "ready"
@@ -2814,7 +2699,7 @@
       "audio": {
         "path": "voiceover/s16_01.mp3",
         "status": "ready",
-        "duration_sec": 19.069,
+        "duration_sec": 15.464,
         "words": [
           {
             "word": "Many",
@@ -3005,34 +2890,19 @@
             "word": "smart",
             "start": 13.935,
             "end": 14.546
-          },
-          {
-            "word": "VERIFY",
-            "start": 15.998,
-            "end": 16.609
-          },
-          {
-            "word": "ammonium",
-            "start": 17.001,
-            "end": 17.539
-          },
-          {
-            "word": "buoyancy",
-            "start": 17.539,
-            "end": 18.339
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "Many glass squid also fill a big chamber in their bodies with a lighter liquid, rich in ammonia. It works like a built-in float, so they can hang in the water without swimming at all. Lazy, but smart. [VERIFY: ammonium buoyancy]"
+      "narration": "Many glass squid also fill a big chamber in their bodies with a lighter liquid, rich in ammonia. It works like a built-in float, so they can hang in the water without swimming at all. Lazy, but smart."
     },
     {
       "shot_id": "s17_01",
       "scene": 17,
       "scene_title": "Whiplash Squid",
-      "start_sec": 259.796,
-      "end_sec": 273.749,
+      "start_sec": 225.86,
+      "end_sec": 239.813,
       "duration_sec": 13.953,
       "image": {
         "path": "images/s17_01.png",
@@ -3164,9 +3034,9 @@
       "shot_id": "s18_01",
       "scene": 18,
       "scene_title": "Whiplash Squid",
-      "start_sec": 273.749,
-      "end_sec": 293.188,
-      "duration_sec": 19.439,
+      "start_sec": 239.813,
+      "end_sec": 255.203,
+      "duration_sec": 15.39,
       "image": {
         "path": "images/s18_01.png",
         "status": "ready"
@@ -3175,7 +3045,7 @@
       "audio": {
         "path": "voiceover/s18_01.mp3",
         "status": "ready",
-        "duration_sec": 18.939,
+        "duration_sec": 14.89,
         "words": [
           {
             "word": "Scientists",
@@ -3336,35 +3206,20 @@
             "word": "version",
             "start": 13.674,
             "end": 14.139
-          },
-          {
-            "word": "VERIFY",
-            "start": 15.436,
-            "end": 16.12
-          },
-          {
-            "word": "feeding",
-            "start": 16.701,
-            "end": 17.05
-          },
-          {
-            "word": "hypothesis",
-            "start": 17.05,
-            "end": 18.198
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "Scientists think it hangs in the water and lets those sticky tentacles dangle below, like fishing lines. Then it just waits for something small to bump into them. Patience, the squid version. [VERIFY: feeding hypothesis]"
+      "narration": "Scientists think it hangs in the water and lets those sticky tentacles dangle below, like fishing lines. Then it just waits for something small to bump into them. Patience, the squid version."
     },
     {
       "shot_id": "s19_01",
       "scene": 19,
       "scene_title": "Whiplash Squid",
-      "start_sec": 293.188,
-      "end_sec": 312.183,
-      "duration_sec": 18.995,
+      "start_sec": 255.203,
+      "end_sec": 270.384,
+      "duration_sec": 15.181,
       "image": {
         "path": "images/s19_01.png",
         "status": "ready"
@@ -3373,7 +3228,7 @@
       "audio": {
         "path": "voiceover/s19_01.mp3",
         "status": "ready",
-        "duration_sec": 18.495,
+        "duration_sec": 14.681,
         "words": [
           {
             "word": "And",
@@ -3529,35 +3384,20 @@
             "word": "shadow",
             "start": 13.281,
             "end": 13.946
-          },
-          {
-            "word": "VERIFY",
-            "start": 14.87,
-            "end": 15.554
-          },
-          {
-            "word": "red",
-            "start": 16.208,
-            "end": 16.658
-          },
-          {
-            "word": "invisibility",
-            "start": 16.775,
-            "end": 17.763
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "And notice the color. Deep red is almost invisible down here, because red light from the surface never reaches this deep. To a predator, a red squid is basically a shadow. [VERIFY: red invisibility]"
+      "narration": "And notice the color. Deep red is almost invisible down here, because red light from the surface never reaches this deep. To a predator, a red squid is basically a shadow."
     },
     {
       "shot_id": "s20_01",
       "scene": 20,
       "scene_title": "Whiplash Squid",
-      "start_sec": 312.183,
-      "end_sec": 324.647,
-      "duration_sec": 12.464,
+      "start_sec": 270.384,
+      "end_sec": 280.288,
+      "duration_sec": 9.904,
       "image": {
         "path": "images/s20_01.png",
         "status": "ready"
@@ -3566,7 +3406,7 @@
       "audio": {
         "path": "voiceover/s20_01.mp3",
         "status": "ready",
-        "duration_sec": 11.964,
+        "duration_sec": 9.404,
         "words": [
           {
             "word": "Most",
@@ -3687,24 +3527,19 @@
             "word": "alive",
             "start": 8.125,
             "end": 8.649
-          },
-          {
-            "word": "VERIFY",
-            "start": 9.966,
-            "end": 10.518
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "Most of what we know about these guys comes from just a handful of encounters with deep-sea robots. So yeah, they're rarely seen alive. [VERIFY]"
+      "narration": "Most of what we know about these guys comes from just a handful of encounters with deep-sea robots. So yeah, they're rarely seen alive."
     },
     {
       "shot_id": "s21_01",
       "scene": 21,
       "scene_title": "Super Mom",
-      "start_sec": 324.647,
-      "end_sec": 337.189,
+      "start_sec": 280.288,
+      "end_sec": 292.83,
       "duration_sec": 12.542,
       "image": {
         "path": "images/s21_01.png",
@@ -3841,9 +3676,9 @@
       "shot_id": "s22_01",
       "scene": 22,
       "scene_title": "Super Mom",
-      "start_sec": 337.189,
-      "end_sec": 363.472,
-      "duration_sec": 26.283,
+      "start_sec": 292.83,
+      "end_sec": 311.772,
+      "duration_sec": 18.942,
       "image": {
         "path": "images/s22_01.png",
         "status": "ready"
@@ -3852,7 +3687,7 @@
       "audio": {
         "path": "voiceover/s22_01.mp3",
         "status": "ready",
-        "duration_sec": 25.783,
+        "duration_sec": 18.442,
         "words": [
           {
             "word": "Scientists",
@@ -4063,50 +3898,20 @@
             "word": "membership",
             "start": 17.031,
             "end": 17.67
-          },
-          {
-            "word": "VERIFY",
-            "start": 19.007,
-            "end": 19.72
-          },
-          {
-            "word": "Graneledone",
-            "start": 20.069,
-            "end": 20.97
-          },
-          {
-            "word": "53",
-            "start": 21.13,
-            "end": 21.929
-          },
-          {
-            "word": "months",
-            "start": 21.929,
-            "end": 22.641
-          },
-          {
-            "word": "MBARI",
-            "start": 22.888,
-            "end": 23.412
-          },
-          {
-            "word": "2014",
-            "start": 23.426,
-            "end": 25.054
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "Scientists once watched a deep-sea octopus guard her eggs on a rocky ledge for four and a half years. That's the longest brooding period ever recorded for any animal. Four and a half years. I can't even commit to a gym membership. [VERIFY: Graneledone 53 months, MBARI 2014]"
+      "narration": "Scientists once watched a deep-sea octopus guard her eggs on a rocky ledge for four and a half years. That's the longest brooding period ever recorded for any animal. Four and a half years. I can't even commit to a gym membership."
     },
     {
       "shot_id": "s23_01",
       "scene": 23,
       "scene_title": "Super Mom",
-      "start_sec": 363.472,
-      "end_sec": 380.09,
-      "duration_sec": 16.618,
+      "start_sec": 311.772,
+      "end_sec": 326.169,
+      "duration_sec": 14.397,
       "image": {
         "path": "images/s23_01.png",
         "status": "ready"
@@ -4115,7 +3920,7 @@
       "audio": {
         "path": "voiceover/s23_01.mp3",
         "status": "ready",
-        "duration_sec": 16.118,
+        "duration_sec": 13.897,
         "words": [
           {
             "word": "The",
@@ -4281,25 +4086,20 @@
             "word": "end",
             "start": 12.816,
             "end": 13.175
-          },
-          {
-            "word": "VERIFY",
-            "start": 14.117,
-            "end": 14.67
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "The whole time, she never left, and she was never seen eating. She just cleaned and protected the eggs until they hatched. Then, like most octopus moms, her story came to an end. [VERIFY]"
+      "narration": "The whole time, she never left, and she was never seen eating. She just cleaned and protected the eggs until they hatched. Then, like most octopus moms, her story came to an end."
     },
     {
       "shot_id": "s24_01",
       "scene": 24,
       "scene_title": "Super Mom",
-      "start_sec": 380.09,
-      "end_sec": 398.327,
-      "duration_sec": 18.237,
+      "start_sec": 326.169,
+      "end_sec": 338.868,
+      "duration_sec": 12.699,
       "image": {
         "path": "images/s24_01.png",
         "status": "ready"
@@ -4308,7 +4108,7 @@
       "audio": {
         "path": "voiceover/s24_01.mp3",
         "status": "ready",
-        "duration_sec": 17.737,
+        "duration_sec": 12.199,
         "words": [
           {
             "word": "Scientists",
@@ -4459,50 +4259,20 @@
             "word": "own",
             "start": 11.19,
             "end": 11.483
-          },
-          {
-            "word": "VERIFY",
-            "start": 12.406,
-            "end": 13.044
-          },
-          {
-            "word": "cold",
-            "start": 13.709,
-            "end": 14.082
-          },
-          {
-            "word": "slows",
-            "start": 14.082,
-            "end": 14.6
-          },
-          {
-            "word": "development",
-            "start": 14.614,
-            "end": 15.212
-          },
-          {
-            "word": "large",
-            "start": 15.717,
-            "end": 16.196
-          },
-          {
-            "word": "hatchlings",
-            "start": 16.196,
-            "end": 17.021
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "Scientists think the cold slows everything down, including the babies' growth. And that long wait pays off, because the young come out big and ready to survive on their own. [VERIFY: cold slows development, large hatchlings]"
+      "narration": "Scientists think the cold slows everything down, including the babies' growth. And that long wait pays off, because the young come out big and ready to survive on their own."
     },
     {
       "shot_id": "s25_01",
       "scene": 25,
       "scene_title": "Dumbo Octopus",
-      "start_sec": 398.327,
-      "end_sec": 418.471,
-      "duration_sec": 20.144,
+      "start_sec": 338.868,
+      "end_sec": 356.426,
+      "duration_sec": 17.558,
       "image": {
         "path": "images/s25_01.png",
         "status": "ready"
@@ -4511,7 +4281,7 @@
       "audio": {
         "path": "voiceover/s25_01.mp3",
         "status": "ready",
-        "duration_sec": 19.644,
+        "duration_sec": 17.058,
         "words": [
           {
             "word": "Number",
@@ -4652,25 +4422,20 @@
             "word": "adorable",
             "start": 15.635,
             "end": 16.333
-          },
-          {
-            "word": "VERIFY",
-            "start": 17.633,
-            "end": 18.186
           }
         ]
       },
       "motion": "none",
       "overlay_text": "4. DUMBO OCTOPUS",
-      "narration": "Number four. The dumbo octopus. Those flapping ear-like fins are how it swims. It gently rows through the water like a tiny ghost with wings. Honestly, it's adorable. [VERIFY]"
+      "narration": "Number four. The dumbo octopus. Those flapping ear-like fins are how it swims. It gently rows through the water like a tiny ghost with wings. Honestly, it's adorable."
     },
     {
       "shot_id": "s26_01",
       "scene": 26,
       "scene_title": "Dumbo Octopus",
-      "start_sec": 418.471,
-      "end_sec": 433.704,
-      "duration_sec": 15.233,
+      "start_sec": 356.426,
+      "end_sec": 368.759,
+      "duration_sec": 12.333,
       "image": {
         "path": "images/s26_01.png",
         "status": "ready"
@@ -4679,7 +4444,7 @@
       "audio": {
         "path": "voiceover/s26_01.mp3",
         "status": "ready",
-        "duration_sec": 14.733,
+        "duration_sec": 11.833,
         "words": [
           {
             "word": "Dumbos",
@@ -4820,35 +4585,20 @@
             "word": "surface",
             "start": 10.432,
             "end": 11.124
-          },
-          {
-            "word": "VERIFY",
-            "start": 12.034,
-            "end": 12.659
-          },
-          {
-            "word": "depth",
-            "start": 13.066,
-            "end": 13.401
-          },
-          {
-            "word": "record",
-            "start": 13.531,
-            "end": 13.997
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "Dumbos live deeper than almost any other octopus, and some have been spotted nearly seven thousand meters down. That's almost four and a half miles under the surface. [VERIFY: depth record]"
+      "narration": "Dumbos live deeper than almost any other octopus, and some have been spotted nearly seven thousand meters down. That's almost four and a half miles under the surface."
     },
     {
       "shot_id": "s27_01",
       "scene": 27,
       "scene_title": "Dumbo Octopus",
-      "start_sec": 433.704,
-      "end_sec": 450.661,
-      "duration_sec": 16.957,
+      "start_sec": 368.759,
+      "end_sec": 383.156,
+      "duration_sec": 14.397,
       "image": {
         "path": "images/s27_01.png",
         "status": "ready"
@@ -4857,7 +4607,7 @@
       "audio": {
         "path": "voiceover/s27_01.mp3",
         "status": "ready",
-        "duration_sec": 16.457,
+        "duration_sec": 13.897,
         "words": [
           {
             "word": "Their",
@@ -5018,30 +4768,20 @@
             "word": "real",
             "start": 12.715,
             "end": 13.194
-          },
-          {
-            "word": "VERIFY",
-            "start": 14.098,
-            "end": 14.767
-          },
-          {
-            "word": "cirri",
-            "start": 15.145,
-            "end": 15.712
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "Their arms are lined with tiny finger-like hairs called cirri, and webbing between the arms turns the body into an umbrella. Some of their relatives look so strange, they barely seem real. [VERIFY: cirri]"
+      "narration": "Their arms are lined with tiny finger-like hairs called cirri, and webbing between the arms turns the body into an umbrella. Some of their relatives look so strange, they barely seem real."
     },
     {
       "shot_id": "s28_01",
       "scene": 28,
       "scene_title": "Dumbo Octopus",
-      "start_sec": 450.661,
-      "end_sec": 467.853,
-      "duration_sec": 17.192,
+      "start_sec": 383.156,
+      "end_sec": 397.553,
+      "duration_sec": 14.397,
       "image": {
         "path": "images/s28_01.png",
         "status": "ready"
@@ -5050,7 +4790,7 @@
       "audio": {
         "path": "voiceover/s28_01.mp3",
         "status": "ready",
-        "duration_sec": 16.692,
+        "duration_sec": 13.897,
         "words": [
           {
             "word": "And",
@@ -5206,40 +4946,20 @@
             "word": "cloud",
             "start": 12.635,
             "end": 13.194
-          },
-          {
-            "word": "VERIFY",
-            "start": 14.073,
-            "end": 14.466
-          },
-          {
-            "word": "no",
-            "start": 14.858,
-            "end": 15.091
-          },
-          {
-            "word": "ink",
-            "start": 15.091,
-            "end": 15.396
-          },
-          {
-            "word": "sac",
-            "start": 15.396,
-            "end": 15.948
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "And here's the weird part. Unlike most octopuses, dumbos don't have ink sacs. Down where they live, there's almost nothing to hide from, so there's no point in an ink cloud. [VERIFY: no ink sac]"
+      "narration": "And here's the weird part. Unlike most octopuses, dumbos don't have ink sacs. Down where they live, there's almost nothing to hide from, so there's no point in an ink cloud."
     },
     {
       "shot_id": "s29_01",
       "scene": 29,
       "scene_title": "Casper",
-      "start_sec": 467.853,
-      "end_sec": 490.348,
-      "duration_sec": 22.495,
+      "start_sec": 397.553,
+      "end_sec": 414.693,
+      "duration_sec": 17.14,
       "image": {
         "path": "images/s29_01.png",
         "status": "ready"
@@ -5248,7 +4968,7 @@
       "audio": {
         "path": "voiceover/s29_01.mp3",
         "status": "ready",
-        "duration_sec": 21.995,
+        "duration_sec": 16.64,
         "words": [
           {
             "word": "Number",
@@ -5399,45 +5119,20 @@
             "word": "down",
             "start": 15.529,
             "end": 15.902
-          },
-          {
-            "word": "VERIFY",
-            "start": 16.828,
-            "end": 17.584
-          },
-          {
-            "word": "2016",
-            "start": 17.991,
-            "end": 19.401
-          },
-          {
-            "word": "Necker",
-            "start": 19.721,
-            "end": 20.171
-          },
-          {
-            "word": "Ridge",
-            "start": 20.186,
-            "end": 20.68
-          },
-          {
-            "word": "depth",
-            "start": 20.753,
-            "end": 21.247
           }
         ]
       },
       "motion": "none",
       "overlay_text": "3. CASPER THE GHOST OCTOPUS",
-      "narration": "Number three. Casper, the ghost octopus. In 2016, a NOAA robot exploring the deep sea near Hawaii spotted this little guy sitting on a rock more than four thousand meters down. [VERIFY: 2016, Necker Ridge, depth]"
+      "narration": "Number three. Casper, the ghost octopus. In 2016, a NOAA robot exploring the deep sea near Hawaii spotted this little guy sitting on a rock more than four thousand meters down."
     },
     {
       "shot_id": "s30_01",
       "scene": 30,
       "scene_title": "Casper",
-      "start_sec": 490.348,
-      "end_sec": 510.806,
-      "duration_sec": 20.458,
+      "start_sec": 414.693,
+      "end_sec": 432.93,
+      "duration_sec": 18.237,
       "image": {
         "path": "images/s30_01.png",
         "status": "ready"
@@ -5446,7 +5141,7 @@
       "audio": {
         "path": "voiceover/s30_01.mp3",
         "status": "ready",
-        "duration_sec": 19.958,
+        "duration_sec": 17.737,
         "words": [
           {
             "word": "Scientists",
@@ -5632,25 +5327,20 @@
             "word": "fits",
             "start": 16.206,
             "end": 17.017
-          },
-          {
-            "word": "VERIFY",
-            "start": 17.971,
-            "end": 18.524
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "Scientists had never seen anything like it. It was pale, almost see-through, with no fins on its body, and it looked like a soft little ghost. The internet instantly named it Casper, and honestly, the name fits. [VERIFY]"
+      "narration": "Scientists had never seen anything like it. It was pale, almost see-through, with no fins on its body, and it looked like a soft little ghost. The internet instantly named it Casper, and honestly, the name fits."
     },
     {
       "shot_id": "s31_01",
       "scene": 31,
       "scene_title": "Casper",
-      "start_sec": 510.806,
-      "end_sec": 519.822,
-      "duration_sec": 9.016,
+      "start_sec": 432.93,
+      "end_sec": 439.699,
+      "duration_sec": 6.769,
       "image": {
         "path": "images/s31_01.png",
         "status": "ready"
@@ -5659,7 +5349,7 @@
       "audio": {
         "path": "voiceover/s31_01.mp3",
         "status": "ready",
-        "duration_sec": 8.516,
+        "duration_sec": 6.269,
         "words": [
           {
             "word": "It",
@@ -5755,25 +5445,20 @@
             "word": "there",
             "start": 5.199,
             "end": 5.558
-          },
-          {
-            "word": "VERIFY",
-            "start": 6.505,
-            "end": 7.058
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "It might even be a species nobody knows about yet, which shows how much is still waiting down there. [VERIFY]"
+      "narration": "It might even be a species nobody knows about yet, which shows how much is still waiting down there."
     },
     {
       "shot_id": "s32_01",
       "scene": 32,
       "scene_title": "Casper",
-      "start_sec": 519.822,
-      "end_sec": 544.198,
-      "duration_sec": 24.376,
+      "start_sec": 439.699,
+      "end_sec": 456.735,
+      "duration_sec": 17.036,
       "image": {
         "path": "images/s32_01.png",
         "status": "ready"
@@ -5782,7 +5467,7 @@
       "audio": {
         "path": "voiceover/s32_01.mp3",
         "status": "ready",
-        "duration_sec": 23.876,
+        "duration_sec": 16.536,
         "words": [
           {
             "word": "And",
@@ -5993,55 +5678,20 @@
             "word": "risk",
             "start": 15.353,
             "end": 15.805
-          },
-          {
-            "word": "VERIFY",
-            "start": 16.893,
-            "end": 17.125
-          },
-          {
-            "word": "Purcell",
-            "start": 17.707,
-            "end": 18.23
-          },
-          {
-            "word": "et",
-            "start": 18.245,
-            "end": 18.375
-          },
-          {
-            "word": "al",
-            "start": 18.375,
-            "end": 18.739
-          },
-          {
-            "word": "2016",
-            "start": 19.952,
-            "end": 21.449
-          },
-          {
-            "word": "manganese",
-            "start": 21.755,
-            "end": 22.351
-          },
-          {
-            "word": "crusts",
-            "start": 22.351,
-            "end": 23.135
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "And here's the sad twist. Octopuses like this one may lay their eggs on dead sponge stalks that grow on rare deep-sea rocks. Those same rocks hold metals that companies want to mine, so this little guy's home could be at risk. [VERIFY: Purcell et al. 2016, manganese crusts]"
+      "narration": "And here's the sad twist. Octopuses like this one may lay their eggs on dead sponge stalks that grow on rare deep-sea rocks. Those same rocks hold metals that companies want to mine, so this little guy's home could be at risk."
     },
     {
       "shot_id": "s33_01",
       "scene": 33,
       "scene_title": "Octopus Genius",
-      "start_sec": 544.198,
-      "end_sec": 559.013,
-      "duration_sec": 14.815,
+      "start_sec": 456.735,
+      "end_sec": 469.33,
+      "duration_sec": 12.595,
       "image": {
         "path": "images/s33_01.png",
         "status": "ready"
@@ -6050,7 +5700,7 @@
       "audio": {
         "path": "voiceover/s33_01.mp3",
         "status": "ready",
-        "duration_sec": 14.315,
+        "duration_sec": 12.095,
         "words": [
           {
             "word": "Number",
@@ -6156,25 +5806,20 @@
             "word": "planet",
             "start": 10.845,
             "end": 11.39
-          },
-          {
-            "word": "VERIFY",
-            "start": 12.321,
-            "end": 12.874
           }
         ]
       },
       "motion": "none",
       "overlay_text": "2. THE GENIUS",
-      "narration": "Number two isn't one creature. It's the octopus brain itself. Octopuses are considered among the most intelligent invertebrates on the planet. [VERIFY]"
+      "narration": "Number two isn't one creature. It's the octopus brain itself. Octopuses are considered among the most intelligent invertebrates on the planet."
     },
     {
       "shot_id": "s34_01",
       "scene": 34,
       "scene_title": "Octopus Genius",
-      "start_sec": 559.013,
-      "end_sec": 577.694,
-      "duration_sec": 18.681,
+      "start_sec": 469.33,
+      "end_sec": 484.746,
+      "duration_sec": 15.416,
       "image": {
         "path": "images/s34_01.png",
         "status": "ready"
@@ -6183,7 +5828,7 @@
       "audio": {
         "path": "voiceover/s34_01.mp3",
         "status": "ready",
-        "duration_sec": 18.181,
+        "duration_sec": 14.916,
         "words": [
           {
             "word": "They",
@@ -6329,30 +5974,20 @@
             "word": "keys",
             "start": 13.561,
             "end": 14.186
-          },
-          {
-            "word": "VERIFY",
-            "start": 15.47,
-            "end": 16.168
-          },
-          {
-            "word": "anecdotes",
-            "start": 16.473,
-            "end": 17.447
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "They can solve puzzles, open jars, and recognize individual people. Some escape from aquarium tanks at night and sneak back before morning. Meanwhile, my roommate can't find his keys. [VERIFY: anecdotes]"
+      "narration": "They can solve puzzles, open jars, and recognize individual people. Some escape from aquarium tanks at night and sneak back before morning. Meanwhile, my roommate can't find his keys."
     },
     {
       "shot_id": "s35_01",
       "scene": 35,
       "scene_title": "Octopus Genius",
-      "start_sec": 577.694,
-      "end_sec": 594.86,
-      "duration_sec": 17.166,
+      "start_sec": 484.746,
+      "end_sec": 498.386,
+      "duration_sec": 13.64,
       "image": {
         "path": "images/s35_01.png",
         "status": "ready"
@@ -6361,7 +5996,7 @@
       "audio": {
         "path": "voiceover/s35_01.mp3",
         "status": "ready",
-        "duration_sec": 16.666,
+        "duration_sec": 13.14,
         "words": [
           {
             "word": "And",
@@ -6547,35 +6182,20 @@
             "word": "mystery",
             "start": 11.82,
             "end": 12.431
-          },
-          {
-            "word": "VERIFY",
-            "start": 13.33,
-            "end": 14.014
-          },
-          {
-            "word": "colorblind",
-            "start": 14.348,
-            "end": 15.089
-          },
-          {
-            "word": "camouflage",
-            "start": 15.089,
-            "end": 15.918
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "And they can change the color and texture of their skin in a fraction of a second, even though most octopuses are believed to be colorblind. How they match colors they can't see is still a mystery. [VERIFY: colorblind camouflage]"
+      "narration": "And they can change the color and texture of their skin in a fraction of a second, even though most octopuses are believed to be colorblind. How they match colors they can't see is still a mystery."
     },
     {
       "shot_id": "s36_01",
       "scene": 36,
       "scene_title": "Octopus Genius",
-      "start_sec": 594.86,
-      "end_sec": 611.138,
-      "duration_sec": 16.278,
+      "start_sec": 498.386,
+      "end_sec": 510.223,
+      "duration_sec": 11.837,
       "image": {
         "path": "images/s36_01.png",
         "status": "ready"
@@ -6584,7 +6204,7 @@
       "audio": {
         "path": "voiceover/s36_01.mp3",
         "status": "ready",
-        "duration_sec": 15.778,
+        "duration_sec": 11.337,
         "words": [
           {
             "word": "Each",
@@ -6740,34 +6360,19 @@
             "word": "menu",
             "start": 10.165,
             "end": 10.601
-          },
-          {
-            "word": "VERIFY",
-            "start": 11.923,
-            "end": 12.621
-          },
-          {
-            "word": "chemotactile",
-            "start": 13.203,
-            "end": 14.147
-          },
-          {
-            "word": "suckers",
-            "start": 14.162,
-            "end": 15.019
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "Each sucker can grab, taste, and feel at the same time. An octopus can taste its food just by touching it. Which is why it doesn't need to check the menu. [VERIFY: chemotactile suckers]"
+      "narration": "Each sucker can grab, taste, and feel at the same time. An octopus can taste its food just by touching it. Which is why it doesn't need to check the menu."
     },
     {
       "shot_id": "s37_01",
       "scene": 37,
       "scene_title": "The Hunter",
-      "start_sec": 611.138,
-      "end_sec": 619.893,
+      "start_sec": 510.223,
+      "end_sec": 518.978,
       "duration_sec": 8.755,
       "image": {
         "path": "images/s37_01.png",
@@ -6884,9 +6489,9 @@
       "shot_id": "s38_01",
       "scene": 38,
       "scene_title": "The Hunter",
-      "start_sec": 619.893,
-      "end_sec": 636.093,
-      "duration_sec": 16.2,
+      "start_sec": 518.978,
+      "end_sec": 532.252,
+      "duration_sec": 13.274,
       "image": {
         "path": "images/s38_01.png",
         "status": "ready"
@@ -6895,7 +6500,7 @@
       "audio": {
         "path": "voiceover/s38_01.mp3",
         "status": "ready",
-        "duration_sec": 15.7,
+        "duration_sec": 12.774,
         "words": [
           {
             "word": "When",
@@ -7051,34 +6656,19 @@
             "word": "years",
             "start": 11.455,
             "end": 12.054
-          },
-          {
-            "word": "VERIFY",
-            "start": 12.999,
-            "end": 13.552
-          },
-          {
-            "word": "food",
-            "start": 13.944,
-            "end": 14.337
-          },
-          {
-            "word": "falls",
-            "start": 14.337,
-            "end": 14.947
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "When food shows up, from crabs to fish to squid, the whole neighborhood comes running. A dead fish or a fallen whale can feed deep-sea animals for months, or even years. [VERIFY: food falls]"
+      "narration": "When food shows up, from crabs to fish to squid, the whole neighborhood comes running. A dead fish or a fallen whale can feed deep-sea animals for months, or even years."
     },
     {
       "shot_id": "s39_01",
       "scene": 39,
       "scene_title": "Bigfin Squid",
-      "start_sec": 636.093,
-      "end_sec": 648.844,
+      "start_sec": 532.252,
+      "end_sec": 545.003,
       "duration_sec": 12.751,
       "image": {
         "path": "images/s39_01.png",
@@ -7230,9 +6820,9 @@
       "shot_id": "s40_01",
       "scene": 40,
       "scene_title": "Bigfin Squid",
-      "start_sec": 648.844,
-      "end_sec": 663.267,
-      "duration_sec": 14.423,
+      "start_sec": 545.003,
+      "end_sec": 555.821,
+      "duration_sec": 10.818,
       "image": {
         "path": "images/s40_01.png",
         "status": "ready"
@@ -7241,7 +6831,7 @@
       "audio": {
         "path": "voiceover/s40_01.mp3",
         "status": "ready",
-        "duration_sec": 13.923,
+        "duration_sec": 10.318,
         "words": [
           {
             "word": "Its",
@@ -7362,40 +6952,20 @@
             "word": "body",
             "start": 9.162,
             "end": 9.588
-          },
-          {
-            "word": "VERIFY",
-            "start": 10.537,
-            "end": 11.148
-          },
-          {
-            "word": "elbow",
-            "start": 11.686,
-            "end": 12.122
-          },
-          {
-            "word": "arms",
-            "start": 12.122,
-            "end": 12.674
-          },
-          {
-            "word": "length",
-            "start": 12.689,
-            "end": 13.197
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "Its arms bend sharply outward, like elbows, and then hang straight down in long, thin threads that can stretch several meters below the body. [VERIFY: elbow arms, length]"
+      "narration": "Its arms bend sharply outward, like elbows, and then hang straight down in long, thin threads that can stretch several meters below the body."
     },
     {
       "shot_id": "s41_01",
       "scene": 41,
       "scene_title": "Bigfin Squid",
-      "start_sec": 663.267,
-      "end_sec": 682.418,
-      "duration_sec": 19.151,
+      "start_sec": 555.821,
+      "end_sec": 572.099,
+      "duration_sec": 16.278,
       "image": {
         "path": "images/s41_01.png",
         "status": "ready"
@@ -7404,7 +6974,7 @@
       "audio": {
         "path": "voiceover/s41_01.mp3",
         "status": "ready",
-        "duration_sec": 18.651,
+        "duration_sec": 15.778,
         "words": [
           {
             "word": "It",
@@ -7580,29 +7150,19 @@
             "word": "reproduces",
             "start": 14.199,
             "end": 15.077
-          },
-          {
-            "word": "VERIFY",
-            "start": 15.999,
-            "end": 16.683
-          },
-          {
-            "word": "sightings",
-            "start": 17.046,
-            "end": 17.918
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "It has only been seen alive a few dozen times, and almost every sighting came from deep-sea robots. Scientists still don't know exactly how it hunts, how big it really gets, or how it reproduces. [VERIFY: sightings]"
+      "narration": "It has only been seen alive a few dozen times, and almost every sighting came from deep-sea robots. Scientists still don't know exactly how it hunts, how big it really gets, or how it reproduces."
     },
     {
       "shot_id": "s42_01",
       "scene": 42,
       "scene_title": "Bigfin Squid",
-      "start_sec": 682.418,
-      "end_sec": 693.445,
+      "start_sec": 572.099,
+      "end_sec": 583.126,
       "duration_sec": 11.027,
       "image": {
         "path": "images/s42_01.png",
@@ -7754,9 +7314,9 @@
       "shot_id": "s43_01",
       "scene": 43,
       "scene_title": "Outro",
-      "start_sec": 693.445,
-      "end_sec": 708.182,
-      "duration_sec": 14.737,
+      "start_sec": 583.126,
+      "end_sec": 592.377,
+      "duration_sec": 9.251,
       "image": {
         "path": "images/s43_01.png",
         "status": "ready"
@@ -7765,7 +7325,7 @@
       "audio": {
         "path": "voiceover/s43_01.mp3",
         "status": "ready",
-        "duration_sec": 14.237,
+        "duration_sec": 8.751,
         "words": [
           {
             "word": "We've",
@@ -7886,44 +7446,19 @@
             "word": "there",
             "start": 7.62,
             "end": 7.998
-          },
-          {
-            "word": "VERIFY",
-            "start": 9.288,
-            "end": 9.972
-          },
-          {
-            "word": "common",
-            "start": 10.524,
-            "end": 10.945
-          },
-          {
-            "word": "comparison",
-            "start": 10.945,
-            "end": 11.745
-          },
-          {
-            "word": "phrased",
-            "start": 12.021,
-            "end": 12.69
-          },
-          {
-            "word": "loosely",
-            "start": 12.704,
-            "end": 13.504
           }
         ]
       },
       "motion": "none",
       "overlay_text": "",
-      "narration": "We've mapped more of the surface of the Moon than the deep sea beneath our own oceans. Who knows what else is down there. [VERIFY: common comparison, phrased loosely]"
+      "narration": "We've mapped more of the surface of the Moon than the deep sea beneath our own oceans. Who knows what else is down there."
     },
     {
       "shot_id": "s44_01",
       "scene": 44,
       "scene_title": "Outro",
-      "start_sec": 708.182,
-      "end_sec": 717.407,
+      "start_sec": 592.377,
+      "end_sec": 601.602,
       "duration_sec": 9.225,
       "image": {
         "path": "images/s44_01.png",

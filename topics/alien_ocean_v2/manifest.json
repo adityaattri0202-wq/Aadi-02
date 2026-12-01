@@ -1,7 +1,7 @@
 {
   "version": 1,
   "topic": "alien_ocean_v2",
-  "generated_at": "2026-12-01T08:51:59+00:00",
+  "generated_at": "2026-12-01T08:52:39+00:00",
   "dry_run": false,
   "fps": 30,
   "resolution": [
@@ -14,10 +14,10 @@
     "voice": "viewmax"
   },
   "total_duration_sec": 717.407,
-  "ready_for_edit": false,
+  "ready_for_edit": true,
   "counts": {
     "shots": 44,
-    "images_ready": 8,
+    "images_ready": 44,
     "clips_planned": 0,
     "clips_ready": 0,
     "audio_segments": 44,
@@ -1592,7 +1592,7 @@
       "duration_sec": 11.419,
       "image": {
         "path": "images/s09_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -1715,7 +1715,7 @@
       "duration_sec": 15.86,
       "image": {
         "path": "images/s10_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -1908,7 +1908,7 @@
       "duration_sec": 12.804,
       "image": {
         "path": "images/s11_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -2071,7 +2071,7 @@
       "duration_sec": 19.648,
       "image": {
         "path": "images/s12_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -2264,7 +2264,7 @@
       "duration_sec": 17.924,
       "image": {
         "path": "images/s13_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -2432,7 +2432,7 @@
       "duration_sec": 17.506,
       "image": {
         "path": "images/s14_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -2620,7 +2620,7 @@
       "duration_sec": 11.811,
       "image": {
         "path": "images/s15_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -2808,7 +2808,7 @@
       "duration_sec": 19.569,
       "image": {
         "path": "images/s16_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -3036,7 +3036,7 @@
       "duration_sec": 13.953,
       "image": {
         "path": "images/s17_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -3169,7 +3169,7 @@
       "duration_sec": 19.439,
       "image": {
         "path": "images/s18_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -3367,7 +3367,7 @@
       "duration_sec": 18.995,
       "image": {
         "path": "images/s19_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -3560,7 +3560,7 @@
       "duration_sec": 12.464,
       "image": {
         "path": "images/s20_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -3708,7 +3708,7 @@
       "duration_sec": 12.542,
       "image": {
         "path": "images/s21_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -3846,7 +3846,7 @@
       "duration_sec": 26.283,
       "image": {
         "path": "images/s22_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -4109,7 +4109,7 @@
       "duration_sec": 16.618,
       "image": {
         "path": "images/s23_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -4302,7 +4302,7 @@
       "duration_sec": 18.237,
       "image": {
         "path": "images/s24_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -4505,7 +4505,7 @@
       "duration_sec": 20.144,
       "image": {
         "path": "images/s25_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -4673,7 +4673,7 @@
       "duration_sec": 15.233,
       "image": {
         "path": "images/s26_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -4851,7 +4851,7 @@
       "duration_sec": 16.957,
       "image": {
         "path": "images/s27_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -5044,7 +5044,7 @@
       "duration_sec": 17.192,
       "image": {
         "path": "images/s28_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -5242,7 +5242,7 @@
       "duration_sec": 22.495,
       "image": {
         "path": "images/s29_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -5440,7 +5440,7 @@
       "duration_sec": 20.458,
       "image": {
         "path": "images/s30_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -5653,7 +5653,7 @@
       "duration_sec": 9.016,
       "image": {
         "path": "images/s31_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -5776,7 +5776,7 @@
       "duration_sec": 24.376,
       "image": {
         "path": "images/s32_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -6044,7 +6044,7 @@
       "duration_sec": 14.815,
       "image": {
         "path": "images/s33_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -6177,7 +6177,7 @@
       "duration_sec": 18.681,
       "image": {
         "path": "images/s34_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -6355,7 +6355,7 @@
       "duration_sec": 17.166,
       "image": {
         "path": "images/s35_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -6578,7 +6578,7 @@
       "duration_sec": 16.278,
       "image": {
         "path": "images/s36_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -6771,7 +6771,7 @@
       "duration_sec": 8.755,
       "image": {
         "path": "images/s37_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -6889,7 +6889,7 @@
       "duration_sec": 16.2,
       "image": {
         "path": "images/s38_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -7082,7 +7082,7 @@
       "duration_sec": 12.751,
       "image": {
         "path": "images/s39_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -7235,7 +7235,7 @@
       "duration_sec": 14.423,
       "image": {
         "path": "images/s40_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -7398,7 +7398,7 @@
       "duration_sec": 19.151,
       "image": {
         "path": "images/s41_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -7606,7 +7606,7 @@
       "duration_sec": 11.027,
       "image": {
         "path": "images/s42_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -7759,7 +7759,7 @@
       "duration_sec": 14.737,
       "image": {
         "path": "images/s43_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {
@@ -7927,7 +7927,7 @@
       "duration_sec": 9.225,
       "image": {
         "path": "images/s44_01.png",
-        "status": "planned"
+        "status": "ready"
       },
       "clip": null,
       "audio": {

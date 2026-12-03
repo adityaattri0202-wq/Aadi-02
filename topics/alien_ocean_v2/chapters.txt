@@ -1,44 +1,44 @@
 0:00 Cold Open
-0:14 Cold Open
-0:24 Cold Open
-0:38 Cold Open
-0:53 Alien Biology
-1:05 Alien Biology
-1:22 Alien Biology
-1:39 Alien Biology
+0:12 Cold Open
+0:22 Cold Open
+0:35 Cold Open
+0:48 Alien Biology
+0:59 Alien Biology
+1:14 Alien Biology
+1:30 Alien Biology
+1:46 Squid Swarm
 1:57 Squid Swarm
-2:09 Squid Swarm
-2:24 Squid Swarm
-2:34 Squid Swarm
-2:50 Cockatoo Squid
-3:04 Cockatoo Squid
-3:18 Cockatoo Squid
-3:29 Cockatoo Squid
-3:45 Whiplash Squid
-3:59 Whiplash Squid
-4:15 Whiplash Squid
-4:30 Whiplash Squid
+2:11 Squid Swarm
+2:20 Squid Swarm
+2:34 Cockatoo Squid
+2:46 Cockatoo Squid
+2:59 Cockatoo Squid
+3:09 Cockatoo Squid
+3:23 Whiplash Squid
+3:36 Whiplash Squid
+3:49 Whiplash Squid
+4:03 Whiplash Squid
+4:12 Super Mom
+4:23 Super Mom
 4:40 Super Mom
 4:52 Super Mom
-5:11 Super Mom
-5:26 Super Mom
-5:38 Dumbo Octopus
-5:56 Dumbo Octopus
-6:08 Dumbo Octopus
-6:23 Dumbo Octopus
-6:37 Casper
-6:54 Casper
-7:12 Casper
-7:19 Casper
-7:36 Octopus Genius
-7:49 Octopus Genius
-8:04 Octopus Genius
-8:18 Octopus Genius
-8:30 The Hunter
-8:38 The Hunter
-8:52 Bigfin Squid
-9:05 Bigfin Squid
-9:15 Bigfin Squid
-9:32 Bigfin Squid
-9:43 Outro
-9:52 Outro
+5:04 Dumbo Octopus
+5:20 Dumbo Octopus
+5:32 Dumbo Octopus
+5:44 Dumbo Octopus
+5:57 Casper
+6:13 Casper
+6:29 Casper
+6:35 Casper
+6:50 Octopus Genius
+7:01 Octopus Genius
+7:14 Octopus Genius
+7:26 Octopus Genius
+7:37 The Hunter
+7:45 The Hunter
+7:56 Bigfin Squid
+8:08 Bigfin Squid
+8:18 Bigfin Squid
+8:32 Bigfin Squid
+8:42 Outro
+8:51 Outro

@@ -28,6 +28,9 @@ STYLES = {
                 "pause_slow": 0.55, "pause_normal": 0.22, "pause_last": 0.12, "tag": "v2"},
     "chill": {"fast": ("-14%", "-5Hz"), "normal": ("-6%", "-3Hz"),
               "pause_slow": 0.70, "pause_normal": 0.35, "pause_last": 0.20, "tag": "chill-v1"},
+    # Chill but quicker: faster rate, lower pitch kept, shorter pauses.
+    "chillfast": {"fast": ("-4%", "-4Hz"), "normal": ("+5%", "-2Hz"),
+                  "pause_slow": 0.50, "pause_normal": 0.26, "pause_last": 0.14, "tag": "chillfast-v1"},
 }
 
 

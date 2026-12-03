@@ -253,7 +253,7 @@ def render_shot(entry: dict, index: int, topic_dir: Path, out: Path) -> None:
 
 MOGRAPH_VERSION = 3
 # Music sits well under the narration (about -10 dB before ducking).
-MUSIC_LEVEL = 0.32
+MUSIC_LEVEL = 0.18
 
 
 def load_mograph_specs(topic_dir: Path) -> dict:

@@ -31,6 +31,9 @@ STYLES = {
     # Chill but quicker: faster rate, lower pitch kept, shorter pauses.
     "chillfast": {"fast": ("-4%", "-4Hz"), "normal": ("+5%", "-2Hz"),
                   "pause_slow": 0.50, "pause_normal": 0.26, "pause_last": 0.14, "tag": "chillfast-v1"},
+    # Matched to the reference voice: tighter pauses (~11% silence), brisk flow.
+    "sampleflow": {"fast": ("+4%", "-3Hz"), "normal": ("+10%", "-2Hz"),
+                   "pause_slow": 0.38, "pause_normal": 0.16, "pause_last": 0.10, "tag": "sampleflow-v1"},
 }
 
 

@@ -1,0 +1,499 @@
+TITLE: mystery_sea
+FCM: NON-DROP FRAME
+
+001  AX       V     C        00:00:00:00 00:00:16:17 00:00:00:00 00:00:16:17
+* FROM CLIP NAME: s01_01.png
+* COMMENT: s01_01 images/s01_01.png
+
+002  AX       A     C        00:00:00:00 00:00:16:07 00:00:00:00 00:00:16:07
+* FROM CLIP NAME: s01_01.mp3
+
+003  AX       V     C        00:00:00:00 00:00:10:26 00:00:16:17 00:00:27:13
+* FROM CLIP NAME: s01_02.png
+* COMMENT: s01_02 images/s01_02.png
+
+004  AX       A     C        00:00:00:00 00:00:10:15 00:00:16:17 00:00:27:02
+* FROM CLIP NAME: s01_02.mp3
+
+005  AX       V     C        00:00:00:00 00:00:11:22 00:00:27:13 00:00:39:05
+* FROM CLIP NAME: s02_01.png
+* COMMENT: s02_01 images/s02_01.png
+
+006  AX       A     C        00:00:00:00 00:00:11:12 00:00:27:13 00:00:38:24
+* FROM CLIP NAME: s02_01.mp3
+
+007  AX       V     C        00:00:00:00 00:00:06:20 00:00:39:05 00:00:45:25
+* FROM CLIP NAME: s02_02.png
+* COMMENT: s02_02 images/s02_02.png
+
+008  AX       A     C        00:00:00:00 00:00:06:10 00:00:39:05 00:00:45:15
+* FROM CLIP NAME: s02_02.mp3
+
+009  AX       V     C        00:00:00:00 00:00:04:06 00:00:45:25 00:00:50:02
+* FROM CLIP NAME: s02_03.png
+* COMMENT: s02_03 images/s02_03.png
+
+010  AX       A     C        00:00:00:00 00:00:03:26 00:00:45:25 00:00:49:21
+* FROM CLIP NAME: s02_03.mp3
+
+011  AX       V     C        00:00:00:00 00:00:05:27 00:00:50:02 00:00:55:28
+* FROM CLIP NAME: s02_04.png
+* COMMENT: s02_04 images/s02_04.png
+
+012  AX       A     C        00:00:00:00 00:00:05:16 00:00:50:02 00:00:55:18
+* FROM CLIP NAME: s02_04.mp3
+
+013  AX       V     C        00:00:00:00 00:00:07:22 00:00:55:28 00:01:03:20
+* FROM CLIP NAME: s02_05.png
+* COMMENT: s02_05 images/s02_05.png
+
+014  AX       A     C        00:00:00:00 00:00:07:12 00:00:55:28 00:01:03:10
+* FROM CLIP NAME: s02_05.mp3
+
+015  AX       V     C        00:00:00:00 00:00:08:03 00:01:03:20 00:01:11:24
+* FROM CLIP NAME: s02_06.png
+* COMMENT: s02_06 images/s02_06.png
+
+016  AX       A     C        00:00:00:00 00:00:07:23 00:01:03:20 00:01:11:13
+* FROM CLIP NAME: s02_06.mp3
+
+017  AX       V     C        00:00:00:00 00:00:14:25 00:01:11:24 00:01:26:18
+* FROM CLIP NAME: s02_07.png
+* COMMENT: s02_07 images/s02_07.png
+
+018  AX       A     C        00:00:00:00 00:00:14:14 00:01:11:24 00:01:26:08
+* FROM CLIP NAME: s02_07.mp3
+
+019  AX       V     C        00:00:00:00 00:00:09:04 00:01:26:18 00:01:35:22
+* FROM CLIP NAME: s02_08.png
+* COMMENT: s02_08 images/s02_08.png
+
+020  AX       A     C        00:00:00:00 00:00:08:23 00:01:26:18 00:01:35:12
+* FROM CLIP NAME: s02_08.mp3
+
+021  AX       V     C        00:00:00:00 00:00:11:11 00:01:35:22 00:01:47:03
+* FROM CLIP NAME: s02_09.png
+* COMMENT: s02_09 images/s02_09.png
+
+022  AX       A     C        00:00:00:00 00:00:11:01 00:01:35:22 00:01:46:23
+* FROM CLIP NAME: s02_09.mp3
+
+023  AX       V     C        00:00:00:00 00:00:10:24 00:01:47:03 00:01:57:27
+* FROM CLIP NAME: s02_10.png
+* COMMENT: s02_10 images/s02_10.png
+
+024  AX       A     C        00:00:00:00 00:00:10:13 00:01:47:03 00:01:57:17
+* FROM CLIP NAME: s02_10.mp3
+
+025  AX       V     C        00:00:00:00 00:00:05:29 00:01:57:27 00:02:03:26
+* FROM CLIP NAME: s02_11.png
+* COMMENT: s02_11 images/s02_11.png
+
+026  AX       A     C        00:00:00:00 00:00:05:18 00:01:57:27 00:02:03:16
+* FROM CLIP NAME: s02_11.mp3
+
+027  AX       V     C        00:00:00:00 00:00:14:04 00:02:03:26 00:02:18:01
+* FROM CLIP NAME: s02_12.png
+* COMMENT: s02_12 images/s02_12.png
+
+028  AX       A     C        00:00:00:00 00:00:13:24 00:02:03:26 00:02:17:20
+* FROM CLIP NAME: s02_12.mp3
+
+029  AX       V     C        00:00:00:00 00:00:10:16 00:02:18:01 00:02:28:17
+* FROM CLIP NAME: s02_13.png
+* COMMENT: s02_13 images/s02_13.png
+
+030  AX       A     C        00:00:00:00 00:00:10:06 00:02:18:01 00:02:28:06
+* FROM CLIP NAME: s02_13.mp3
+
+031  AX       V     C        00:00:00:00 00:00:14:24 00:02:28:17 00:02:43:11
+* FROM CLIP NAME: s02_14.png
+* COMMENT: s02_14 images/s02_14.png
+
+032  AX       A     C        00:00:00:00 00:00:14:13 00:02:28:17 00:02:43:00
+* FROM CLIP NAME: s02_14.mp3
+
+033  AX       V     C        00:00:00:00 00:00:17:26 00:02:43:11 00:03:01:07
+* FROM CLIP NAME: s02_15.png
+* COMMENT: s02_15 images/s02_15.png
+
+034  AX       A     C        00:00:00:00 00:00:17:16 00:02:43:11 00:03:00:26
+* FROM CLIP NAME: s02_15.mp3
+
+035  AX       V     C        00:00:00:00 00:00:06:13 00:03:01:07 00:03:07:20
+* FROM CLIP NAME: s02_16.png
+* COMMENT: s02_16 images/s02_16.png
+
+036  AX       A     C        00:00:00:00 00:00:06:03 00:03:01:07 00:03:07:10
+* FROM CLIP NAME: s02_16.mp3
+
+037  AX       V     C        00:00:00:00 00:00:10:03 00:03:07:20 00:03:17:23
+* FROM CLIP NAME: s02_17.png
+* COMMENT: s02_17 images/s02_17.png
+
+038  AX       A     C        00:00:00:00 00:00:09:22 00:03:07:20 00:03:17:12
+* FROM CLIP NAME: s02_17.mp3
+
+039  AX       V     C        00:00:00:00 00:00:15:02 00:03:17:23 00:03:32:25
+* FROM CLIP NAME: s02_18.png
+* COMMENT: s02_18 images/s02_18.png
+
+040  AX       A     C        00:00:00:00 00:00:14:22 00:03:17:23 00:03:32:15
+* FROM CLIP NAME: s02_18.mp3
+
+041  AX       V     C        00:00:00:00 00:00:07:04 00:03:32:25 00:03:40:00
+* FROM CLIP NAME: s03_01.png
+* COMMENT: s03_01 images/s03_01.png
+
+042  AX       A     C        00:00:00:00 00:00:06:24 00:03:32:25 00:03:39:19
+* FROM CLIP NAME: s03_01.mp3
+
+043  AX       V     C        00:00:00:00 00:00:13:18 00:03:40:00 00:03:53:17
+* FROM CLIP NAME: s03_02.png
+* COMMENT: s03_02 images/s03_02.png
+
+044  AX       A     C        00:00:00:00 00:00:13:07 00:03:40:00 00:03:53:07
+* FROM CLIP NAME: s03_02.mp3
+
+045  AX       V     C        00:00:00:00 00:00:11:23 00:03:53:17 00:04:05:10
+* FROM CLIP NAME: s03_03.png
+* COMMENT: s03_03 images/s03_03.png
+
+046  AX       A     C        00:00:00:00 00:00:11:12 00:03:53:17 00:04:05:00
+* FROM CLIP NAME: s03_03.mp3
+
+047  AX       V     C        00:00:00:00 00:00:10:26 00:04:05:10 00:04:16:06
+* FROM CLIP NAME: s03_04.png
+* COMMENT: s03_04 images/s03_04.png
+
+048  AX       A     C        00:00:00:00 00:00:10:15 00:04:05:10 00:04:15:25
+* FROM CLIP NAME: s03_04.mp3
+
+049  AX       V     C        00:00:00:00 00:00:16:11 00:04:16:06 00:04:32:17
+* FROM CLIP NAME: s03_05.png
+* COMMENT: s03_05 images/s03_05.png
+
+050  AX       A     C        00:00:00:00 00:00:16:00 00:04:16:06 00:04:32:06
+* FROM CLIP NAME: s03_05.mp3
+
+051  AX       V     C        00:00:00:00 00:00:03:00 00:04:32:17 00:04:35:17
+* FROM CLIP NAME: s03_06.png
+* COMMENT: s03_06 images/s03_06.png
+
+052  AX       A     C        00:00:00:00 00:00:02:07 00:04:32:17 00:04:34:24
+* FROM CLIP NAME: s03_06.mp3
+
+053  AX       V     C        00:00:00:00 00:00:17:03 00:04:35:17 00:04:52:20
+* FROM CLIP NAME: s03_07.png
+* COMMENT: s03_07 images/s03_07.png
+
+054  AX       A     C        00:00:00:00 00:00:16:22 00:04:35:17 00:04:52:09
+* FROM CLIP NAME: s03_07.mp3
+
+055  AX       V     C        00:00:00:00 00:00:09:20 00:04:52:20 00:05:02:10
+* FROM CLIP NAME: s03_08.png
+* COMMENT: s03_08 images/s03_08.png
+
+056  AX       A     C        00:00:00:00 00:00:09:10 00:04:52:20 00:05:01:29
+* FROM CLIP NAME: s03_08.mp3
+
+057  AX       V     C        00:00:00:00 00:00:16:21 00:05:02:10 00:05:19:01
+* FROM CLIP NAME: s03_09.png
+* COMMENT: s03_09 images/s03_09.png
+
+058  AX       A     C        00:00:00:00 00:00:16:11 00:05:02:10 00:05:18:21
+* FROM CLIP NAME: s03_09.mp3
+
+059  AX       V     C        00:00:00:00 00:00:13:21 00:05:19:01 00:05:32:22
+* FROM CLIP NAME: s03_10.png
+* COMMENT: s03_10 images/s03_10.png
+
+060  AX       A     C        00:00:00:00 00:00:13:10 00:05:19:01 00:05:32:12
+* FROM CLIP NAME: s03_10.mp3
+
+061  AX       V     C        00:00:00:00 00:00:11:05 00:05:32:22 00:05:43:27
+* FROM CLIP NAME: s03_11.png
+* COMMENT: s03_11 images/s03_11.png
+
+062  AX       A     C        00:00:00:00 00:00:10:24 00:05:32:22 00:05:43:16
+* FROM CLIP NAME: s03_11.mp3
+
+063  AX       V     C        00:00:00:00 00:00:12:27 00:05:43:27 00:05:56:24
+* FROM CLIP NAME: s03_12.png
+* COMMENT: s03_12 images/s03_12.png
+
+064  AX       A     C        00:00:00:00 00:00:12:17 00:05:43:27 00:05:56:14
+* FROM CLIP NAME: s03_12.mp3
+
+065  AX       V     C        00:00:00:00 00:00:13:19 00:05:56:24 00:06:10:13
+* FROM CLIP NAME: s03_13.png
+* COMMENT: s03_13 images/s03_13.png
+
+066  AX       A     C        00:00:00:00 00:00:13:08 00:05:56:24 00:06:10:03
+* FROM CLIP NAME: s03_13.mp3
+
+067  AX       V     C        00:00:00:00 00:00:11:26 00:06:10:13 00:06:22:09
+* FROM CLIP NAME: s04_01.png
+* COMMENT: s04_01 images/s04_01.png
+
+068  AX       A     C        00:00:00:00 00:00:11:16 00:06:10:13 00:06:21:29
+* FROM CLIP NAME: s04_01.mp3
+
+069  AX       V     C        00:00:00:00 00:00:05:09 00:06:22:09 00:06:27:18
+* FROM CLIP NAME: s04_02.png
+* COMMENT: s04_02 images/s04_02.png
+
+070  AX       A     C        00:00:00:00 00:00:04:28 00:06:22:09 00:06:27:07
+* FROM CLIP NAME: s04_02.mp3
+
+071  AX       V     C        00:00:00:00 00:00:14:29 00:06:27:18 00:06:42:17
+* FROM CLIP NAME: s04_03.png
+* COMMENT: s04_03 images/s04_03.png
+
+072  AX       A     C        00:00:00:00 00:00:14:19 00:06:27:18 00:06:42:07
+* FROM CLIP NAME: s04_03.mp3
+
+073  AX       V     C        00:00:00:00 00:00:11:24 00:06:42:17 00:06:54:11
+* FROM CLIP NAME: s04_04.png
+* COMMENT: s04_04 images/s04_04.png
+
+074  AX       A     C        00:00:00:00 00:00:11:13 00:06:42:17 00:06:54:00
+* FROM CLIP NAME: s04_04.mp3
+
+075  AX       V     C        00:00:00:00 00:00:17:20 00:06:54:11 00:07:12:01
+* FROM CLIP NAME: s04_05.png
+* COMMENT: s04_05 images/s04_05.png
+
+076  AX       A     C        00:00:00:00 00:00:17:10 00:06:54:11 00:07:11:20
+* FROM CLIP NAME: s04_05.mp3
+
+077  AX       V     C        00:00:00:00 00:00:07:08 00:07:12:01 00:07:19:09
+* FROM CLIP NAME: s04_06.png
+* COMMENT: s04_06 images/s04_06.png
+
+078  AX       A     C        00:00:00:00 00:00:06:28 00:07:12:01 00:07:18:29
+* FROM CLIP NAME: s04_06.mp3
+
+079  AX       V     C        00:00:00:00 00:00:12:05 00:07:19:09 00:07:31:14
+* FROM CLIP NAME: s04_07.png
+* COMMENT: s04_07 images/s04_07.png
+
+080  AX       A     C        00:00:00:00 00:00:11:24 00:07:19:09 00:07:31:03
+* FROM CLIP NAME: s04_07.mp3
+
+081  AX       V     C        00:00:00:00 00:00:09:20 00:07:31:14 00:07:41:04
+* FROM CLIP NAME: s04_08.png
+* COMMENT: s04_08 images/s04_08.png
+
+082  AX       A     C        00:00:00:00 00:00:09:10 00:07:31:14 00:07:40:24
+* FROM CLIP NAME: s04_08.mp3
+
+083  AX       V     C        00:00:00:00 00:00:10:29 00:07:41:04 00:07:52:03
+* FROM CLIP NAME: s04_09.png
+* COMMENT: s04_09 images/s04_09.png
+
+084  AX       A     C        00:00:00:00 00:00:10:18 00:07:41:04 00:07:51:22
+* FROM CLIP NAME: s04_09.mp3
+
+085  AX       V     C        00:00:00:00 00:00:14:11 00:07:52:03 00:08:06:13
+* FROM CLIP NAME: s04_10.png
+* COMMENT: s04_10 images/s04_10.png
+
+086  AX       A     C        00:00:00:00 00:00:14:00 00:07:52:03 00:08:06:03
+* FROM CLIP NAME: s04_10.mp3
+
+087  AX       V     C        00:00:00:00 00:00:10:29 00:08:06:13 00:08:17:12
+* FROM CLIP NAME: s04_11.png
+* COMMENT: s04_11 images/s04_11.png
+
+088  AX       A     C        00:00:00:00 00:00:10:18 00:08:06:13 00:08:17:02
+* FROM CLIP NAME: s04_11.mp3
+
+089  AX       V     C        00:00:00:00 00:00:12:17 00:08:17:12 00:08:29:29
+* FROM CLIP NAME: s04_12.png
+* COMMENT: s04_12 images/s04_12.png
+
+090  AX       A     C        00:00:00:00 00:00:12:07 00:08:17:12 00:08:29:19
+* FROM CLIP NAME: s04_12.mp3
+
+091  AX       V     C        00:00:00:00 00:00:20:16 00:08:29:29 00:08:50:16
+* FROM CLIP NAME: s04_13.png
+* COMMENT: s04_13 images/s04_13.png
+
+092  AX       A     C        00:00:00:00 00:00:20:06 00:08:29:29 00:08:50:05
+* FROM CLIP NAME: s04_13.mp3
+
+093  AX       V     C        00:00:00:00 00:00:15:16 00:08:50:16 00:09:06:01
+* FROM CLIP NAME: s04_14.png
+* COMMENT: s04_14 images/s04_14.png
+
+094  AX       A     C        00:00:00:00 00:00:15:05 00:08:50:16 00:09:05:21
+* FROM CLIP NAME: s04_14.mp3
+
+095  AX       V     C        00:00:00:00 00:00:13:17 00:09:06:01 00:09:19:18
+* FROM CLIP NAME: s05_01.png
+* COMMENT: s05_01 images/s05_01.png
+
+096  AX       A     C        00:00:00:00 00:00:13:07 00:09:06:01 00:09:19:08
+* FROM CLIP NAME: s05_01.mp3
+
+097  AX       V     C        00:00:00:00 00:00:08:07 00:09:19:18 00:09:27:26
+* FROM CLIP NAME: s05_02.png
+* COMMENT: s05_02 images/s05_02.png
+
+098  AX       A     C        00:00:00:00 00:00:07:27 00:09:19:18 00:09:27:15
+* FROM CLIP NAME: s05_02.mp3
+
+099  AX       V     C        00:00:00:00 00:00:15:27 00:09:27:26 00:09:43:22
+* FROM CLIP NAME: s05_03.png
+* COMMENT: s05_03 images/s05_03.png
+
+100  AX       A     C        00:00:00:00 00:00:15:16 00:09:27:26 00:09:43:12
+* FROM CLIP NAME: s05_03.mp3
+
+101  AX       V     C        00:00:00:00 00:00:12:15 00:09:43:22 00:09:56:07
+* FROM CLIP NAME: s05_04.png
+* COMMENT: s05_04 images/s05_04.png
+
+102  AX       A     C        00:00:00:00 00:00:12:04 00:09:43:22 00:09:55:27
+* FROM CLIP NAME: s05_04.mp3
+
+103  AX       V     C        00:00:00:00 00:00:14:22 00:09:56:07 00:10:11:00
+* FROM CLIP NAME: s05_05.png
+* COMMENT: s05_05 images/s05_05.png
+
+104  AX       A     C        00:00:00:00 00:00:14:12 00:09:56:07 00:10:10:19
+* FROM CLIP NAME: s05_05.mp3
+
+105  AX       V     C        00:00:00:00 00:00:10:29 00:10:11:00 00:10:21:28
+* FROM CLIP NAME: s05_06.png
+* COMMENT: s05_06 images/s05_06.png
+
+106  AX       A     C        00:00:00:00 00:00:10:18 00:10:11:00 00:10:21:18
+* FROM CLIP NAME: s05_06.mp3
+
+107  AX       V     C        00:00:00:00 00:00:16:05 00:10:21:28 00:10:38:03
+* FROM CLIP NAME: s05_07.png
+* COMMENT: s05_07 images/s05_07.png
+
+108  AX       A     C        00:00:00:00 00:00:15:24 00:10:21:28 00:10:37:22
+* FROM CLIP NAME: s05_07.mp3
+
+109  AX       V     C        00:00:00:00 00:00:12:09 00:10:38:03 00:10:50:12
+* FROM CLIP NAME: s05_08.png
+* COMMENT: s05_08 images/s05_08.png
+
+110  AX       A     C        00:00:00:00 00:00:11:29 00:10:38:03 00:10:50:02
+* FROM CLIP NAME: s05_08.mp3
+
+111  AX       V     C        00:00:00:00 00:00:15:29 00:10:50:12 00:11:06:11
+* FROM CLIP NAME: s05_09.png
+* COMMENT: s05_09 images/s05_09.png
+
+112  AX       A     C        00:00:00:00 00:00:15:19 00:10:50:12 00:11:06:01
+* FROM CLIP NAME: s05_09.mp3
+
+113  AX       V     C        00:00:00:00 00:00:14:29 00:11:06:11 00:11:21:11
+* FROM CLIP NAME: s05_10.png
+* COMMENT: s05_10 images/s05_10.png
+
+114  AX       A     C        00:00:00:00 00:00:14:19 00:11:06:11 00:11:21:00
+* FROM CLIP NAME: s05_10.mp3
+
+115  AX       V     C        00:00:00:00 00:00:08:23 00:11:21:11 00:11:30:04
+* FROM CLIP NAME: s05_11.png
+* COMMENT: s05_11 images/s05_11.png
+
+116  AX       A     C        00:00:00:00 00:00:08:12 00:11:21:11 00:11:29:23
+* FROM CLIP NAME: s05_11.mp3
+
+117  AX       V     C        00:00:00:00 00:00:12:12 00:11:30:04 00:11:42:15
+* FROM CLIP NAME: s06_01.png
+* COMMENT: s06_01 images/s06_01.png
+
+118  AX       A     C        00:00:00:00 00:00:12:01 00:11:30:04 00:11:42:05
+* FROM CLIP NAME: s06_01.mp3
+
+119  AX       V     C        00:00:00:00 00:00:14:24 00:11:42:15 00:11:57:09
+* FROM CLIP NAME: s06_02.png
+* COMMENT: s06_02 images/s06_02.png
+
+120  AX       A     C        00:00:00:00 00:00:14:13 00:11:42:15 00:11:56:29
+* FROM CLIP NAME: s06_02.mp3
+
+121  AX       V     C        00:00:00:00 00:00:12:25 00:11:57:09 00:12:10:04
+* FROM CLIP NAME: s06_03.png
+* COMMENT: s06_03 images/s06_03.png
+
+122  AX       A     C        00:00:00:00 00:00:12:15 00:11:57:09 00:12:09:24
+* FROM CLIP NAME: s06_03.mp3
+
+123  AX       V     C        00:00:00:00 00:00:08:19 00:12:10:04 00:12:18:23
+* FROM CLIP NAME: s06_04.png
+* COMMENT: s06_04 images/s06_04.png
+
+124  AX       A     C        00:00:00:00 00:00:08:08 00:12:10:04 00:12:18:13
+* FROM CLIP NAME: s06_04.mp3
+
+125  AX       V     C        00:00:00:00 00:00:19:19 00:12:18:23 00:12:38:12
+* FROM CLIP NAME: s06_05.png
+* COMMENT: s06_05 images/s06_05.png
+
+126  AX       A     C        00:00:00:00 00:00:19:08 00:12:18:23 00:12:38:02
+* FROM CLIP NAME: s06_05.mp3
+
+127  AX       V     C        00:00:00:00 00:00:16:15 00:12:38:12 00:12:54:27
+* FROM CLIP NAME: s06_06.png
+* COMMENT: s06_06 images/s06_06.png
+
+128  AX       A     C        00:00:00:00 00:00:16:04 00:12:38:12 00:12:54:16
+* FROM CLIP NAME: s06_06.mp3
+
+129  AX       V     C        00:00:00:00 00:00:19:27 00:12:54:27 00:13:14:24
+* FROM CLIP NAME: s06_07.png
+* COMMENT: s06_07 images/s06_07.png
+
+130  AX       A     C        00:00:00:00 00:00:19:17 00:12:54:27 00:13:14:14
+* FROM CLIP NAME: s06_07.mp3
+
+131  AX       V     C        00:00:00:00 00:00:15:26 00:13:14:24 00:13:30:20
+* FROM CLIP NAME: s06_08.png
+* COMMENT: s06_08 images/s06_08.png
+
+132  AX       A     C        00:00:00:00 00:00:15:16 00:13:14:24 00:13:30:10
+* FROM CLIP NAME: s06_08.mp3
+
+133  AX       V     C        00:00:00:00 00:00:16:29 00:13:30:20 00:13:47:19
+* FROM CLIP NAME: s06_09.png
+* COMMENT: s06_09 images/s06_09.png
+
+134  AX       A     C        00:00:00:00 00:00:16:18 00:13:30:20 00:13:47:09
+* FROM CLIP NAME: s06_09.mp3
+
+135  AX       V     C        00:00:00:00 00:00:23:07 00:13:47:19 00:14:10:26
+* FROM CLIP NAME: s06_10.png
+* COMMENT: s06_10 images/s06_10.png
+
+136  AX       A     C        00:00:00:00 00:00:22:26 00:13:47:19 00:14:10:16
+* FROM CLIP NAME: s06_10.mp3
+
+137  AX       V     C        00:00:00:00 00:00:14:09 00:14:10:26 00:14:25:05
+* FROM CLIP NAME: s06_11.png
+* COMMENT: s06_11 images/s06_11.png
+
+138  AX       A     C        00:00:00:00 00:00:13:28 00:14:10:26 00:14:24:25
+* FROM CLIP NAME: s06_11.mp3
+
+139  AX       V     C        00:00:00:00 00:00:14:29 00:14:25:05 00:14:40:05
+* FROM CLIP NAME: s07_01.png
+* COMMENT: s07_01 images/s07_01.png
+
+140  AX       A     C        00:00:00:00 00:00:14:19 00:14:25:05 00:14:39:24
+* FROM CLIP NAME: s07_01.mp3
+
+141  AX       V     C        00:00:00:00 00:00:11:14 00:14:40:05 00:14:51:19
+* FROM CLIP NAME: s07_02.png
+* COMMENT: s07_02 images/s07_02.png
+
+142  AX       A     C        00:00:00:00 00:00:11:04 00:14:40:05 00:14:51:09
+* FROM CLIP NAME: s07_02.mp3

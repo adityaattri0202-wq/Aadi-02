@@ -1,0 +1,7 @@
+name: Mystery Sea Creatures
+target_minutes: 8
+required_sections: [Hook, Outro]
+facts:
+  - claim: "TODO: a key fact"
+    source: ""
+    verified: false

@@ -1,0 +1,62 @@
+{
+  "word_count": 2101,
+  "runtime_minutes_fast": 14.01,
+  "runtime_minutes_slow": 16.16,
+  "target_minutes": 14.0,
+  "sections": [
+    {
+      "title": "Hook",
+      "line": 3,
+      "words": 67,
+      "shots": 2
+    },
+    {
+      "title": "Champ",
+      "line": 10,
+      "words": 412,
+      "shots": 18
+    },
+    {
+      "title": "The Julia Beast",
+      "line": 65,
+      "words": 382,
+      "shots": 13
+    },
+    {
+      "title": "Titanoboa",
+      "line": 105,
+      "words": 413,
+      "shots": 14
+    },
+    {
+      "title": "Ningen",
+      "line": 148,
+      "words": 347,
+      "shots": 11
+    },
+    {
+      "title": "Leviathan",
+      "line": 182,
+      "words": 415,
+      "shots": 11
+    },
+    {
+      "title": "Outro",
+      "line": 216,
+      "words": 65,
+      "shots": 2
+    }
+  ],
+  "shot_count": 71,
+  "verify_tags": [],
+  "unverified_facts": [
+    "TODO: a key fact"
+  ],
+  "missing_sections": [],
+  "errors": [],
+  "warnings": [
+    "1 unverified fact(s) in topic.yaml"
+  ],
+  "passed": true,
+  "publish": false
+}
